@@ -1,0 +1,49 @@
+---
+import Base from '../../layouts/Base.astro';
+import Share from '../../components/Share.astro';
+import Photo from '../../components/Photo.astro';
+import Reads from '../../components/Reads.astro';
+import PairCard from '../../components/PairCard.astro';
+import Table from '../../components/Table.astro';
+import Swap from '../../components/Swap.astro';
+import { byId, pairs, slug, title, unbroken } from '../../lib/data.ts';
+import { phoneRef } from '../../lib/schema.ts';
+import { faq } from '../../lib/faq.ts';
+import { name, SECTIONS, text, usd, winners } from '../../lib/specs.ts';
+export const getStaticPaths = () => pairs.map((p) => ({ params: { pair: slug(p) }, props: { p } }));
+const { p } = Astro.props;
+const a = byId(p.a), b = byId(p.b), two = [a, b], t = title(p);
+const more = pairs.filter((x) => x !== p && [x.a, x.b].some((i) => i === p.a || i === p.b)).concat(pairs.filter((x) => x !== p && byId(x.a).group === a.group && ![x.a, x.b].some((i) => i === p.a || i === p.b))).slice(0, 6);
+const rows = SECTIONS.flatMap((s) => s.rows);
+const keys = ['msrp', 'display', a.battery && b.battery ? 'battery' : 'videoHours', 'nits', 'weight', 'ram'];
+const bars = keys.map((k) => rows.find((r) => r.key === k)!).filter((r) => two.every((c) => typeof r.get(c) === 'number')).map((r) => { const v = two.map((c) => r.get(c) as number), w = winners(r, two); return { label: r.label, items: two.map((c, i) => ({ n: c.model, t: text(r, c)!, w: w.includes(i), pct: (v[i] / Math.max(...v)) * 100 })) }; });
+// Two phones of one brand: a long title names the brand once.
+const plain = title(p).length <= 60 ? title(p) : `${name(a)} vs ${b.model}`;
+const long = `${title(p)}: Price and Specs`;
+const head = long.length <= 60 ? long : `${title(p)}: Specs`.length <= 60 ? `${title(p)}: Specs` : plain;
+const asks = faq(a, b);
+const faqSchema = { '@type': 'FAQPage', '@id': `https://sidebyphone.com/compare/${slug(p)}/#faq`, mainEntity: asks.map(([q, x]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: x } })) };
+const photoNote = two.map((c) => c.photoNote).filter(Boolean).join(' ');
+---
+<Base title={head} description={p.summary} image={a.photo} share={slug(p)} schema={[faqSchema]} page={{ about: two.map(phoneRef) }} crumbs={[['Compare', '/compare/'], [t, `/compare/${slug(p)}/`]]}>
+  <div class="wrap">
+  <h1 style="margin-top:1rem" set:html={unbroken(title(p))} /><p class="lead">{p.summary}</p>
+  <Share title={title(p)} />
+  <div class="board"><div class="versus">{two.map((c) => <div class="card"><Photo phone={c} eager /><h2><a href={`/phones/${c.id}/`}>{name(c)}</a></h2><small>{c.version}</small><p class="price">{usd(c.msrp)}</p><small>{`${c.display} in, ${c.weight.toFixed(1)} oz, ${c.battery ? `${c.battery.toLocaleString('en-US')} mAh` : `${c.videoHours} hours of video`}`}</small><Swap phone={c} keep={[c === a ? b : a]} first={a.id} label={`Change the ${name(c)} for another phone`} /></div>)}<span class="vs" aria-hidden="true">VS</span></div><div class="third"><span aria-hidden="true">+</span><Swap keep={two} label="Add a third phone to this comparison" /></div></div>
+  <p class="credit">Photos: {a.make === b.make ? a.make : `${a.make}, ${b.make}`}.{photoNote && ` ${photoNote}`} Color and version can differ.</p>
+  <nav class="chips" aria-label="On this page"><a class="chip" href="#verdict">Which to choose</a><a class="chip" href="#numbers">Key numbers</a><a class="chip" href="#specs">All specs</a><a class="chip" href="#faq">Questions</a></nav>
+  <section class="block" id="verdict"><h2>Which one should you choose?</h2><div class="picks">{[[a, p.pickA], [b, p.pickB]].map(([c, l]: any) => <div class="card"><h3>Choose the {c.model} if</h3><ul>{l.map((x: string) => <li>{x}</li>)}</ul></div>)}</div></section>
+  <section class="block" id="numbers"><h2>Key numbers</h2><div class="bars">{bars.map((r) => <div><h3>{r.label}</h3>{r.items.map((i) => <div class={`bar${i.w ? ' w' : ''}`}><span>{i.n}</span><span><i style={`width:${i.pct}%`}></i></span><b>{i.t}</b></div>)}</div>)}</div></section>
+  <div class="tales">{p.text.map(([h, x]) => <section class="block"><h2>{h}</h2>{x.split('\n\n').map((y) => <p>{y}</p>)}</section>)}</div>
+  <section class="block" id="specs"><h2>All specs</h2><Table phones={two} /><p style="margin-top:1.25rem"><a class="btn blue" href={`/compare/?phones=${a.id},${b.id}`} rel="nofollow">Add another phone</a></p></section>
+  <section class="block" id="faq"><h2>{name(a)} vs {name(b)}: common questions</h2><div class="faq">{asks.map(([q, x], i) => <details open={i === 0}><summary>{q}</summary><p>{x}</p></details>)}</div></section>
+  <section class="block"><h2>More comparisons</h2><div class="grid rail">{more.map((x) => <PairCard p={x} />)}</div></section>
+  </div>
+  <Reads phones={two} />
+</Base>
+<script>
+// Marks the part of the page being read.
+const links = [...document.querySelectorAll<HTMLAnchorElement>('.chips a')], parts = links.map((a) => document.querySelector<HTMLElement>(a.hash)!);
+const mark = () => { const at = parts.findLastIndex((x) => x.getBoundingClientRect().top < 180); links.forEach((a, i) => { if (i === at) { if (!a.hasAttribute('aria-current')) { a.setAttribute('aria-current', 'true'); const n = a.parentElement!; n.scrollTo({ left: a.offsetLeft - 16 }); } } else a.removeAttribute('aria-current'); }); };
+addEventListener('scroll', mark, { passive: true }); mark();
+</script>

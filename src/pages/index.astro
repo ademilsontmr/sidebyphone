@@ -1,0 +1,41 @@
+---
+import Base from '../layouts/Base.astro';
+import Picker from '../components/Picker.astro';
+import Icon from '../components/Icon.astro';
+import Makes from '../components/Makes.astro';
+import Photo from '../components/Photo.astro';
+import ArticleCard from '../components/ArticleCard.astro';
+import PairCard from '../components/PairCard.astro';
+import { list } from '../lib/articles.ts';
+import { phones, byId, HERO, pairs, slug, TYPES } from '../lib/data.ts';
+import { name, photoHtml, usd, type Phone } from '../lib/specs.ts';
+const top = (l: Phone[], f: (c: Phone) => number | null, low = true) => l.filter((c) => f(c) != null).sort((a, b) => (low ? f(a)! - f(b)! : f(b)! - f(a)!)).slice(0, 5);
+const lists: [string, Phone[], (c: Phone) => string][] = [
+  ['Lowest list price', top(phones, (c) => c.msrp), (c) => usd(c.msrp)],
+  ['Biggest battery', top(phones, (c) => c.battery, false), (c) => `${c.battery!.toLocaleString('en-US')} mAh`],
+  ['Lightest', top(phones, (c) => c.weight), (c) => `${c.weight.toFixed(1)} oz`],
+];
+// The phones that take turns on the type cards: the first of each brand.
+const faces = TYPES.map((t) => { const l = phones.filter((c) => c.group === t.group && c.photo); return l.filter((c, i) => l.findIndex((x) => x.make === c.make) === i).slice(0, 10).map((c) => ({ id: c.id, make: c.make, html: photoHtml(c) })); });
+const news = await list('news'), guides = await list('guides'), reads = [news[0], guides[0], news[1]].filter((a) => !!a);
+const show = pairs.slice(0, 9);
+---
+<Base title="Compare Phones Side by Side: Price, Camera, Battery" description={`Compare ${phones.length} new phones side by side. See price, screen, battery, cameras and size for up to four phones at once.`} image={HERO[0]?.[0].photo}>
+  <section class="hero"><div class="wrap"><h1>Compare phones <b>side by side</b></h1><p class="lead">See how two phones differ on price, screen, battery, cameras and size.</p><Picker sets={HERO} /><div class="quick">{show.slice(0, 6).map((p) => <a class="chip" href={`/compare/${slug(p)}/`}>{byId(p.a).model} vs {byId(p.b).model}</a>)}</div></div></section>
+  <section class="sec"><div class="wrap"><div class="sec-h"><h2>Browse by type</h2><a class="wide" href="/phones/">All phones</a></div><div class="types">{TYPES.map((t) => <a href={t.path}><span class="turn"></span>{t.name}</a>)}<a class="all" href="/phones/"><span class="ph"><Icon name="list" /></span>All phones</a></div><script is:inline define:vars={{ faces }}>
+// Each visit shows other phones, never the ones of the visit before, and no brand twice when there is a choice. It runs before the cards are drawn.
+{
+  const back = performance.getEntriesByType('navigation')[0]?.type === 'back_forward', used = [], now = [];
+  let last = []; try { last = JSON.parse(localStorage.getItem('types')) ?? []; } catch {}
+  faces.map((l, k) => [l, k]).filter(([l]) => l.length).sort((a, b) => a[0].length - b[0].length).forEach(([l, k]) => {
+    const other = l.filter((c) => c.id !== last[k]), free = other.filter((c) => !used.includes(c.make)), from = free.length ? free : other.length ? other : l;
+    const c = (back && l.find((x) => x.id === last[k])) || from[Math.floor(Math.random() * from.length)];
+    used.push(c.make); now[k] = c.id; document.querySelectorAll('.types .turn')[k].innerHTML = c.html;
+  });
+  try { localStorage.setItem('types', JSON.stringify(now)); } catch {}
+}
+</script><Makes /></div></section>
+  {show.length > 0 && <section class="sec tint"><div class="wrap"><div class="sec-h"><h2>Popular comparisons</h2><a href="/compare/#ready">See all</a></div><div class="grid rail">{show.map((p) => <PairCard p={p} />)}</div></div></section>}
+  <section class="sec"><div class="wrap"><div class="sec-h"><h2>The numbers at a glance</h2></div><div class="tops">{lists.map(([h, l, f]) => <div class="card"><h3>{h}</h3><ol>{l.map((c) => <li><a href={`/phones/${c.id}/`}><Photo phone={c} />{name(c)}<b>{f(c)}</b></a></li>)}</ol></div>)}</div><p class="credit">Among the {phones.length} phones on this site, in the version we compare. Photos: manufacturers.</p></div></section>
+  {reads.length > 0 && <section class="sec tint"><div class="wrap"><div class="sec-h"><h2>News and guides</h2><span class="all wide">{news.length > 0 && <a href="/news/">All news</a>}{guides.length > 0 && <a href="/guides/">All guides</a>}</span></div><div class="grid rail">{reads.map((a) => <ArticleCard a={a} />)}</div></div></section>}
+</Base>

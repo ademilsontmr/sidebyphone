@@ -1,0 +1,11 @@
+---
+import { namesHtml, tableHtml, type Phone } from '../lib/specs.ts';
+const { phones } = Astro.props as { phones: Phone[] };
+const many = phones.length > 1;
+---
+<div class="cmpbox">{many && <div class="tools"><label><input type="checkbox" role="switch" class="only"> Hide similarities</label><span class="legend">Better number</span></div>}{many && <div class="names" aria-hidden="true" set:html={namesHtml(phones)} />}<div class="scroll" tabindex="0" role="region" aria-label="Specs table" set:html={tableHtml(phones, many)} /></div>
+<script>
+import { follow } from '../lib/table.ts';
+document.querySelectorAll<HTMLElement>('.cmpbox').forEach((b) => b.querySelector('.names') && follow(b));
+document.addEventListener('change', (e) => { const t = e.target as HTMLInputElement; if (t.matches('.only')) t.closest('.cmpbox')!.classList.toggle('diff', t.checked); });
+</script>

@@ -1,0 +1,44 @@
+---
+import { existsSync } from 'node:fs';
+import { byId, phones, HERO, makeSlug } from '../lib/data.ts';
+import { duelFacts, logoHtml, name, photoHtml, type Phone } from '../lib/specs.ts';
+import Photo from './Photo.astro';
+import PickPhone from './PickPhone.astro';
+const { sets = null } = Astro.props;
+const [a, b] = HERO[0]?.map((c) => c.id) ?? phones.slice(0, 2).map((c) => c.id);
+const makes = [...new Set(phones.map((c) => c.make))].sort();
+const slim = phones.map(({ id, photo, photoBox, make, model, msrp, weight, display }) => ({ id, photo, photoBox, make, model, msrp, weight, display }));
+/** The makes with a drawing in public/makes/. The others show their name. */
+const logos = Object.fromEntries(makes.map((m) => [m, `/makes/${makeSlug(m)}.svg`]).filter(([, f]) => existsSync(`public${f}`)));
+const ready = (sets?.length ? sets : null)?.map((p: [Phone, Phone]) => ({ id: p.map((c) => c.id), face: p.map((c) => photoHtml(c, true) + logoHtml(c.make, logos[c.make])), facts: duelFacts(p[0], p[1]) }));
+const start = duelFacts(byId(a), byId(b));
+---
+<form class="duel" action="/compare/" method="get" data-phones={JSON.stringify(slim)} data-logos={JSON.stringify(logos)}>
+  <div class="two">
+  {[['a', 'First phone', a], ['b', 'Second phone', b]].map(([id, l, v], i) => <div><div class="face">{ready ? <noscript><Photo phone={byId(v)} eager /></noscript> : <Fragment set:html={photoHtml(byId(v), true) + logoHtml(byId(v).make, logos[byId(v).make])} />}</div><label for={`p-${id}`}>{l}</label><select id={`p-${id}`} name={id} data-pick>{makes.map((m) => <optgroup label={m}>{phones.filter((c) => c.make === m).map((c) => <option value={c.id} selected={c.id === v}>{name(c)}</option>)}</optgroup>)}</select><dl set:html={start[i]} /></div>)}
+  <span class="vs" aria-hidden="true">VS</span>
+  </div>
+  <button class="btn">Compare these phones</button>
+</form>
+<PickPhone />
+{ready && <script is:inline define:vars={{ ready }}>
+// Each visit starts with other phones. It runs before the page is drawn, so nothing changes in front of the visitor.
+{
+  const f = document.querySelector('.duel'), sel = [...f.querySelectorAll('select')], back = performance.getEntriesByType('navigation')[0]?.type === 'back_forward';
+  let i = Math.floor(Math.random() * ready.length);
+  try { const last = parseInt(localStorage.getItem('hero') ?? '', 10); if (last >= 0) i = (last + (back ? 0 : 1)) % ready.length; localStorage.setItem('hero', String(i)); } catch {}
+  // Back from another page: the browser puts back the phones that were chosen, and the script below draws them.
+  f.querySelectorAll('.face').forEach((el, k) => { el.innerHTML = ready[i].face[k]; });
+  f.querySelectorAll('dl').forEach((el, k) => { el.innerHTML = ready[i].facts[k]; });
+  if (!back) sel.forEach((s, k) => { s.value = ready[i].id[k]; });
+}
+</script>}
+<script>
+import { duelFacts, logoHtml, photoHtml, type Phone } from '../lib/specs.ts';
+document.querySelectorAll<HTMLFormElement>('.duel').forEach((f) => {
+  const phones = JSON.parse(f.dataset.phones!) as Phone[], logos = JSON.parse(f.dataset.logos!) as Record<string, string>, sel = [...f.querySelectorAll('select')];
+  const show = (only?: EventTarget | null) => { const two = sel.map((s) => phones.find((c) => c.id === s.value)!), facts = duelFacts(two[0], two[1]); sel.forEach((s, i) => { const box = s.parentElement!; if (!only || only === s) box.querySelector('.face')!.innerHTML = photoHtml(two[i], true) + logoHtml(two[i].make, logos[two[i].make]); box.querySelector('dl')!.innerHTML = facts[i]; }); };
+  f.addEventListener('change', (e) => show(e.target));
+  window.addEventListener('pageshow', () => show());
+});
+</script>

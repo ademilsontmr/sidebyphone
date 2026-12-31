@@ -1,0 +1,42 @@
+---
+import Photo from './Photo.astro';
+import { name, usd, type Phone } from '../lib/specs.ts';
+const { c } = Astro.props as { c: Phone };
+---
+<div class="card phonecard" data-id={c.id} data-name={name(c)} data-price={c.msrp} data-weight={c.weight} data-battery={c.battery ?? 0} data-display={c.display}><Photo phone={c} /><h3><a href={`/phones/${c.id}/`}>{name(c)}</a></h3><span class="price">{usd(c.msrp)}</span><small>{c.version}</small>
+<dl class="facts"><div><dt>Screen</dt><dd>{c.display} in</dd></div><div><dt>Weight</dt><dd>{c.weight.toFixed(1)} oz</dd></div>{c.battery ? <div><dt>Battery</dt><dd>{c.battery.toLocaleString('en-US')} mAh</dd></div> : <div><dt>Video</dt><dd>{c.videoHours} hours</dd></div>}</dl>
+<button type="button" class="add" aria-pressed="false"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/><path d="m5 12.500 4.500 4.500L19 7.500"/></svg>Compare<span class="sr"> the {name(c)}</span></button></div>
+<script>
+// Phones picked on any list wait in a tray at the bottom of the screen, up to four, until the visitor compares them.
+interface Pick { id: string; name: string; src: string; style: string; logo?: string; }
+const KEY = 'picked', MAX = 4;
+const read = (): Pick[] => { try { const l = JSON.parse(sessionStorage.getItem(KEY) ?? '[]'); return Array.isArray(l) ? l.slice(0, MAX) : []; } catch { return []; } };
+let picked = read();
+const tray = document.createElement('section'); tray.className = 'tray'; tray.setAttribute('aria-label', 'Phones to compare'); tray.hidden = true;
+const row = document.createElement('div'), list = document.createElement('ul'), go = document.createElement('a'), clear = document.createElement('button'), say = document.createElement('p');
+row.className = 'wrap'; go.className = 'btn'; clear.type = 'button'; clear.className = 'clear'; clear.textContent = 'Clear'; say.setAttribute('role', 'status'); say.className = 'sr';
+row.append(list, clear, go); tray.append(row); document.body.append(tray, say);
+const cards = [...document.querySelectorAll<HTMLElement>('.phonecard')];
+function draw() {
+  tray.hidden = !picked.length; document.body.classList.toggle('has-tray', !!picked.length);
+  list.replaceChildren(...picked.map((p) => {
+    const li = document.createElement('li'), x = document.createElement('button'), n = document.createElement('span'), ph = document.createElement('span');
+    ph.className = 'ph'; if (p.src) { const i = new Image(); i.referrerPolicy = 'no-referrer'; i.alt = ''; i.style.cssText = p.style; i.src = p.src; ph.append(i); }
+    if (p.logo) { const m = new Image(); m.className = 'corner'; m.alt = ''; m.src = p.logo; ph.append(m); }
+    n.textContent = p.name; x.type = 'button'; x.setAttribute('aria-label', `Remove ${p.name}`); x.textContent = '×'; x.onclick = () => set(picked.filter((y) => y.id !== p.id), `${p.name} removed`);
+    li.append(ph, n, x); return li;
+  }));
+  go.innerHTML = picked.length > 1 ? `Compare ${picked.length}<span>&nbsp;phones</span>` : 'Pick one more';
+  if (picked.length > 1) { go.href = `/compare/?phones=${picked.map((p) => p.id).join(',')}`; go.removeAttribute('aria-disabled'); } else { go.removeAttribute('href'); go.setAttribute('aria-disabled', 'true'); }
+  cards.forEach((c) => { const b = c.querySelector<HTMLButtonElement>('.add')!, on = picked.some((p) => p.id === c.dataset.id); b.setAttribute('aria-pressed', String(on)); b.disabled = !on && picked.length >= MAX; });
+}
+function set(next: Pick[], words: string) { picked = next; try { sessionStorage.setItem(KEY, JSON.stringify(picked)); } catch {} draw(); say.textContent = `${words}. ${picked.length} of ${MAX} chosen.`; }
+cards.forEach((c) => c.querySelector('.add')!.addEventListener('click', () => {
+  const { id = '', name = '' } = c.dataset, img = c.querySelector<HTMLImageElement>('.ph img:not(.corner)');
+  if (picked.some((p) => p.id === id)) set(picked.filter((p) => p.id !== id), `${name} removed`);
+  else if (picked.length < MAX) set([...picked, { id, name, src: img?.currentSrc || img?.src || '', style: img?.style.cssText ?? '', logo: c.querySelector<HTMLImageElement>('.corner')?.src }], `${name} added`);
+}));
+clear.onclick = () => set([], 'List cleared');
+addEventListener('pageshow', (e) => { if (e.persisted) { picked = read(); draw(); } });
+draw();
+</script>

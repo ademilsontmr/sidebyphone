@@ -1,0 +1,39 @@
+---
+import Base from '../layouts/Base.astro';
+import SiteNav from '../components/SiteNav.astro';
+import Share from '../components/Share.astro';
+const mail = 'smartxdigitalx@gmail.com';
+const cards = [
+  ['Correction', 'Report a mistake', 'A wrong price, spec or photo, or a broken page.'],
+  ['Suggestion', 'Suggest something', 'A phone, a comparison or a feature you miss here.'],
+  ['Rights', 'Rights and trademarks', 'You own something shown here and want it changed.'],
+  ['Privacy', 'Privacy request', 'See, correct or delete what you sent us.'],
+];
+---
+<Base title="Contact SideByPhone: Corrections and Questions" description="Contact SideByPhone to report an error, suggest a phone or ask about the site. We are independent and cannot help with sales, repairs or orders." page={{ '@type': 'ContactPage' }} crumbs={[['Contact', '/contact/']]}>
+  <div class="wrap">
+  <h1 style="margin-top:1rem">Contact us</h1>
+  <p class="lead">We read everything. Corrections go to the front of the line.</p>
+  <Share title="Contact SideByPhone" />
+  <div class="aside-grid"><div class="prose">
+  <div class="mail"><span>Write to us at</span><a href={`mailto:${mail}?subject=SideByPhone`}>{mail}</a><button class="btn blue" id="cp" type="button" data-e={mail}>Copy address</button></div>
+  <h2>What is it about?</h2>
+  <p>Each card opens an email with the subject filled in, which helps us sort the inbox.</p>
+  <ul class="topics">{cards.map(([s, h, p]) => <li><a class="card" href={`mailto:${mail}?subject=${encodeURIComponent(`SideByPhone: ${s}`)}`}><b>{h}</b><span>{p}</span></a></li>)}</ul>
+  <h2>Reporting a mistake</h2>
+  <p>Three things make it much faster to fix:</p>
+  <ol><li>The address of the page</li><li>What is wrong, and what it should say</li><li>A link to a source, if you have one</li></ol>
+  <p>Prices change during the year, so a recent change may not have reached us yet. Each phone page lists the sources we used.</p>
+  <h2>Rights holders</h2>
+  <p>If you own a right and believe something here should be changed, such as a photo, tell us which item, on which page, and what right you hold. We answer these before anything else except errors.</p>
+  <h2>What we cannot do</h2>
+  <p>We are not a store, a carrier or a phone manufacturer. We cannot sell you a phone, unlock one, book a repair or handle a warranty claim. For those, contact the store, your carrier or the manufacturer.</p>
+  <p>Please do not send passwords, payment details or documents. We never need them. What happens to your message is explained in the <a href="/privacy/">privacy policy</a>.</p>
+  </div>
+  <SiteNav /></div>
+  </div>
+</Base>
+<script>
+const b = document.querySelector<HTMLButtonElement>('#cp')!;
+b.addEventListener('click', async () => { try { await navigator.clipboard.writeText(b.dataset.e!); b.textContent = 'Address copied'; } catch { b.textContent = 'Could not copy'; } setTimeout(() => (b.textContent = 'Copy address'), 2500); });
+</script>

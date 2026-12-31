@@ -1,0 +1,43 @@
+---
+import Base from '../layouts/Base.astro';
+import PhoneGrid from './PhoneGrid.astro';
+import ArticleCard from './ArticleCard.astro';
+import PairCard from './PairCard.astro';
+import { list as articles, some } from '../lib/articles.ts';
+import { phones, byId, pairs, type Type } from '../lib/data.ts';
+import { listSchema } from '../lib/schema.ts';
+import { and, lead as leaders, name, usd, type Phone } from '../lib/specs.ts';
+const { t } = Astro.props as { t: Type };
+const list = phones.filter((c) => c.group === t.group).sort((a, b) => a.msrp - b.msrp);
+const mine = pairs.filter((p) => byId(p.a).group === t.group);
+const say = t.name.toLowerCase(), many = (l: Phone[], s: string, p: string) => (l.length > 1 ? p : s);
+const price = leaders(list, (c) => c.msrp, true), battery = leaders(list, (c) => c.battery), light = leaders(list, (c) => c.weight, true), screen = leaders(list, (c) => c.display);
+const facts = ([
+  [`What is the cheapest ${t.one} here?`, price, `${many(price.who, 'costs', 'cost')} ${usd(price.best)} without a carrier.`],
+  [`Which ${t.one} has the biggest battery?`, battery, `${many(battery.who, 'has', 'have')} ${battery.best.toLocaleString('en-US')} mAh.`],
+  [`Which ${t.one} is the lightest?`, light, `${many(light.who, 'weighs', 'weigh')} ${light.best.toFixed(1)} oz.`],
+  [`Which ${t.one} has the biggest screen?`, screen, `${many(screen.who, 'has', 'have')} a ${screen.best}-inch screen.`],
+] as [string, ReturnType<typeof leaders>, string][]).filter(([, l]) => l.of > 1);
+const sorts = [['price', 'Lowest price'], ['battery', 'Biggest battery'], ['weight', 'Lightest'], ['display', 'Biggest screen']];
+const reads = some((await articles('guides')).filter((a) => a.data.types.includes(t.path)));
+---
+<Base title={t.title} description={`${t.intro} ${list.length} models with photos, prices and specs.`} image={list[0]?.photo} page={{ '@type': 'CollectionPage', mainEntity: listSchema(t.name, list.map((c) => [name(c), `/phones/${c.id}/`])) }} crumbs={[[t.name, t.path]]}>
+  <div class="wrap"><h1 style="margin-top:1rem">Compare {say}</h1><p class="lead">{t.intro}</p>
+  <div class="slide"><div class="sort" role="group" aria-label="Sort phones">{sorts.map(([k, l]) => <button class="chip" type="button" data-sort={k} aria-pressed="false">{l}</button>)}</div><button type="button" class="next" aria-label="Show more sorting options" hidden><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button></div>
+  <section class="block" style="padding-top:.25rem"><h2 class="sr">{t.name}</h2><PhoneGrid phones={list} /></section>
+  {mine.length > 0 && <section class="block" id="compared"><h2>{t.name} compared</h2><div class="grid rail">{mine.map((p) => <PairCard p={p} />)}</div></section>}
+  {facts.length > 0 && <section class="block"><h2>Quick answers</h2><div class="picks">{facts.map(([q, l, rest]) => <div class="card"><h3>{q}</h3><p>The {and(l.who.map(name))} {rest}{q.includes('battery') && l.of < list.length && ' Phones whose maker lists no battery size are left out.'}</p></div>)}</div><p class="credit">Among the {list.length} {say} on this page, in the version we compare. <a href="/methodology/">Where the data comes from</a></p></section>}
+  {reads.length > 0 && <section class="block"><div class="sec-h"><h2>Guides for {say}</h2><a href="/guides/">All guides</a></div><div class="grid rail phone-3">{reads.map((a) => <ArticleCard a={a} />)}</div></section>}
+  <p class="credit" style="margin-top:1.5rem">Photos: manufacturers. The version pictured can differ from the one compared.</p></div>
+</Base>
+<script>
+// The arrow shows only while there are buttons hidden past the right edge.
+const row = document.querySelector<HTMLElement>('.slide .sort')!, next = document.querySelector<HTMLButtonElement>('.next')!;
+const arrow = () => { next.hidden = row.scrollLeft + row.clientWidth >= row.scrollWidth - 4; };
+row.addEventListener('scroll', arrow, { passive: true });
+new ResizeObserver(arrow).observe(row);
+document.fonts?.ready.then(arrow);
+next.addEventListener('click', () => row.scrollBy({ left: row.clientWidth * 0.7, behavior: matchMedia('(prefers-reduced-motion:reduce)').matches ? 'auto' : 'smooth' }));
+const b = [...document.querySelectorAll<HTMLButtonElement>('[data-sort]')];
+b.forEach((x) => x.addEventListener('click', () => { const k = x.dataset.sort!; b.forEach((y) => y.setAttribute('aria-pressed', String(x === y))); document.querySelectorAll('.phones').forEach((g) => { g.append(...[...g.querySelectorAll('.phonecard')].sort((m, n) => { const v = (e: Element) => +((e as HTMLElement).dataset[k] || 0); return k === 'battery' || k === 'display' ? v(n) - v(m) : v(m) - v(n); })); g.dispatchEvent(new Event('relist')); }); }));
+</script>

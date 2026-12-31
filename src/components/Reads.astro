@@ -1,0 +1,15 @@
+---
+// Three articles right above the footer: first the ones about these phones, then about their type, then the newest.
+import ArticleCard from './ArticleCard.astro';
+import { list, phoneRest, type Article } from '../lib/articles.ts';
+import { byId, typeOf } from '../lib/data.ts';
+import type { Phone } from '../lib/specs.ts';
+const { phones, skip = [] } = Astro.props as { phones: Phone[]; skip?: Article[] };
+const types = phones.map((c) => typeOf(c).path);
+const near = ({ data: d }: Article) => (d.phones.some((id) => phones.some((c) => c.id === id)) ? 0 : 'types' in d && d.types.some((t: string) => types.includes(t)) ? 1 : d.phones.some((id) => types.includes(typeOf(byId(id)).path)) ? 2 : 3);
+const sort = (l: Article[]) => l.sort((a, b) => near(a) - near(b) || b.data.date.localeCompare(a.data.date) || a.data.order - b.data.order);
+const [news, guides] = (await Promise.all([list('news'), list('guides')])).map((l) => sort(l.filter((a) => !skip.some((s) => s.id === a.id))));
+// Always at least one of each kind.
+const first = [guides[0], news[0]].filter((a) => !!a), reads = sort([...first, ...sort([...guides.slice(1), ...news.slice(1)]).slice(0, 3 - first.length)]);
+---
+{reads.length > 0 && <aside class="more-reads sec tint" aria-label="News and guides"><div class="wrap"><div class="sec-h"><h2>News and guides</h2><span class="all wide">{news.length > 0 && <a href="/news/">All news</a>}{guides.length > 0 && <a href="/guides/">All guides</a>}</span></div><div class={`grid rail phone-${phoneRest(skip.length)}`}>{reads.map((a) => <ArticleCard a={a} />)}</div></div></aside>}

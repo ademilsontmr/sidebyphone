@@ -1,0 +1,22 @@
+---
+import PhoneCard from './PhoneCard.astro';
+import type { Phone } from '../lib/specs.ts';
+const { phones } = Astro.props as { phones: Phone[] };
+---
+<div class="phones byeight">{phones.map((c) => <PhoneCard c={c} />)}</div>
+<script>
+// Eight phones at a time, and eight more on each click. A search shows every match.
+const STEP = 8;
+document.querySelectorAll<HTMLElement>('.byeight').forEach((g) => {
+  let shown = STEP; const list = () => [...g.querySelectorAll<HTMLElement>('.phonecard')];
+  const b = document.createElement('button'); b.type = 'button'; b.className = 'more'; g.after(b);
+  const draw = () => {
+    const all = g.hasAttribute('data-all'), cards = list(), left = all ? 0 : cards.length - shown;
+    cards.forEach((c, i) => c.classList.toggle('off', !all && i >= shown));
+    b.hidden = left <= 0; b.textContent = `Show ${Math.min(STEP, left)} more`;
+    const h = g.parentElement!.querySelector('h2')?.textContent; if (h) b.setAttribute('aria-label', `${b.textContent} ${h.toLowerCase()}`);
+  };
+  b.onclick = () => { const next = list()[shown]; shown += STEP; draw(); next?.querySelector('a')?.focus({ preventScroll: true }); };
+  g.addEventListener('relist', draw); draw(); g.classList.add('live');
+});
+</script>

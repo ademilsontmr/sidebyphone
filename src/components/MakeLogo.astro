@@ -1,0 +1,8 @@
+---
+// The drawings are from Simple Icons (CC0) and Wikimedia Commons (public domain). A brand without a file in public/makes/ shows its name.
+import { existsSync } from 'node:fs';
+import { makeSlug } from '../lib/data.ts';
+const { make } = Astro.props as { make: string };
+const file = `/makes/${makeSlug(make)}.svg`;
+---
+<span class="mk" aria-hidden="true">{existsSync(`public${file}`) ? <img src={file} alt="" width="64" height="64" decoding="async" /> : <b>{make}</b>}</span>

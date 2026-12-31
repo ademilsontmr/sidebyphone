@@ -1,0 +1,30 @@
+---
+import Base from '../layouts/Base.astro';
+import Share from '../components/Share.astro';
+import SiteNav from '../components/SiteNav.astro';
+---
+<Base title="Disclaimer: Independent Phone Comparisons" description="SideByPhone is independent and not affiliated with or endorsed by any phone manufacturer, store or carrier. Read about names, photos, prices and specs." crumbs={[['Disclaimer', '/disclaimer/']]}>
+  <div class="wrap">
+  <h1 style="margin-top:1rem">Disclaimer</h1>
+  <p class="lead">We compare phones. We do not make them, sell them or speak for the companies that do.</p>
+  <Share title="Disclaimer" />
+  <div class="aside-grid"><div class="prose">
+  <dl class="tiles four"><div><dt>Official manufacturer site</dt><dd>No</dd></div><div><dt>Endorsed by a brand</dt><dd>No</dd></div><div><dt>Sells phones</dt><dd>No</dd></div><div><dt>Sends your details to stores</dt><dd>No</dd></div></dl>
+<h2>No connection to manufacturers</h2>
+  <p>SideByPhone is independent. It is not owned by, affiliated with, endorsed by or sponsored by any phone manufacturer, store or carrier. For official information, go to the manufacturer's website.</p>
+  <h2>Names, logos and photos</h2>
+  <p>Brand names, model names and logos are trademarks of their owners. We use them only to identify the phones we compare.</p>
+  <p>Phone photos are the manufacturers' own images. They load from the manufacturers' websites and are credited to them. A photo can show a different version, color or storage version from the phone in the comparison.</p>
+  <p>If you hold a right and object to something, <a href="/contact/">write to us</a> and we will look at it promptly.</p>
+  <h2>Prices</h2>
+  <p>Prices are the maker's US list price for one version of each phone, unlocked. They leave out taxes, trade-in credit, carrier deals and accessories. Makers and stores change prices often, so confirm the total before you pay.</p>
+  <h2>Specs</h2>
+  <p>Specs come from manufacturers and from GSMArena, and sources sometimes disagree. Our <a href="/methodology/">methodology</a> explains how we choose. Makers also sell different versions of one phone around the world. Ours are the ones sold in the United States, as far as the source says.</p>
+  <h2>Water, networks and carriers</h2>
+  <p>A water rating describes a lab test on a new phone, and it is not a promise that the phone survives a pool or the sea. We do not check which carriers support each phone, so ask yours before you buy.</p>
+  <h2>Not professional advice</h2>
+  <p>Nothing here is financial or legal advice. Try the phone in a store when you can, and read the return policy.</p>
+  </div>
+  <SiteNav /></div>
+  </div>
+</Base>

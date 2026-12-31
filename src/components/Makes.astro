@@ -1,0 +1,14 @@
+---
+import MakeLogo from './MakeLogo.astro';
+import { MAKES } from '../lib/data.ts';
+---
+<div class="makes"><div class="sec-h"><h2>Browse by brand</h2><div class="arrows" hidden><button type="button" aria-label="Previous brands"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg></button><button type="button" aria-label="More brands"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button></div></div>
+<ul>{MAKES.map((m) => <li><a href={m.path}><MakeLogo make={m.make} />{m.make}</a></li>)}</ul></div>
+<script>
+// The arrows show only while there are brands past the edges.
+const row = document.querySelector<HTMLElement>('.makes ul')!, box = document.querySelector<HTMLElement>('.arrows')!, [prev, next] = box.querySelectorAll('button');
+const draw = () => { box.hidden = row.scrollWidth <= row.clientWidth + 4; prev.disabled = row.scrollLeft < 4; next.disabled = row.scrollLeft + row.clientWidth >= row.scrollWidth - 4; };
+const go = (d: number) => row.scrollBy({ left: d * row.clientWidth * 0.8, behavior: matchMedia('(prefers-reduced-motion:reduce)').matches ? 'auto' : 'smooth' });
+prev.addEventListener('click', () => go(-1)); next.addEventListener('click', () => go(1));
+row.addEventListener('scroll', draw, { passive: true }); new ResizeObserver(draw).observe(row);
+</script>

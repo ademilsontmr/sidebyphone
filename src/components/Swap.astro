@@ -1,0 +1,20 @@
+---
+// Changes one phone of a comparison, or adds one. A written comparison opens its page. The rest open the tool.
+import { phones, GROUPS, pairs, slug } from '../lib/data.ts';
+import { name, type Phone } from '../lib/specs.ts';
+import PickPhone from './PickPhone.astro';
+const { phone, keep, label } = Astro.props as { phone?: Phone; keep: Phone[]; label: string };
+const page = (r: Phone) => { const p = phone && pairs.find((x) => [x.a, x.b].includes(keep[0].id) && [x.a, x.b].includes(r.id)); return p ? `/compare/${slug(p)}/` : undefined; };
+const id = `swap-${phone?.id ?? 'add'}`;
+---
+<label class="sr" for={id}>{label}</label>
+<select id={id} class="swap" data-pick={phone ? `Change the ${phone.model}` : 'Add a phone'} data-keep={keep.map((c) => c.id).join()} data-first={phone && keep[0] && phone.id === Astro.props.first ? '1' : undefined}>{!phone && <option value="">Add a phone</option>}{GROUPS.map((g) => { const l = phones.filter((c) => c.group === g && !keep.includes(c)).sort((x, y) => name(x).localeCompare(name(y))); return l.length > 0 && <optgroup label={g}>{l.map((c) => <option value={c.id} selected={c === phone} data-page={page(c)}>{name(c)}</option>)}</optgroup>; })}</select>
+<PickPhone />
+<script>
+const go = (e: HTMLSelectElement) => { const o = e.selectedOptions[0], k = e.dataset.keep!; if (o.value) location.href = o.dataset.page ?? `/compare/?phones=${e.dataset.first ? `${o.value},${k}` : `${k},${o.value}`}`; };
+document.querySelectorAll<HTMLSelectElement>('select.swap').forEach((e) => {
+  const was = e.value; e.addEventListener('change', () => { if (e.value !== was) go(e); });
+  // Back from another page: the list shows this page's phone again.
+  addEventListener('pageshow', () => { e.value = was; });
+});
+</script>

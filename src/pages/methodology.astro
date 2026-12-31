@@ -1,0 +1,27 @@
+---
+import Base from '../layouts/Base.astro';
+---
+<Base title="Where Our Phone Data Comes From" description="How SideByPhone collects phone prices and specs, which version we compare and what numbers such as mAh and megapixels leave out." crumbs={[['Where the data comes from', '/methodology/']]}>
+  <div class="wrap prose">
+  <h1 style="margin-top:1rem">Where the data comes from</h1>
+  <h2>One version per phone</h2>
+  <p>Most phones come with several amounts of storage. We compare one of each, usually the lowest-priced version on sale, and name it under the phone in every table. The price, storage and RAM belong to that version.</p>
+  <h2>Prices</h2>
+  <p>The price is the maker's US list price for an unlocked phone, before tax. We leave out sales, trade-in credit and carrier discounts, because they change every week and depend on your plan. You will often find a phone for less than the price here.</p>
+  <h2>Sources</h2>
+  <p>Prices come from the maker's own US store. Specs come from the maker's website when we can read them there, and from <a href="https://www.gsmarena.com/" rel="noopener">GSMArena</a>, a phone database, for the rest. When the two disagree, we use the maker's number. Every phone page lists its sources. If we could not find a number, the table says "Not listed" instead of guessing.</p>
+  <h2>Batteries</h2>
+  <p>Battery size in mAh says how much charge a phone holds, not how long it lasts. A phone with a smaller battery can last longer when its chip and screen use less. Apple does not publish battery size, so for iPhones we also show Apple's own hours of video playback. Other makers measure differently, so we never compare those hours across brands.</p>
+  <p>The iPhone 18 Pro and Pro Max have no battery size here because the figure for the US model is not official.</p>
+  <h2>Cameras</h2>
+  <p>More megapixels do not mean better photos, so we never shade a megapixel number as better. Optical zoom is different: a longer telephoto lens does bring you closer without losing detail.</p>
+  <h2>Brightness and charging</h2>
+  <p>Peak brightness is the maker's best case, usually for a small part of the screen in strong sun. Charging power is the highest the phone accepts, and reaching it usually takes a charger sold separately.</p>
+  <h2>How we mark the better number</h2>
+  <p>We shade a value only when higher or lower is clearly better and every phone in the table has one. Screen size, height, width and thickness are never shaded, because the right one depends on your hand and your pocket.</p>
+  <h2>Sizes and weights</h2>
+  <p>Most makers publish millimeters and grams. We convert them to inches and ounces. For a foldable, the main size is the phone open, and the folded size has its own rows.</p>
+  <h2>Photos</h2>
+  <p>Photos are the manufacturers' own studio images, loaded from their websites and credited to them. They can show a different color or storage version. When a photo shows a sister model, the page says so.</p>
+  </div>
+</Base>

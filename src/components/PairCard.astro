@@ -1,0 +1,9 @@
+---
+// A written comparison (p), or two phones that open in the comparison tool (two, with a line made from their numbers).
+import Photo from './Photo.astro';
+import { byId, slug, title } from '../lib/data.ts';
+import { name, versus, type Phone } from '../lib/specs.ts';
+const { p, two } = Astro.props as { p?: Parameters<typeof slug>[0] & { summary: string }; two?: [Phone, Phone] };
+const [a, b] = two ?? [byId(p!.a), byId(p!.b)];
+---
+<a class="card pair" href={p ? `/compare/${slug(p)}/` : `/compare/?phones=${a.id},${b.id}`} rel={p ? undefined : 'nofollow'}><span class="two"><Photo phone={a} /><Photo phone={b} /><span class="vs" aria-hidden="true">VS</span></span><h3>{p ? title(p) : `${name(a)} vs ${name(b)}`}</h3><p>{p ? p.summary : versus(a, b)}</p></a>
