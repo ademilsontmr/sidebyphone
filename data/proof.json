@@ -4754,5 +4754,87 @@
    "https://store.google.com/gb/product/pixel_10",
    "From £399 £699 Save £300 or £11.08/month with 36-month financing"
   ]
+ },
+ "google-pixel-10-pro": {
+  "msrp": [
+   "https://store.google.com/us/config/pixel_10_pro?hl=en-US",
+   "Choose your storage space 1 128 GB $999 256 GB From $1,199"
+  ],
+  "storage": [
+   "https://store.google.com/us/config/pixel_10_pro?hl=en-US",
+   "Choose your storage space 1 128 GB $999 256 GB From $1,199"
+  ],
+  "ram": [
+   "https://support.google.com/pixelphone/answer/7158570?hl=en",
+   "Memory 16 GB RAM Storage [US]: 128 GB"
+  ],
+  "display": [
+   "https://support.google.com/pixelphone/answer/7158570?hl=en",
+   "6.3-inch (161 mm) Super Actua display 1 20:9 aspect ratio 1280 x 2856 LTPO OLED at 495 PPI Smooth Display (1-120 Hz)"
+  ],
+  "ppi": [
+   "https://support.google.com/pixelphone/answer/7158570?hl=en",
+   "6.3-inch (161 mm) Super Actua display 1 20:9 aspect ratio 1280 x 2856 LTPO OLED at 495 PPI Smooth Display (1-120 Hz)"
+  ],
+  "refresh": [
+   "https://support.google.com/pixelphone/answer/7158570?hl=en",
+   "6.3-inch (161 mm) Super Actua display 1 20:9 aspect ratio 1280 x 2856 LTPO OLED at 495 PPI Smooth Display (1-120 Hz)"
+  ],
+  "nits": [
+   "https://support.google.com/pixelphone/answer/7158570?hl=en",
+   "Up to 2200 nits (HDR) and up to 3300 nits (peak brightness)"
+  ],
+  "height": [
+   "https://store.google.com/gb/product/pixel_10_pro_specs?hl=en-GB",
+   "152.8 mm (height) x 72 mm (width) x 8.6 mm (depth) 207 g"
+  ],
+  "width": [
+   "https://store.google.com/gb/product/pixel_10_pro_specs?hl=en-GB",
+   "152.8 mm (height) x 72 mm (width) x 8.6 mm (depth) 207 g"
+  ],
+  "depth": [
+   "https://store.google.com/gb/product/pixel_10_pro_specs?hl=en-GB",
+   "152.8 mm (height) x 72 mm (width) x 8.6 mm (depth) 207 g"
+  ],
+  "weight": [
+   "https://support.google.com/pixelphone/answer/7158570?hl=en",
+   "Weight 7.3 oz 207 g"
+  ],
+  "battery": [
+   "https://support.google.com/pixelphone/answer/7158570?hl=en",
+   "Typical 4870 mAh (minimum 4707 mAh)"
+  ],
+  "wired": [
+   "https://support.google.com/pixelphone/answer/7158570?hl=en",
+   "Fast charging up to 55% in about 30 minutes using 30W USB-C PPS charger or higher"
+  ],
+  "wireless": [
+   "https://support.google.com/pixelphone/answer/7158570?hl=en",
+   "Pixelsnap wireless charging (Qi2-certified) up to 15W"
+  ],
+  "mainMp": [
+   "https://support.google.com/pixelphone/answer/7158570?hl=en",
+   "50 MP wide 48 MP ultrawide with Macro Focus 48 MP 5x telephoto lens"
+  ],
+  "ultrawideMp": [
+   "https://support.google.com/pixelphone/answer/7158570?hl=en",
+   "50 MP wide 48 MP ultrawide with Macro Focus 48 MP 5x telephoto lens"
+  ],
+  "teleMp": [
+   "https://support.google.com/pixelphone/answer/7158570?hl=en",
+   "50 MP wide 48 MP ultrawide with Macro Focus 48 MP 5x telephoto lens"
+  ],
+  "zoom": [
+   "https://support.google.com/pixelphone/answer/7158570?hl=en",
+   "50 MP wide 48 MP ultrawide with Macro Focus 48 MP 5x telephoto lens"
+  ],
+  "frontMp": [
+   "https://support.google.com/pixelphone/answer/7158570?hl=en",
+   "42 MP Dual PD selfie camera with autofocus"
+  ],
+  "market": [
+   "https://store.google.com/gb/product/pixel_10_pro",
+   "Pixel 10 Pro From £699 £899 Save £200"
+  ]
  }
 }

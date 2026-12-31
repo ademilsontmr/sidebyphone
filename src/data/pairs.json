@@ -864,5 +864,63 @@
     "Screen size is 6.3 inches on both. The 10a weighs 6.5 oz and holds 5,100 mAh, while the Pixel 10 weighs 7.2 oz with 4,970 mAh. Capacity alone doesn't tell you which lasts longer.\n\nOnly the 10a accepts a plastic SIM in the US."
    ]
   ]
+ },
+ {
+  "a": "google-pixel-10-pro",
+  "b": "google-pixel-11-pro",
+  "summary": "Save $100 with the Pixel 10 Pro and get more RAM, or pay it for the Pixel 11 Pro's doubled storage and quicker wireless charging.",
+  "pickA": [
+   "You want to spend $999 instead of $1,099",
+   "128GB is enough for your photos and apps",
+   "You'd take 16GB of RAM over 12GB"
+  ],
+  "pickB": [
+   "Double the room, 256GB, is worth $100 to you",
+   "A wireless charger rated up to 25W appeals to you",
+   "You want the newer Tensor G6 chip"
+  ],
+  "text": [
+   [
+    "Storage decides most of this",
+    "The Pixel 10 Pro lists at $999 with 128GB, and the Pixel 11 Pro at $1,099 with 256GB.\n\nIf you shoot a lot of video, the extra room is probably worth the $100. If your phone never gets close to full, keep the money."
+   ],
+   [
+    "Memory, chip and charging",
+    "You get 16GB of RAM in this version of the Pixel 10 Pro and 12GB in the 256GB Pixel 11 Pro. The newer phone answers with the Tensor G6, one step past the G5.\n\nOn a wireless charger, the Pixel 11 Pro goes up to 25W against 15W. With a cable, both reach 30W."
+   ],
+   [
+    "Screen and cameras are close",
+    "Both have a 6.3-inch screen at 1280 x 2856 pixels. Peak brightness is 3,600 nits on the newer one and 3,300 on the older.\n\nThe listed camera resolutions match: 50 MP main, 48 MP ultrawide, 48 MP telephoto with 5x optical zoom and 42 MP in front. That doesn't mean the photos look alike."
+   ]
+  ]
+ },
+ {
+  "a": "google-pixel-10-pro",
+  "b": "google-pixel-10",
+  "summary": "The Pixel 10 Pro costs $200 more for a sharper screen, more RAM and higher-resolution cameras. Zoom reach and charging speeds match.",
+  "pickA": [
+   "You crop your zoom and wide shots and want 48 MP to work with",
+   "You want the 42 MP front camera for selfies and calls",
+   "You'd like 16GB of RAM for a phone you plan to keep"
+  ],
+  "pickB": [
+   "You want to pay $799 instead of $999",
+   "5x optical zoom matters to you, but not its megapixels",
+   "You'd rather have the 4,970 mAh battery"
+  ],
+  "text": [
+   [
+    "Where the $200 goes",
+    "The clearest gap is in the cameras. The Pro lists 48 MP on both the telephoto and the ultrawide, while the Pixel 10 lists 10.8 and 13 MP. In front, it's 42 MP against 10.5.\n\nOptical zoom is 5x on each, so the Pro doesn't reach farther on paper."
+   ],
+   [
+    "Screen and memory",
+    "Both screens measure 6.3 inches. The Pro's is sharper, at 495 pixels per inch against 422, and peaks at 3,300 nits against 3,000. That extra light helps when you're reading outside.\n\nRAM goes from 12GB to 16GB."
+   ],
+   [
+    "What you don't pay extra for",
+    "Each phone runs on the Tensor G5, carries an IP68 rating and gets 7 years of updates from Google. Charging tops out at 30W by cable and 15W wirelessly on both.\n\nThe Pro weighs 7.3 oz and the Pixel 10 7.2, a gap you're unlikely to notice."
+   ]
+  ]
  }
 ]

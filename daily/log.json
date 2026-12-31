@@ -17,5 +17,25 @@
    "https://www.gsmarena.com/google_pixel_10_5g-13979.php",
    "https://support.google.com/pixelphone/answer/7158570?hl=en"
   ]
+ },
+ {
+  "t": "2026-12-31T17:26:40.671Z",
+  "date": "2026-12-31",
+  "kind": "phone",
+  "path": "/phones/google-pixel-10-pro/",
+  "title": "Google Pixel 10 Pro",
+  "new": true,
+  "changed": true,
+  "facts": 20,
+  "what": [
+   "128GB, unlocked, comparada com Google Pixel 11 Pro e Google Pixel 10"
+  ],
+  "sources": [
+   "https://store.google.com/us/config/pixel_10_pro?hl=en-US",
+   "https://store.google.com/gb/product/pixel_10_pro",
+   "https://www.gsmarena.com/google_pixel_10_pro_5g-13987.php",
+   "https://support.google.com/pixelphone/answer/7158570?hl=en",
+   "https://store.google.com/gb/product/pixel_10_pro_specs?hl=en-GB"
+  ]
  }
 ]
