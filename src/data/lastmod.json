@@ -176,7 +176,7 @@
   "date": "2026-12-31"
  },
  "/flagship-phones/": {
-  "hash": "ee1e238982e5",
+  "hash": "395c840c8bb3",
   "date": "2026-12-31"
  },
  "/foldable-phones/": {
@@ -203,8 +203,12 @@
   "hash": "ce9348ccfc24",
   "date": "2026-12-31"
  },
+ "/guides/how-to-move-esim-to-new-phone/": {
+  "hash": "a0c75caffcbb",
+  "date": "2026-12-31"
+ },
  "/guides/": {
-  "hash": "233f4b3056ac",
+  "hash": "10a6f0245e82",
   "date": "2026-12-31"
  },
  "/guides/phone-water-resistance-ip-ratings/": {

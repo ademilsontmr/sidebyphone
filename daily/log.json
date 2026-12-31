@@ -58,5 +58,27 @@
    "https://cyberscoop.com/apple-patches-ios-27-3-1-zero-day-cve-2026-145459-mobilebackup/",
    "https://macdailynews.com/2026/12/23/u-s-cisa-issues-christmas-day-remediation-mandate-for-federal-agencies-to-secure-apple-devices/"
   ]
+ },
+ {
+  "t": "2026-12-31T17:34:55.714Z",
+  "date": "2026-12-31",
+  "kind": "guide",
+  "path": "/guides/how-to-move-esim-to-new-phone/",
+  "title": "How to Move an eSIM to a New Phone",
+  "new": true,
+  "changed": true,
+  "facts": 16,
+  "what": [],
+  "sources": [
+   "https://support.apple.com/en-us/118669",
+   "https://support.apple.com/123878",
+   "https://support.apple.com/126058",
+   "https://support.google.com/pixelphone/answer/16115951?hl=en&co=GENIE.Platform%3DAndroid",
+   "https://www.samsung.com/us/support/answer/ANS10001619/",
+   "https://www.verizon.com/support/knowledge-base-307034/",
+   "https://docs.fcc.gov/public/attachments/DOC-398483A1.pdf",
+   "https://consumer.ftc.gov/consumer-alerts/2019/10/sim-swap-scams-how-protect-yourself",
+   "https://support.google.com/pixelphone/answer/9449293?hl=en"
+  ]
  }
 ]
