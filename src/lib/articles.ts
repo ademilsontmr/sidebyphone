@@ -18,3 +18,5 @@ export const pages = (total: number) => Math.max(1, Math.ceil(total / PER_PAGE))
 export const pagePath = (k: Kind, n: number) => (n === 1 ? `/${k}/` : `/${k}/page/${n}/`);
 /** Page 2 and on. They only exist once there are more than nine articles. */
 export const morePages = async (k: Kind) => Array.from({ length: pages((await list(k)).length) - 1 }, (_, i) => ({ params: { n: String(i + 2) }, props: { n: i + 2 } }));
+/** A date for search engines: the day in New York, with its time zone ("2026-12-31T00:00:00-05:00"). */
+export const moment = (d: string) => `${d}T00:00:00${new Intl.DateTimeFormat('en-US', { timeZone: 'America/New_York', timeZoneName: 'longOffset' }).formatToParts(new Date(`${d}T05:00:00Z`)).find((x) => x.type === 'timeZoneName')!.value.slice(3)}`;

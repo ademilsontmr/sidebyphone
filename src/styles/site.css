@@ -109,7 +109,7 @@ a.card:hover,.phonecard:hover{box-shadow:var(--lift);border-color:#b9cbe6}a.card
 /* fuel */
 .fuel{background:var(--wash);border:1px solid var(--line);border-radius:var(--r);padding:1.1rem}.fuel .in{display:grid;gap:.9rem;margin-bottom:1.1rem}@media(min-width:48rem){.fuel{padding:1.6rem}.fuel .in{grid-template-columns:repeat(3,1fr)}}.fuel label{font-weight:600;color:var(--ink);font-size:.92rem}.fuel input{margin-top:.3rem}.fuel output{display:block;margin-top:.9rem;color:var(--ink);font-weight:550;max-width:68ch}
 /* phone page */
-.phone-top{display:grid;gap:1.25rem;margin:1.5rem 0 0;align-items:center}@media(min-width:56rem){.phone-top{grid-template-columns:1.1fr 1fr;gap:3rem}}.against{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:.5rem .75rem}.against label{grid-column:1/-1;font-weight:600;color:var(--ink)}.against select,.against .pickb{min-height:3.25rem;font-weight:600}.phone-top figure{margin:0}.phone-top .ph{outline:1px solid var(--line);outline-offset:-1px;border-radius:18px}figcaption,.credit{font-size:.82rem;margin-top:.5rem;color:var(--text)}
+.phone-top{display:grid;gap:1.25rem;margin:1.5rem 0 0;align-items:center}@media(min-width:56rem){.phone-top{grid-template-columns:1.1fr 1fr;gap:3rem}}.against{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:.5rem .75rem}.against label{grid-column:1/-1;font-weight:600;color:var(--ink)}.against select,.against .pickb{min-height:3.25rem;font-weight:600}.phone-top figure{margin:0}.phone-top .ph{outline:1px solid var(--line);outline-offset:-1px;border-radius:18px}.phone-top .ph img,.article figure .ph img{mix-blend-mode:multiply}figcaption,.credit{font-size:.82rem;margin-top:.5rem;color:var(--text)}
 .tiles{display:grid;grid-template-columns:repeat(2,1fr);gap:.75rem;margin:1.4rem 0}.tiles div{background:var(--wash);border-radius:12px;padding:.8rem 1rem}.tiles dt{font-size:.86rem}.tiles dd{margin:0;font:650 1.3rem var(--head);color:var(--ink)}
 .src{font-size:.92rem;padding-left:1.2rem}
 .prose h2{margin:2.25rem 0 .75rem}
@@ -144,7 +144,7 @@ footer h2{font:650 .95rem var(--head);letter-spacing:0;margin-bottom:.4rem}foote
 main:has(>.sec.tint:last-child)+footer{margin-top:0;border-top:0}@media(min-width:64rem){footer{padding-bottom:1.5rem}}
 @media(prefers-reduced-motion:no-preference){@view-transition{navigation:auto}::view-transition-group(root){animation-duration:.16s}a.card,.phonecard{transition:box-shadow .15s,border-color .15s,translate .15s}@media(hover:hover){a.card:hover,.phonecard:hover{translate:0 -2px}}}
 [hidden]{display:none!important}
-.crumbs a{display:inline-block;padding:.35rem 0}.crumbs{padding-top:.75rem}.src li{padding:.2rem 0}.src a{display:inline-block;padding:.15rem 0}
+.crumbs a{display:inline-block;padding:.35rem 0}.crumbs{padding-top:.75rem}.src li{padding:.2rem 0}.src a{display:inline-block;vertical-align:top;padding:.15rem 0}
 /* card lists that slide sideways on phones */
 @media(max-width:47.99rem){.rail{display:flex;gap:.75rem;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:1rem;margin-inline:-1rem;padding:.25rem 1rem 1.25rem;scrollbar-width:none}.rail::-webkit-scrollbar{display:none}.rail>*{flex:0 0 83%;scroll-snap-align:start}.rail>:only-child{flex-basis:100%}}
 /* articles on a phone: a short list, all in view, instead of tall cards to swipe */
@@ -240,3 +240,4 @@ main:has(>.sec.tint:last-child)+footer{margin-top:0;border-top:0}@media(min-widt
 /* A long name takes more lines: "Samsung G..." could be any of them. Both sides keep the same height. */
 .duel .pickb span,.slot .pickb span{white-space:normal;line-height:1.2}
 @media(max-width:47.99rem){.duel .pickb,.slot .pickb,.duel select,.slot select{min-height:4rem;padding-top:.3rem;padding-bottom:.3rem;font-size:.93rem;line-height:1.2}.duel dl{grid-template-columns:minmax(0,1fr)}.duel dl div{gap:.25rem;padding-inline:.3rem}.duel dt{font-size:.8rem}.duel dd{font-size:.9rem;letter-spacing:-.01em;white-space:normal;text-align:right}}
+.about-type{margin:-.25rem 0 1rem;max-width:46rem}

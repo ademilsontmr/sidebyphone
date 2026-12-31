@@ -1,27 +1,37 @@
 ---
 import Base from '../../layouts/Base.astro';
 import PhoneGrid from '../../components/PhoneGrid.astro';
-import { phones, GROUPS } from '../../lib/data.ts';
+import { phones, GROUPS, TYPES } from '../../lib/data.ts';
 import { listSchema } from '../../lib/schema.ts';
-import { name } from '../../lib/specs.ts';
+import { and, lead, name, usd, type Phone } from '../../lib/specs.ts';
 import { wordsOf } from '../../lib/words.ts';
 const words = Object.fromEntries(phones.map((c) => [c.id, wordsOf(c)]));
+type Top = ReturnType<typeof lead>;
+const who = (x: Top) => (x.who.length > 3 ? `${x.who.length} phones` : and(x.who.map(name)));
+const COLS: [string, (l: Phone[]) => Top, (v: number) => string][] = [
+  ['Largest screen', (l) => lead(l, (c) => c.display), (v) => `${v} in`],
+  ['Smallest screen', (l) => lead(l, (c) => c.display, true), (v) => `${v} in`],
+  ['Lightest', (l) => lead(l, (c) => c.weight, true), (v) => `${v} oz`],
+  ['Biggest battery', (l) => lead(l, (c) => c.battery), (v) => `${v.toLocaleString('en-US')} mAh`],
+];
+const rows = GROUPS.map((g) => ({ g, type: TYPES.find((t) => t.group === g)!, list: phones.filter((c) => c.group === g) })).map((r) => { const { list } = r; return { ...r, lo: lead(list, (c) => c.msrp, true), hi: lead(list, (c) => c.msrp) }; });
 const anchor = (g: string) => g.toLowerCase().replace(/\W+/g, '-');
 ---
 <Base title={`${phones.length} New Phones: Prices, Photos and Specs`} description={`Photos, list prices, screen sizes and weights of ${phones.length} new phones, by type. Each one says where it is sold.`} page={{ '@type': 'CollectionPage', mainEntity: listSchema('All phones', GROUPS.flatMap((g) => phones.filter((c) => c.group === g)).map((c) => [name(c), `/phones/${c.id}/`])) }} crumbs={[['All phones', '/phones/']]}>
   <div class="wrap"><h1 style="margin-top:1rem">All the phones we compare</h1><p class="lead">{phones.length} models, with the maker's US list price of the version we compare. The badge on each phone says where it is sold.</p>
   <div class="find"><label for="find">Find a phone</label><input type="search" id="find" data-words={JSON.stringify(words)} placeholder="Try Samsung, Pixel or foldable" autocomplete="off" spellcheck="false"><p id="none" role="status"></p></div>
   <nav class="jump" aria-label="On this page">{GROUPS.map((g) => <a href={`#${anchor(g)}`}>{g}</a>)}</nav>
-  {GROUPS.map((g) => <section class="block" id={anchor(g)}><h2>{g}</h2><PhoneGrid phones={phones.filter((c) => c.group === g)} /></section>)}
+  {rows.map(({ g, type, list, lo, hi }) => <section class="block" id={anchor(g)}><h2>{g}</h2><p class="about-type">{list.length} models. {lo.of < list.length ? `The ${lo.of} with a US list price` : 'List prices'} run from {usd(lo.best)} for the {who(lo)} to {usd(hi.best)} for the {who(hi)}. <a href={type.path}>Compare {type.name.toLowerCase()}</a></p><PhoneGrid phones={list} /></section>)}
+  <section class="block" id="numbers"><h2>Every type in numbers</h2><div class="scroll rules" tabindex="0" role="region" aria-label="Every type in numbers"><table style="min-width:46rem"><thead><tr><th scope="col">Type</th>{COLS.map(([h]) => <th scope="col">{h}</th>)}</tr></thead><tbody>{rows.map(({ g, type, list }) => <tr><th scope="row"><a href={type.path}>{g}</a></th>{COLS.map(([, get, say]) => { const x = get(list); return <td>{x.of && x.best ? <><b>{say(x.best)}</b><br />{who(x)}</> : '–'}</td>; })}</tr>)}</tbody></table></div><p class="credit">Among the {phones.length} phones on this page. Foldable phones are measured open. Apple does not publish battery capacity, so iPhones are left out of that column. <a href="/methodology/">Where the data comes from</a></p></section>
   <p class="credit" style="margin-top:1.5rem">Photos: manufacturers. The version pictured can differ from the one compared.</p></div>
-</Base>
 <script>
 import { match } from '../../lib/words.ts';
-const box = document.querySelector<HTMLInputElement>('#find')!, words = JSON.parse(box.dataset.words!) as Record<string, string>, none = document.getElementById('none')!, jump = document.querySelector<HTMLElement>('.jump')!;
+const box = document.querySelector<HTMLInputElement>('#find')!, words = JSON.parse(box.dataset.words!) as Record<string, string>, none = document.getElementById('none')!, jump = document.querySelector<HTMLElement>('.jump')!, numbers = document.getElementById('numbers')!;
 const run = () => {
   const q = box.value.trim(); let n = 0;
   document.querySelectorAll<HTMLElement>('.phones').forEach((g) => { let any = 0; g.querySelectorAll<HTMLElement>('.phonecard').forEach((c) => { const ok = match(words[c.dataset.id!], q) >= 0; c.hidden = !ok; any += +ok; }); g.toggleAttribute('data-all', q.length > 0); g.dispatchEvent(new Event('relist')); g.parentElement!.hidden = !any; n += any; });
-  jump.hidden = q.length > 0; none.textContent = !q.length ? '' : n ? `${n} ${n === 1 ? 'phone' : 'phones'} found` : 'No phone matches. Try a brand or a shorter name.';
+  jump.hidden = numbers.hidden = q.length > 0; none.textContent = !q.length ? '' : n ? `${n} ${n === 1 ? 'phone' : 'phones'} found` : 'No phone matches. Try a brand or a shorter name.';
 };
 box.addEventListener('input', run); addEventListener('pageshow', run);
 </script>
+</Base>

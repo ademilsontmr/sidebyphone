@@ -108,10 +108,13 @@ export function narrow(url: string): string {
   return url.replace(/(googleusercontent\.com.*=w)900$/, '$1450').replace(/^(https:\/\/i02\.appmifile\.com\/[^?]+)$/, '$1?w=600&h=600&f=webp').replace(/^(https:\/\/cdn\.shopify\.com\/[^?]+)$/, '$1?width=600').replace(/(\/cdn\/shop\/.*[?&]width=)(?:1000|1500)$/, '$1600');
 }
 
+/** The same photo for the top of a page: Xiaomi keeps files of up to 760 KB and gives a light copy of them when asked. */
+export const wide = (url: string) => url.replace(/^(https:\/\/i02\.appmifile\.com\/[^?]+)$/, '$1?w=900&h=900&f=webp');
+
 /** The maker's studio photo. If it stops loading, a plain label takes its place. */
 export function photoHtml(c: Pick<Phone, 'photo' | 'photoBox' | 'make' | 'model'>, eager = false): string {
   if (!c.photo) return '<span class="ph"><span class="nophoto">Photo not available</span></span>';
-  return `<span class="ph"><img src="${esc(eager ? c.photo : narrow(c.photo))}" alt="${esc(name(c))}" style="${fit(c.photoBox)}" ${eager ? 'fetchpriority="high"' : 'loading="lazy"'} decoding="async" referrerpolicy="no-referrer" onerror="this.outerHTML='<span class=&quot;nophoto&quot;>Photo not available</span>'">${cornerHtml(c.make)}</span>`;
+  return `<span class="ph"><img src="${esc(eager ? wide(c.photo) : narrow(c.photo))}" alt="${esc(name(c))}" style="${fit(c.photoBox)}" ${eager ? 'fetchpriority="high"' : 'loading="lazy"'} decoding="async" referrerpolicy="no-referrer" onerror="this.outerHTML='<span class=&quot;nophoto&quot;>Photo not available</span>'">${cornerHtml(c.make)}</span>`;
 }
 
 /** The brand's logo for the corner of a photo. The name of the phone is always beside it, so it says nothing to a screen reader. */

@@ -31,7 +31,6 @@ const reads = some((await articles('guides')).filter((a) => a.data.types.include
   {facts.length > 0 && <section class="block"><h2>Quick answers</h2><div class="picks">{facts.map(([q, l, rest]) => <div class="card"><h3>{q}</h3><p>The {and(l.who.map(name))} {rest}{q.includes('battery') && l.of < us.length && ' Phones whose maker lists no battery size are left out.'}</p></div>)}</div><p class="credit">Among the {us.length} {say} on this page{us.length < list.length && ' that are sold in the US'}, in the version we compare. <a href="/methodology/">Where the data comes from</a></p></section>}
   {reads.length > 0 && <section class="block"><div class="sec-h"><h2>Guides for {say}</h2><a href="/guides/">All guides</a></div><div class="grid rail phone-3">{reads.map((a) => <ArticleCard a={a} />)}</div></section>}
   <p class="credit" style="margin-top:1.5rem">Photos: manufacturers. The version pictured can differ from the one compared.</p></div>
-</Base>
 <script>
 // The arrow shows only while there are buttons hidden past the right edge.
 const row = document.querySelector<HTMLElement>('.slide .sort')!, next = document.querySelector<HTMLButtonElement>('.next')!;
@@ -43,3 +42,4 @@ next.addEventListener('click', () => row.scrollBy({ left: row.clientWidth * 0.7,
 const b = [...document.querySelectorAll<HTMLButtonElement>('[data-sort]')];
 b.forEach((x) => x.addEventListener('click', () => { const k = x.dataset.sort!; b.forEach((y) => y.setAttribute('aria-pressed', String(x === y))); document.querySelectorAll('.phones').forEach((g) => { g.append(...[...g.querySelectorAll('.phonecard')].sort((m, n) => { const v = (e: Element) => +((e as HTMLElement).dataset[k] || 0); return k === 'battery' || k === 'display' ? v(n) - v(m) : v(m) - v(n); })); g.dispatchEvent(new Event('relist')); }); }));
 </script>
+</Base>

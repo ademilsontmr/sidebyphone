@@ -7,15 +7,15 @@ import Photo from './Photo.astro';
 import Share from './Share.astro';
 import { byId } from '../lib/data.ts';
 import { phoneRef, ORG } from '../lib/schema.ts';
-import { day, face, KINDS, list, path, type Article } from '../lib/articles.ts';
+import { day, face, KINDS, list, moment, path, type Article } from '../lib/articles.ts';
 const { a } = Astro.props as { a: Article };
 const d = a.data, k = KINDS[a.collection], url = `https://sidebyphone.com${path(a)}`, share = `${a.collection}-${a.id}`;
 const { Content } = await render(a);
 const about = d.phones.map(byId), c = face(a);
 const more = (await list(a.collection)).filter((x) => x.id !== a.id).slice(0, 3);
-const schema = { '@type': k.schema, '@id': `${url}#article`, headline: d.title, description: d.description, datePublished: d.date, dateModified: d.updated ?? d.date, inLanguage: 'en-US', image: [`https://sidebyphone.com/share/${share}.png`], author: { '@type': 'Organization', name: 'SideByPhone', url: 'https://sidebyphone.com/about/' }, publisher: { '@id': ORG['@id'] }, mainEntityOfPage: { '@id': `${url}#webpage` }, citation: d.sources.map((s) => s.url), ...(a.collection === 'news' && { about: about.map(phoneRef) }) };
+const schema = { '@type': k.schema, '@id': `${url}#article`, headline: d.title, description: d.description, datePublished: moment(d.date), dateModified: moment(d.updated ?? d.date), inLanguage: 'en-US', image: [`https://sidebyphone.com/share/${share}.png`], author: { '@type': 'Organization', name: 'SideByPhone', url: 'https://sidebyphone.com/about/' }, publisher: { '@id': ORG['@id'] }, mainEntityOfPage: { '@id': `${url}#webpage` }, citation: d.sources.map((s) => s.url), ...(a.collection === 'news' && { about: about.map(phoneRef) }) };
 ---
-<Base title={d.title} description={d.description} share={share} article={{ published: d.date, modified: d.updated ?? d.date }} image={c.photo} schema={[schema]} page={{ mainEntity: { '@id': schema['@id'] } }} crumbs={[[k.name, `/${a.collection}/`], [d.title, path(a)]]}>
+<Base title={d.title} description={d.description} share={share} article={{ published: moment(d.date), modified: moment(d.updated ?? d.date) }} image={c.photo} schema={[schema]} page={{ mainEntity: { '@id': schema['@id'] } }} crumbs={[[k.name, `/${a.collection}/`], [d.title, path(a)]]}>
   <div class="wrap"><article class="article">
   <h1>{d.title}</h1>
   <p class="by">By <a href="/about/">SideByPhone</a> · Published <time datetime={d.date}>{day(d.date)}</time>{d.updated && <> · Updated <time datetime={d.updated}>{day(d.updated)}</time></>}</p>

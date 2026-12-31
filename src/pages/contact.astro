@@ -32,8 +32,8 @@ const cards = [
   </div>
   <SiteNav /></div>
   </div>
-</Base>
 <script>
 const b = document.querySelector<HTMLButtonElement>('#cp')!;
 b.addEventListener('click', async () => { try { await navigator.clipboard.writeText(b.dataset.e!); b.textContent = 'Address copied'; } catch { b.textContent = 'Could not copy'; } setTimeout(() => (b.textContent = 'Copy address'), 2500); });
 </script>
+</Base>

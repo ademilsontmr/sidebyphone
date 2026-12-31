@@ -37,7 +37,6 @@ const two = [byId(pairs[0].a), byId(pairs[0].b)], both = pairs.find((p) => two.e
   <noscript><style>#finder{display:none}</style><p>This tool needs JavaScript. The comparisons below work without it.</p></noscript>
   <div id="ready"><h2>Popular comparisons</h2><p>Two phones side by side, with the differences that the numbers show.</p>{GROUPS.map((g) => { const l = pairs.filter((p) => byId(p.a).group === g); return l.length > 0 && <section class="block"><h3>{g}</h3><div class="grid few">{l.map((p) => <PairCard p={p} />)}</div>{l.length > 2 && <button type="button" class={`more${l.length > 3 ? '' : ' small'}`}>Show all {l.length}<span class="sr"> comparisons in {g}</span></button>}</section>; })}</div>
   </div>
-</Base>
 <script>
 // Not lib/data.ts: it would bring the text of every comparison to the phone.
 import raw from '../../data/phones.json';
@@ -101,3 +100,4 @@ document.addEventListener('change', (e) => { const t = e.target as HTMLInputElem
 render(false); search(); follow(box); document.documentElement.classList.remove('wait');
 document.querySelectorAll<HTMLButtonElement>('.more').forEach((b) => b.addEventListener('click', () => { const g = b.previousElementSibling!, next = [...g.children].find((x) => !x.getClientRects().length) as HTMLElement | undefined; g.classList.remove('few'); b.remove(); next?.focus({ preventScroll: true }); }));
 </script>
+</Base>

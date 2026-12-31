@@ -40,10 +40,10 @@ const photoNote = two.map((c) => c.photoNote).filter(Boolean).join(' ');
   <section class="block"><h2>More comparisons</h2><div class="grid rail">{more.map((x) => <PairCard p={x} />)}</div></section>
   </div>
   <Reads phones={two} />
-</Base>
 <script>
 // Marks the part of the page being read.
 const links = [...document.querySelectorAll<HTMLAnchorElement>('.chips a')], parts = links.map((a) => document.querySelector<HTMLElement>(a.hash)!);
 const mark = () => { const at = parts.findLastIndex((x) => x.getBoundingClientRect().top < 180); links.forEach((a, i) => { if (i === at) { if (!a.hasAttribute('aria-current')) { a.setAttribute('aria-current', 'true'); const n = a.parentElement!; n.scrollTo({ left: a.offsetLeft - 16 }); } } else a.removeAttribute('aria-current'); }); };
 addEventListener('scroll', mark, { passive: true }); mark();
 </script>
+</Base>

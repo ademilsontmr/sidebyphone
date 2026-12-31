@@ -11,12 +11,13 @@ for (const f of pages) {
   if (!/name="robots" content="noindex"/.test(h) && !ld.some((x) => x['@id']?.endsWith('#webpage'))) bad.push(`${f}: no structured data`);
   const og = h.match(/og:image" content="https:\/\/sidebyphone\.com([^"]+)/)?.[1];
   if (!og || !existsSync(`${dist}${og}`)) bad.push(`${f}: no share image (npm run share-images)`);
+  if (!h.trimEnd().endsWith('</html>')) bad.push(`${f}: something comes after </html>`);
   const about = h.match(/name="description" content="(.*?)"/)?.[1] ?? '';
   if (t.replace(/&#?\w+;/g, '.').length > 60 || about.replace(/&#?\w+;/g, '.').length > 160) bad.push(`${f}: title or description too long`);
   const ids = new Set(ld.map((x) => x['@id']));
   for (const [, id] of JSON.stringify(ld).matchAll(/\{"@id":"([^"]+)"\}/g)) if (!ids.has(id)) bad.push(`${f}: structured data points to missing ${id}`);
   if (f.startsWith('phones/') && f !== 'phones/index.html') { const c = ld.find((x) => x['@type'] === 'Product'); const abroad = /class="market (abroad|eu|cn)"/.test(h.slice(h.indexOf('phone-top'), h.indexOf('<h1'))); if (abroad ? !c || c.offers || !h.includes('is not sold in the US') : !c?.offers?.lowPrice || !h.includes('$' + c.offers.lowPrice.toLocaleString('en-US'))) bad.push(`${f}: price in structured data is not on the page`); }
-  if (/^(news|guides)\/(?!page\/).+\/index/.test(f)) { const a = ld.find((x) => x['@id']?.endsWith('#article')); if (!a?.datePublished || !a.citation?.length || !h.includes(`datetime="${a.datePublished}"`)) bad.push(`${f}: article without date or sources`); }
+  if (/^(news|guides)\/(?!page\/).+\/index/.test(f)) { const a = ld.find((x) => x['@id']?.endsWith('#article')); if (!a?.datePublished || !a.citation?.length || !h.includes(`datetime="${a.datePublished.slice(0, 10)}"`)) bad.push(`${f}: article without date or sources`); }
   for (const [, u] of h.matchAll(/href="(\/[^"#?]*)/g)) { links++; if (!existsSync(`${dist}${u}${u.endsWith('/') ? 'index.html' : ''}`)) bad.push(`${f}: broken link ${u}`); }
 }
 if (bad.length) { console.error(bad.join('\n')); process.exit(1); }
