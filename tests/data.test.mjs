@@ -2,6 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { registerHooks } from 'node:module';
 import { readFileSync, readdirSync } from 'node:fs';
+import { strange } from '../scripts/pair-numbers.mjs';
 registerHooks({ load: (url, ctx, next) => (url.endsWith('.json') ? { format: 'json', source: readFileSync(new URL(url)), shortCircuit: true } : next(url, ctx)) });
 const { phones, byId, pairs, HERO } = await import('../src/lib/data.ts');
 const { LOGOS, SECTIONS, tableHtml, winners } = await import('../src/lib/specs.ts');
@@ -9,23 +10,8 @@ const { FILTERS, counts, matches } = await import('../src/lib/find.ts');
 const { faq } = await import('../src/lib/faq.ts');
 const { match, wordsOf } = await import('../src/lib/words.ts');
 const row = (k) => SECTIONS.flatMap((s) => s.rows).find((r) => r.key === k), phone = (o) => ({ id: 'x', make: 'M', model: 'X', year: 2026, version: 'V', msrp: 1, market: 'us', storage: 1, display: 6, weight: 7, height: 6, width: 3, depth: 0.3, ...o });
-const nums = (t) => (t.match(/\d[\d,]*(\.\d+)?/g) ?? []).map((x) => +x.replace(/,/g, ''));
 test('every number in a comparison comes from the records of its two phones', () => {
-  const bad = [];
-  for (const p of pairs) {
-    const two = [byId(p.a), byId(p.b)], ok = new Set(two.flatMap((c) => nums(JSON.stringify({ ...c, photo: '', sources: '', photoBox: '' }))));
-    for (const k of Object.keys(two[0])) if (typeof two[0][k] === 'number' && typeof two[1][k] === 'number') ok.add(+Math.abs(two[0][k] - two[1][k]).toFixed(1));
-    // The gap between two prices of the records, such as two versions with ABS, and what a note of the same brand says.
-    const big = [...ok].filter((n) => n > 4000); for (const x of big) for (const y of big) ok.add(Math.abs(x - y));
-    for (const c of phones) if (two.some((x) => x.make === c.make)) nums(c.notes.join(' ')).forEach((n) => ok.add(n));
-    for (const near of [Math.floor, Math.ceil]) ok.add(near(Math.abs(two[0].msrp - two[1].msrp))); two.forEach((c) => ok.add(Math.round(c.msrp)));
-    // Names of phones and systems carry numbers of their own.
-    let t = [p.summary, ...p.pickA, ...p.pickB, ...p.text.flat()].join(' ').replace(/about \$700|under \$[\d,]+/g, '');
-    for (const m of phones.map((c) => c.model).sort((x, y) => y.length - x.length)) t = t.replaceAll(m, '');
-    t = t.replace(/\b(S\d+|Fold\d|Flip\d|IP\d\d|17e|18 Pro|\dK)\b/g, '');
-    for (const n of nums(t)) if (!ok.has(n) && n > 4) bad.push(`${p.a} vs ${p.b}: ${n}`);
-  }
-  assert.deepEqual(bad, []);
+  assert.deepEqual(pairs.flatMap((p) => strange(p, phones).map((n) => `${p.a} vs ${p.b}: ${n}`)), []);
 });
 test('a screen size never wins', () => assert.deepEqual(winners(row('display'), [phone({ display: 6 }), phone({ display: 7 })]), []));
 test('a missing number has no winner, and text is escaped', () => { assert.deepEqual(winners(row('battery'), [phone({ battery: 5000 }), phone({ battery: null })]), []); assert.ok(!tableHtml([phone({ chip: '<b>x' })]).includes('<b>x')); });

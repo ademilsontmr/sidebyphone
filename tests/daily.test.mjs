@@ -5,11 +5,11 @@ import { converts, maker, photoHost } from '../scripts/sources.mjs';
 
 test('each hour has its job, and the last run makes up for one that failed', () => {
   const d = '2027-01-05', x = (kind) => ({ date: d, kind });
-  assert.equal(plan([], d, '18').job, 'phone');
-  assert.equal(plan([x('phone')], d, '19').job, 'phone');
-  assert.equal(plan([x('phone'), x('phone')], d, '19').job, null);
-  assert.equal(plan([x('phone'), x('phone'), x('guide'), x('fix')], d, '23').job, 'news');
-  assert.equal(plan(PLAN.map(([, k]) => x(k)), d, '23').job, null);
+  assert.equal(plan([], d, '06').job, 'phone');
+  assert.equal(plan([x('phone')], d, '07').job, 'phone');
+  assert.equal(plan([x('phone'), x('phone')], d, '07').job, null);
+  assert.equal(plan([x('phone'), x('phone'), x('guide'), x('fix')], d, '11').job, 'news');
+  assert.equal(plan(PLAN.map(([, k]) => x(k)), d, '11').job, null);
 });
 test('a metric figure proves only its own field and only the right value', () => {
   assert.ok(converts('width', 2.81, '71.5 mm', 'Dimensions 149.6 x 71.5 x 8 mm'));

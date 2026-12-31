@@ -1,13 +1,13 @@
 // Decisions of the monitor, free of Cloudflare specifics so they can be tested anywhere (monitor/monitor.test.mjs).
 const MIN = 6e4, H = 60 * MIN;
 export const KEEP = 60;
-export const HOUR = 18; // New York, as in the scheduled task: the first publication; the others come one hour apart
+export const HOUR = 6; // New York, as in the scheduled task: the first publication; the others come one hour apart
 export const LATE = 90 * MIN; // writing, checks and publishing take less than this
 /** The publications of a day, in the order of their hours (scripts/daily.mjs). */
 export const PLAN = [['phone', 'Celular novo 1'], ['phone', 'Celular novo 2'], ['news', 'Notícia'], ['guide', 'Guia'], ['fix', 'Correção']];
 
 const NY_DAY = new Intl.DateTimeFormat('sv-SE', { timeZone: 'America/New_York', dateStyle: 'short' });
-/** Day in New York. The last hours of this robot fall after midnight in Brasília, and the five publications must stay in one day. */
+/** Day in New York. The five publications of a day stay in one day at any hour. */
 export const day = (t) => NY_DAY.format(t);
 const NY_HOUR = new Intl.DateTimeFormat('en-US', { timeZone: 'America/New_York', hour: 'numeric', hourCycle: 'h23' });
 /** HOUR o'clock in New York on a date, in standard or daylight saving time. */

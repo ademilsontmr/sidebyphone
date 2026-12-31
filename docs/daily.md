@@ -1,6 +1,6 @@
 Daily routine of sidebyphone.com
 
-Five publications a day, one per hour in New York time: a new phone at 18, a new phone at 19, one news story at 20, one guide at 21 and one correction at 22. A last run at 23 makes up for one that failed. The mornings belong to sidebycar.com and the afternoons to sidebymoto.com. A Claude scheduled task writes each one in a branch `claude/daily-<date>-<hour>`; the GitHub Action "Daily routine" opens every source again, checks each number, builds the site and pushes to main. `daily/log.json` is the history.
+Five publications a day, one per hour in New York time: a new phone at 6, a new phone at 7, one news story at 8, one guide at 9 and one correction at 10. A last run at 11 makes up for one that failed. The three sister sites (sidebycar.com, sidebymoto.com and sidebyphone.com) keep the same hours. A Claude scheduled task writes each one in a branch `claude/daily-<date>-<hour>`; the GitHub Action "Daily routine" opens every source again, checks each number, builds the site and pushes to main. `daily/log.json` is the history.
 
 - Control panel: `monitor/`, a Worker at sidebyphone-monitor.siteinstabz.workers.dev. It reads `/status.json`, which the build writes. Publish it with `npx wrangler deploy` inside `monitor/`. Its days are those of New York. The hours are also in `scripts/daily.mjs`, `monitor/src/core.js` and in `src/schedule.js` of the general panel (painel-geral).
 - `data/proof.json` keeps the address and the words behind every number of a phone and behind the badge that says where it is sold. The robot writes it.
@@ -118,7 +118,7 @@ Both articles use the same front matter as the ones on the site, without `date` 
 - Read the text again, one fact at a time, beside the quotes. Is each number of the right phone, version and unit?
 - `node scripts/daily.mjs check` until it prints OK. If something cannot be proven, take it out. Never change the checker, the workflow, this file or any file outside `daily/`.
 - Test the whole site: `node scripts/daily.mjs register && npm run build && npm test` (the build says `no share image` for a new page: that one is drawn on GitHub, so it is the only message you can leave), and then `git stash -u -q || true; git checkout -q -B work origin/main`. The check that counts runs again on GitHub. Keep a copy of your files in /tmp before this test and put them back in `daily/` after it.
-- Branch `claude/daily-<date>-<hour>` (New York, such as `claude/daily-2027-01-05-18`) from origin/main, one commit with only your files of `daily/`. Message: `[CF-Pages-Skip] Daily routine <date> <job>`. Push it. Never push to main and never open a pull request.
+- Branch `claude/daily-<date>-<hour>` (New York, such as `claude/daily-2027-01-05-07`) from origin/main, one commit with only your files of `daily/`. Message: `[CF-Pages-Skip] Daily routine <date> <job>`. Push it. Never push to main and never open a pull request.
 - Every 60 seconds, up to 20 times: `git fetch -q origin main && git show origin/main:daily/log.json | grep -q '<path of the page>'` (for a fix, look for a new entry of today with kind `fix`). If it does not arrive, say so clearly.
 - Finish with a short report in Brazilian Portuguese: the address, what it is, how many facts were confirmed, what was corrected, the sources, and whether it reached main. If something was not delivered, say exactly why.
 

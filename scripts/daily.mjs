@@ -7,13 +7,14 @@
 //   register           puts them into the site and writes daily/log.json
 import { existsSync, readFileSync, readdirSync, rmSync, writeFileSync } from 'node:fs';
 import { parse } from 'yaml';
+import { strange } from './pair-numbers.mjs';
 import { box } from './photo-box.mjs';
 import { converts, maker, official, open, photoHost, plain } from './sources.mjs';
 
 const root = new URL('..', import.meta.url).pathname, at = (f) => root + f;
 const json = (f) => JSON.parse(readFileSync(at(f), 'utf8')), save = (f, v) => writeFileSync(at(f), JSON.stringify(v, null, 1) + '\n');
 const NY = (o) => new Intl.DateTimeFormat('sv-SE', { timeZone: 'America/New_York', ...o }).format(process.env.NOW ? new Date(process.env.NOW) : new Date());
-export const PLAN = [['18', 'phone'], ['19', 'phone'], ['20', 'news'], ['21', 'guide'], ['22', 'fix']];
+export const PLAN = [['06', 'phone'], ['07', 'phone'], ['08', 'news'], ['09', 'guide'], ['10', 'fix']];
 const GROUPS = ['Flagship phones', 'Midrange phones', 'Budget phones', 'Foldable phones'], MARKETS = ['global', 'us', 'abroad', 'eu', 'cn'], AWAY = ['abroad', 'eu', 'cn'];
 const NUMBERS = ['msrp', 'storage', 'ram', 'display', 'coverDisplay', 'ppi', 'refresh', 'nits', 'height', 'width', 'depth', 'foldedHeight', 'foldedWidth', 'foldedDepth', 'weight', 'battery', 'videoHours', 'wired', 'wireless', 'mainMp', 'ultrawideMp', 'teleMp', 'zoom', 'frontMp'];
 /** Facts in words. Each one needs its own proof too. */
@@ -181,6 +182,7 @@ function checkPair(p, S, phones, bad, others, texts = [], was = null) {
   for (const k of NUMBERS) if (a[k] != null && b[k] != null) known.add(String(+Math.abs(a[k] - b[k]).toFixed(1))).add(String(+Math.abs(a[k] - b[k]).toFixed(2)));
   if (a.msrp && b.msrp) known.add(String(Math.round(Math.abs(a.msrp - b.msrp))));
   for (const n of missing(nameless(t, phones), known)) bad.push(`${name}: ${n} is not in the records of the two phones`);
+  for (const n of strange(p, phones)) bad.push(`${name}: the test of the site refuses ${n}, because no record of the two phones has it. Say it with the numbers of the records`);
   if (words(t).length < Math.min(130, was ? words(pairText(was)).length * 0.9 : 130)) bad.push(`${name}: too short`);
   style(name, t, bad); original(name, t, others, texts, bad);
 }
