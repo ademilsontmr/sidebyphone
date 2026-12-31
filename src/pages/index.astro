@@ -21,9 +21,11 @@ const lists: [string, Phone[], (c: Phone) => string][] = [
 const faces = TYPES.map((t) => { const l = phones.filter((c) => c.group === t.group && c.photo); return l.filter((c, i) => l.findIndex((x) => x.make === c.make) === i).slice(0, 10).map((c) => ({ id: c.id, make: c.make, html: photoHtml(c) })); });
 const news = await list('news'), guides = await list('guides'), reads = [news[0], guides[0], news[1]].filter((a) => !!a);
 const show = pairs.slice(0, 9);
+// The links under the picker stay on one line: the first five with short names.
+const quick = pairs.filter((p) => `${short(byId(p.a))} vs ${short(byId(p.b))}`.length < 30).slice(0, 5);
 ---
 <Base title="Compare Phones Side by Side: Price, Camera, Battery" description={`Compare ${phones.length} new phones side by side. See price, screen, battery, cameras and size for up to four phones at once.`} image={HERO[0]?.[0].photo}>
-  <section class="hero"><div class="wrap"><h1>Compare phones <b>side by side</b></h1><p class="lead">See how two phones differ on price, screen, battery, cameras and size.</p><Picker sets={HERO} /><div class="quick">{show.slice(0, 6).map((p) => <a class="chip" href={`/compare/${slug(p)}/`}>{short(byId(p.a))} vs {short(byId(p.b))}</a>)}</div></div></section>
+  <section class="hero"><div class="wrap"><h1>Compare phones <b>side by side</b></h1><p class="lead">See how two phones differ on price, screen, battery, cameras and size.</p><Picker sets={HERO} /><div class="quick">{quick.map((p) => <a class="chip" href={`/compare/${slug(p)}/`}>{short(byId(p.a))} vs {short(byId(p.b))}</a>)}</div></div></section>
   <section class="sec"><div class="wrap"><div class="sec-h"><h2>Browse by type</h2><a class="wide" href="/phones/">All phones</a></div><div class="types">{TYPES.map((t) => <a href={t.path}><span class="turn"></span>{t.name}</a>)}<a class="all" href="/phones/"><span class="ph"><Icon name="list" /></span>All phones</a></div><script is:inline define:vars={{ faces }}>
 // Each visit shows other phones, never the ones of the visit before, and no brand twice when there is a choice. It runs before the cards are drawn.
 {
