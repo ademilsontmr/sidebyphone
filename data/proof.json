@@ -3749,72 +3749,72 @@
  },
  "xiaomi-18-pro-max": {
   "height": [
-   "https://www.mi.com/global/product/xiaomi-18-pro-max/specs/",
-   "163.39mm x 77.6mm x 8.39mm"
+   "https://www.devicespecifications.com/en/model/6f3468f7",
+   "Dimensions : 77.6 x 163.39 x 8.39 mm"
   ],
   "width": [
-   "https://www.mi.com/global/product/xiaomi-18-pro-max/specs/",
-   "163.39mm x 77.6mm x 8.39mm"
+   "https://www.devicespecifications.com/en/model/6f3468f7",
+   "Dimensions : 77.6 x 163.39 x 8.39 mm"
   ],
   "depth": [
-   "https://www.mi.com/global/product/xiaomi-18-pro-max/specs/",
-   "163.39mm x 77.6mm x 8.39mm"
+   "https://www.devicespecifications.com/en/model/6f3468f7",
+   "Dimensions : 77.6 x 163.39 x 8.39 mm"
   ],
   "weight": [
-   "https://www.mi.com/global/product/xiaomi-18-pro-max/specs/",
-   "Weight: 229g"
+   "https://www.devicespecifications.com/en/model/6f3468f7",
+   "Weight : 229 g SoC : Qualcomm Snapdragon 8 Elite Extreme Gen 6"
   ],
   "ram": [
-   "https://www.mi.com/global/product/xiaomi-18-pro-max/specs/",
-   "12GB+256GB"
+   "https://www.devicespecifications.com/en/model/6f3468f7",
+   "RAM : 12 GB, 16 GB, 5333 MHz Storage : 256 GB, 512 GB, 1024 GB"
   ],
   "storage": [
-   "https://www.mi.com/global/product/xiaomi-18-pro-max/specs/",
-   "12GB+256GB"
+   "https://www.devicespecifications.com/en/model/6f3468f7",
+   "RAM : 12 GB, 16 GB, 5333 MHz Storage : 256 GB, 512 GB, 1024 GB"
   ],
   "display": [
-   "https://www.mi.com/global/product/xiaomi-18-pro-max/specs/",
-   "6.9\" Xiaomi Privacy Display"
+   "https://www.devicespecifications.com/en/model/6f3468f7",
+   "Display : 6.9 in, AMOLED, 1208 x 2624 pixels, 36 bit Battery : 7050 mAh, Li-Polymer Camera : 200 MP"
   ],
   "refresh": [
-   "https://www.mi.com/global/product/xiaomi-18-pro-max/specs/",
-   "1-120Hz"
+   "https://www.devicespecifications.com/en/model/6f3468f7",
+   "120 Hz refresh rate 300 Hz touch sampling rate 4000 cd/m² peak local brightness"
   ],
   "nits": [
-   "https://www.mi.com/global/product/xiaomi-18-pro-max/specs/",
-   "4000 nits multi-scenario peak brightnes"
+   "https://www.devicespecifications.com/en/model/6f3468f7",
+   "120 Hz refresh rate 300 Hz touch sampling rate 4000 cd/m² peak local brightness"
   ],
   "battery": [
-   "https://www.mi.com/global/product/xiaomi-18-pro-max/specs/",
-   "7050mAh (typ)"
+   "https://www.devicespecifications.com/en/model/6f3468f7",
+   "Display : 6.9 in, AMOLED, 1208 x 2624 pixels, 36 bit Battery : 7050 mAh, Li-Polymer Camera : 200 MP"
   ],
   "wired": [
-   "https://www.mi.com/global/product/xiaomi-18-pro-max/specs/",
-   "100W HyperCharge"
+   "https://www.gsmarena.com/xiaomi_18_pro_max_5g-14958.php",
+   "Charging 100W wired, PD3.0, QC3+, 100W PPS 50W wireless"
   ],
   "wireless": [
-   "https://www.mi.com/global/product/xiaomi-18-pro-max/specs/",
-   "50W Wireless "
+   "https://www.devicespecifications.com/en/model/6f3468f7",
+   "50W wireless charging 27W reverse wired charging"
   ],
   "ppi": [
-   "https://www.mi.com/global/product/xiaomi-18-pro-max/specs/",
-   "419PPI"
+   "https://www.devicespecifications.com/en/model/6f3468f7",
+   "419 ppi (pixels per inch) 164 ppcm"
   ],
   "frontMp": [
-   "https://www.mi.com/global/product/xiaomi-18-pro-max/specs/",
-   "50MP Auto Focus Camera"
+   "https://www.devicespecifications.com/en/model/6f3468f7",
+   "photos taken by the front camera, indicated in megapixels as well. 50 MP (megapixels)"
   ],
   "mainMp": [
-   "https://www.mi.com/global/product/xiaomi-18-pro-max/specs/",
-   "main camera200MP"
+   "https://www.devicespecifications.com/en/model/6f3468f7",
+   "Display : 6.9 in, AMOLED, 1208 x 2624 pixels, 36 bit Battery : 7050 mAh, Li-Polymer Camera : 200 MP"
   ],
   "teleMp": [
-   "https://www.mi.com/global/product/xiaomi-18-pro-max/specs/",
-   "75mm telephoto200MP"
+   "https://www.devicespecifications.com/en/model/6f3468f7",
+   "image resolution of the telephoto camera in megapixels. 200 MP (megapixels)"
   ],
   "ultrawideMp": [
-   "https://www.mi.com/global/product/xiaomi-18-pro-max/specs/",
-   "ultra-wide camera50MP"
+   "https://www.devicespecifications.com/en/model/6f3468f7",
+   "image resolution of the ultra-wide camera in megapixels. 50 MP (megapixels)"
   ],
   "resolution": [
    "https://www.mi.com/global/product/xiaomi-18-pro-max/specs/",

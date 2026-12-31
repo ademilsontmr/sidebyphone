@@ -80,5 +80,25 @@
    "https://consumer.ftc.gov/consumer-alerts/2019/10/sim-swap-scams-how-protect-yourself",
    "https://support.google.com/pixelphone/answer/9449293?hl=en"
   ]
+ },
+ {
+  "t": "2026-12-31T17:49:59.064Z",
+  "date": "2026-12-31",
+  "kind": "fix",
+  "path": "/phones/xiaomi-18-pro-max/",
+  "title": "Xiaomi 18 Pro Max",
+  "new": false,
+  "changed": true,
+  "facts": 18,
+  "what": [
+   "O tipo da tela principal, que estava vazio, foi preenchido: AMOLED",
+   "displayType: vazio → AMOLED"
+  ],
+  "sources": [
+   "https://www.devicespecifications.com/en/model/6f3468f7",
+   "https://www.gsmarena.com/xiaomi_18_pro_max_5g-14958.php",
+   "https://www.androidpure.com/xiaomi-18-pro-max-global-price/",
+   "https://www.engadget.com/2245473/most-popular-android-phone-brands-rarely-sold-usa/"
+  ]
  }
 ]

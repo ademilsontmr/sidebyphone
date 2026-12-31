@@ -2189,7 +2189,7 @@
   "storage": 256,
   "microSD": null,
   "display": 6.9,
-  "displayType": null,
+  "displayType": "AMOLED",
   "resolution": "1208 x 2624 pixels",
   "ppi": 419,
   "refresh": 120,
@@ -2235,6 +2235,7 @@
   ],
   "sources": {
    "maker": "https://www.mi.com/global/product/xiaomi-18-pro-max/specs/",
+   "specs": "https://www.devicespecifications.com/en/model/6f3468f7",
    "market": "https://www.engadget.com/2245473/most-popular-android-phone-brands-rarely-sold-usa/",
    "release": "https://www.androidpure.com/xiaomi-18-pro-max-global-price/"
   }
