@@ -42,7 +42,7 @@ The iPhone pages we checked do not list a number of years, so we leave that fiel
 
 Google counts the seven years from the day the phone first went on sale in its US store. If you buy it two years later, you get five.
 
-So an older phone on sale is only a good deal if enough years are left. Do this quick math:
+So an older phone on sale has fewer years of updates left than a new model. Do this quick math:
 
 1. Find the launch date.
 2. Add the years of promised updates.

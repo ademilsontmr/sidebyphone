@@ -1,4 +1,5 @@
 ---
+import { getEntry, render } from 'astro:content';
 import Base from '../../layouts/Base.astro';
 import Share from '../../components/Share.astro';
 import PickPhone from '../../components/PickPhone.astro';
@@ -13,6 +14,7 @@ import { apart, marketHtml, name, priceOf, short, usd, type Phone } from '../../
 import { phoneSchema } from '../../lib/schema.ts';
 export const getStaticPaths = () => phones.map((c) => ({ params: { id: c.id }, props: { c } }));
 const { c } = Astro.props;
+const text = await getEntry('about', c.id), About = text && (await render(text)).Content;
 const t = typeOf(c), close = (x: Phone, y: Phone) => apart(x, c) - apart(y, c);
 const mine = pairs.filter((p) => p.a === c.id || p.b === c.id);
 const rivals = phones.filter((x) => x.group === c.group && x !== c && !mine.some((p) => p.a === x.id || p.b === x.id)).sort(close).slice(0, 8);
@@ -31,6 +33,7 @@ const title = `${name(c)}: ${c.msrp == null ? '' : 'Price, '}Battery and Specs`;
   <div><Fragment set:html={marketHtml(c)} /><h1 set:html={unbroken(name(c))} /><p class="lead">{line}</p><Share title={name(c)} /><dl class="tiles">{tiles.map(([k, v]) => <div><dt>{k}</dt><dd>{v}</dd></div>)}</dl><form class="against" action="/compare/" method="get"><input type="hidden" name="a" value={c.id}><label for="rival">Compare the {short(c)} with</label><select id="rival" name="b" data-pick={`Compare the ${short(c)} with`} data-keep={c.id}><optgroup label="Closest rivals">{near.map((r) => <option value={r.id} data-page={page(r)}>{name(r)}</option>)}</optgroup>{GROUPS.map((g) => { const l = phones.filter((x) => x.group === g && x !== c && !near.includes(x)); return l.length > 0 && <optgroup label={g}>{l.map((r) => <option value={r.id}>{name(r)}</option>)}</optgroup>; })}</select><button class="btn">Compare</button></form><PickPhone /></div></div>
   {c.notes.length > 0 && <section class="block"><div class="short"><h2>Worth knowing</h2><ul>{c.notes.map((n: string) => <li>{n}</li>)}</ul></div></section>}
   <section class="block"><h2>Specs</h2><Table phones={[c]} /></section>
+  {text && About && <section class="block about" id="about"><h2>{text.data.title}</h2><About /></section>}
   {mine.length > 0 && <section class="block"><h2>{short(c)} against its rivals</h2><div class="grid rail">{mine.map((p) => <PairCard p={p} />)}</div></section>}
   {rivals.length > 0 && <section class="block"><h2>Compare the {short(c)} with</h2><div class="grid rail">{rivals.slice(0, 6).map((r) => <PairCard two={[c, r]} />)}</div></section>}
   {family.length > 0 && <section class="block"><div class="sec-h"><h2>More {c.make} phones</h2><a href={`/${makeSlug(c.make)}/`}>All {c.make}</a></div><div class="phones same-make">{family.map((x) => <PhoneCard c={x} />)}</div></section>}

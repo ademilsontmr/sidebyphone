@@ -19,7 +19,7 @@ const makes = [...new Set(phones.map((c) => c.make))].sort();
   <div id="send"><Share title="Compare phones side by side" /></div>
   <div class="cmpbox" id="result" hidden><div class="tools"><label><input type="checkbox" role="switch" class="only"> Hide similarities</label><span class="legend">Better number</span></div><div class="names" aria-hidden="true"></div><div class="scroll" tabindex="0" role="region" aria-label="Specs table"></div></div>
   <noscript><p>This tool needs JavaScript. The comparisons below work without it.</p></noscript>
-  <div id="ready"><h2>Popular comparisons</h2><p>Two phones, with our take on which one suits whom.</p>{GROUPS.map((g) => { const l = pairs.filter((p) => byId(p.a).group === g); return l.length > 0 && <section class="block"><h3>{g}</h3><div class="grid few">{l.map((p) => <PairCard p={p} />)}</div>{l.length > 2 && <button type="button" class={`more${l.length > 3 ? '' : ' small'}`}>Show all {l.length}<span class="sr"> comparisons in {g}</span></button>}</section>; })}</div>
+  <div id="ready"><h2>Popular comparisons</h2><p>Two phones side by side, with the differences that the numbers show.</p>{GROUPS.map((g) => { const l = pairs.filter((p) => byId(p.a).group === g); return l.length > 0 && <section class="block"><h3>{g}</h3><div class="grid few">{l.map((p) => <PairCard p={p} />)}</div>{l.length > 2 && <button type="button" class={`more${l.length > 3 ? '' : ' small'}`}>Show all {l.length}<span class="sr"> comparisons in {g}</span></button>}</section>; })}</div>
   </div>
 </Base>
 <script>

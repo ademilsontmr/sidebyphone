@@ -113,6 +113,7 @@ a.card:hover,.phonecard:hover{box-shadow:var(--lift);border-color:#b9cbe6}a.card
 .tiles{display:grid;grid-template-columns:repeat(2,1fr);gap:.75rem;margin:1.4rem 0}.tiles div{background:var(--wash);border-radius:12px;padding:.8rem 1rem}.tiles dt{font-size:.86rem}.tiles dd{margin:0;font:650 1.3rem var(--head);color:var(--ink)}
 .src{font-size:.92rem;padding-left:1.2rem}
 .prose h2{margin:2.25rem 0 .75rem}
+.about h3{margin:1.6rem 0 .45rem;font-size:1.15rem}.about p{max-width:68ch;margin:0 0 .85rem}
 footer{background:var(--wash);border-top:1px solid var(--line);padding-top:2.5rem;margin-top:3rem;font-size:.95rem}.fcols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:1.5rem}@media(min-width:48rem){.fcols{grid-template-columns:1.6fr 1fr 1fr 1fr}}.fcols>div:first-child{grid-column:1/-1}@media(min-width:48rem){.fcols>div:first-child{grid-column:auto}}
 footer h2{font:650 .95rem var(--head);letter-spacing:0;margin-bottom:.4rem}footer ul{list-style:none;margin:0;padding:0}footer li a{display:block;padding:.45rem 0;color:var(--text);text-decoration:none}footer li a:hover{color:var(--blue);text-decoration:underline}.fine{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:1rem 1.2rem;margin:1.75rem 0 1.25rem;font-size:.9rem}.fine p{max-width:none;margin:0}.fine p+p{margin-top:.4rem}
 .nw{white-space:nowrap}

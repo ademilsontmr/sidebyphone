@@ -21,6 +21,8 @@ const article = z.object({
   sources: z.array(z.object({ name: z.string(), url: z.url() })).min(1),
 });
 export const collections = {
+  // The text of a phone's own page. The file name is the id of the phone.
+  about: defineCollection({ loader: glob({ pattern: '*.md', base: './src/content/about' }), schema: z.object({ title: z.string().max(90), math: z.array(z.string()).optional(), short: z.string().optional() }) }),
   news: defineCollection({ loader: glob({ pattern: '*.md', base: './src/content/news' }), schema: article }),
   guides: defineCollection({ loader: glob({ pattern: '*.md', base: './src/content/guides' }), schema: article }),
 };

@@ -4,14 +4,14 @@
   "b": "samsung-galaxy-s26",
   "summary": "The iPhone 17 costs about $70 less. The Galaxy S26 is lighter, has more RAM and adds a telephoto camera with 3x zoom.",
   "pickA": [
-   "You already use a Mac, an iPad or an Apple Watch",
-   "You want the higher-resolution ultrawide camera, 48 MP against 12",
-   "You want to spend less"
+   "Ultrawide camera has 48 MP, against 12",
+   "Peak brightness is 3,000 nits, against 2,600",
+   "Charges wirelessly at up to 25W, against 15W"
   ],
   "pickB": [
-   "You take photos of things far away",
-   "You want a phone that still takes a plastic SIM card",
-   "You like the lightest phone of the two"
+   "Takes a plastic SIM card as well as eSIM",
+   "Weighs 5.9 oz, against 6.2",
+   "Records 8K video, against 4K"
   ],
   "text": [
    [
@@ -29,19 +29,19 @@
   "b": "samsung-galaxy-s26-ultra",
   "summary": "Both have a 6.9-inch screen. The iPhone costs about $100 less. The Galaxy weighs 1.3 oz less and includes a stylus.",
   "pickA": [
-   "You record a lot of video: it reaches 4K at 120 fps",
-   "You already live with other Apple devices",
-   "You want the brighter screen in the sun"
+   "Records 4K video at up to 120 fps",
+   "Peak brightness is 3,000 nits, against 2,600",
+   "Reaches a 50% charge in 15 minutes"
   ],
   "pickB": [
-   "You write or draw on the screen",
-   "You want the longer zoom, 5x against 4x",
-   "You prefer a big phone that weighs less"
+   "Longest zoom is 5x, against 4x",
+   "S Pen stores inside the phone",
+   "Records 8K video at up to 30 fps"
   ],
   "text": [
    [
-    "Two big phones, two ideas",
-    "The Galaxy keeps a pen inside the body. It also has a 200 MP main camera and two telephoto cameras.\n\nThe iPhone uses three 48 MP cameras and one 4x telephoto. It is heavier, 8.8 oz against 7.5."
+    "A pen on one, 4K at 120 fps on the other",
+    "The Galaxy keeps a pen inside the body. It also has a 200 MP main camera and two telephoto cameras.\n\nThe iPhone uses three 48 MP cameras, one of them a 4x telephoto. It is heavier, 8.8 oz against 7.5."
    ],
    [
     "Power and SIM cards",
@@ -52,16 +52,16 @@
  {
   "a": "apple-iphone-18-pro",
   "b": "google-pixel-11-pro",
-  "summary": "Both have a 6.3-inch screen and a real zoom lens. The Pixel costs $100 less and zooms farther, 5x against 4x.",
+  "summary": "Both have a 6.3-inch screen and a telephoto camera. The Pixel costs $100 less and zooms farther, 5x against 4x.",
   "pickA": [
-   "You want the A20 Pro chip and 4K video at 120 fps",
-   "You want the faster charge, 50% in 15 minutes",
-   "Your family uses iMessage and FaceTime"
+   "Records 4K video at up to 120 fps",
+   "Charges to 50% in 15 minutes, against 55% in 30",
+   "Ultrawide and main cameras both have 48 MP"
   ],
   "pickB": [
-   "You want a longer zoom and a 42 MP front camera",
-   "You want seven years of updates in writing",
-   "You want to spend less"
+   "Google promises 7 years of updates",
+   "Front camera has 42 MP, against 18",
+   "Records 8K video at up to 30 fps"
   ],
   "text": [
    [
@@ -69,7 +69,7 @@
     "Each has three rear cameras. The iPhone's are all 48 MP and its telephoto reaches 4x. The Pixel pairs a 50 MP main camera with a 48 MP telephoto that reaches 5x.\n\nThe front cameras differ more: 42 MP on the Pixel and 18 MP on the iPhone."
    ],
    [
-    "Everyday use",
+    "Screen, weight and shared specs",
     "The Pixel's screen is brighter at its peak, 3,600 nits against 3,000, and a little sharper. It is also slightly lighter, 7.2 oz against 7.4.\n\nBoth come with 256GB and 12GB of RAM, charge without a cable at up to 25W and work with eSIM only in the US."
    ]
   ]
@@ -79,14 +79,14 @@
   "b": "apple-iphone-17e",
   "summary": "The Pixel 10a costs $100 less and has a second rear camera. The iPhone 17e comes with twice the storage.",
   "pickA": [
-   "You want an ultrawide camera",
-   "You want a smoother screen, up to 120Hz",
-   "You still use a plastic SIM card"
+   "Has a 13 MP ultrawide camera",
+   "Screen refreshes at up to 120Hz",
+   "Takes a plastic SIM card as well as eSIM"
   ],
   "pickB": [
-   "You want 256GB without paying more",
-   "You want the newer chip, the same as in the iPhone 17",
-   "You want the lighter phone"
+   "Comes with 256GB, against 128GB",
+   "Uses the A19, the same chip as the iPhone 17",
+   "Weighs 6 oz, against 6.5"
   ],
   "text": [
    [
@@ -94,7 +94,7 @@
     "The Pixel gives you 128GB for $599. The iPhone gives you 256GB for $699.\n\nThe iPhone has one 48 MP rear camera. The Pixel has a 48 MP main camera and a 13 MP ultrawide, which fits more of a room or a landscape in the photo."
    ],
    [
-    "Screen and battery",
+    "Brightness and battery size",
     "The Pixel's screen is slightly larger, 6.3 inches against 6.1, and much brighter at its peak: 3,000 nits against 1,200.\n\nIts battery is bigger too, 5,100 mAh against 4,005. Google promises 7 years of updates."
    ]
   ]
@@ -102,16 +102,16 @@
  {
   "a": "samsung-galaxy-z-fold8-ultra",
   "b": "google-pixel-11-pro-fold",
-  "summary": "Both open to an 8-inch screen. The Pixel costs about $200 less and is better sealed. The Galaxy is lighter and thinner.",
+  "summary": "Both open to an 8-inch screen. The Pixel costs about $200 less and is rated IP68, against IP48. The Galaxy is lighter and thinner.",
   "pickA": [
-   "You want the thinner and lighter foldable",
-   "You want the 200 MP main camera",
-   "You want the faster cable charging, 45W"
+   "Main camera has 200 MP, against 48",
+   "Charges at up to 45W by cable, against 30W",
+   "Weighs 7.6 oz, against 8.4"
   ],
   "pickB": [
-   "You want to spend less on a foldable",
-   "You worry about dust: it is rated IP68",
-   "You want the longer zoom, 5x against 3x"
+   "Telephoto reaches 5x, against 3x",
+   "Has 16GB of RAM, against 12GB",
+   "Charges wirelessly at up to 25W, against 20W"
   ],
   "text": [
    [
@@ -120,23 +120,23 @@
    ],
    [
     "Dust, water and cameras",
-    "The Pixel's IP68 rating covers fine dust. The Galaxy's IP48 does not. Both handle water.\n\nThe Galaxy leads on megapixels, with a 200 MP main camera and a 50 MP ultrawide. The Pixel's telephoto reaches farther."
+    "The Pixel's IP68 rating covers fine dust. The Galaxy's IP48 does not. Both handle water.\n\nThe Galaxy has more megapixels, with a 200 MP main camera and a 50 MP ultrawide. The Pixel's telephoto reaches farther."
    ]
   ]
  },
  {
   "a": "samsung-galaxy-z-flip8",
   "b": "motorola-razr-plus-2026",
-  "summary": "The Razr+ costs about $100 less and has a faster screen. The Flip8 is lighter, thinner when closed and has the newer chip.",
+  "summary": "The Razr+ costs about $100 less and refreshes at up to 165Hz, against 120Hz. The Flip8 is lighter, thinner when closed and has the newer chip.",
   "pickA": [
-   "You want seven Android versions of updates",
-   "You want the lighter and thinner flip phone",
-   "You want the more powerful chip"
+   "Samsung promises 7 Android versions",
+   "Weighs 6.3 oz, against 6.7",
+   "Uses the Snapdragon 8 Elite Gen 5"
   ],
   "pickB": [
-   "You want to pay less",
-   "You want the smoother screen, up to 165Hz",
-   "You want faster charging by cable"
+   "Charges at up to 45W by cable, against 25W",
+   "Ultrawide camera has 50 MP, against 12",
+   "Front camera has 32 MP, against 10"
   ],
   "text": [
    [
@@ -144,7 +144,7 @@
     "Both fold in half and open to a 6.9-inch screen. Closed, the Galaxy is 0.52 inches thick and the Razr+ 0.6.\n\nThe outer screens are almost the same size: 4.1 inches on the Galaxy and 4 on the Razr+."
    ],
    [
-    "Battery and cameras",
+    "Battery and cameras in a flip phone",
     "The Razr+ holds 4,500 mAh against 4,300 and charges at up to 45W by cable, against 25W.\n\nBoth have a 50 MP main camera and no telephoto. The Razr+ has the higher-resolution ultrawide, 50 MP against 12."
    ]
   ]
@@ -152,21 +152,21 @@
  {
   "a": "apple-iphone-17",
   "b": "google-pixel-11",
-  "summary": "The two cost almost the same and share a 6.3-inch screen size. The Pixel adds a 5x zoom. The iPhone is lighter.",
+  "summary": "List prices are $30 apart and both screens are 6.3 inches. The Pixel adds a 5x zoom. The iPhone is 0.7 oz lighter.",
   "pickA": [
-   "You want the lighter phone",
-   "You want a higher-resolution ultrawide camera",
-   "You use other Apple devices"
+   "Weighs 6.2 oz, against 6.9",
+   "Ultrawide camera has 48 MP, against 13",
+   "Front camera has 18 MP, against 10.5"
   ],
   "pickB": [
-   "You want a real zoom lens",
-   "You want seven years of updates in writing",
-   "You want more RAM, 12GB against 8GB"
+   "Has 12GB of RAM, against 8GB",
+   "Google promises 7 years of updates",
+   "Battery holds 4,985 mAh, against 3,692"
   ],
   "text": [
    [
-    "The zoom is the difference",
-    "The Pixel has a 10.8 MP telephoto with 5x optical zoom, rare at this price. The iPhone has no telephoto camera.\n\nThe iPhone's ultrawide has 48 MP and the Pixel's 13. For groups and landscapes, that favors the iPhone."
+    "Zoom on one, ultrawide detail on the other",
+    "The Pixel has a 10.8 MP telephoto with 5x optical zoom. The iPhone has no telephoto camera, so distant subjects have to be cropped.\n\nThe iPhone's ultrawide has 48 MP and the Pixel's 13. In groups and landscapes, that leaves more pixels to crop on the iPhone."
    ],
    [
     "Price and battery",
@@ -177,20 +177,20 @@
  {
   "a": "samsung-galaxy-a57",
   "b": "google-pixel-10a",
-  "summary": "Same price, same storage. The Galaxy has a bigger screen. The Pixel is brighter, more compact and charges without a cable.",
+  "summary": "Same price, same storage. The Galaxy has a 6.7-inch screen, against 6.3. The Pixel is brighter and charges without a cable.",
   "pickA": [
-   "You want a big screen for videos",
-   "You want faster charging by cable, 45W",
-   "You want the thinner phone"
+   "Charges at up to 45W by cable, against 30W",
+   "Measures 0.27 inches thick, against 0.35",
+   "Weighs 6.3 oz, against 6.5"
   ],
   "pickB": [
-   "You want a phone that fits a smaller hand",
-   "You want wireless charging",
-   "You want seven years of updates"
+   "Charges wirelessly at up to 10W",
+   "Google promises 7 years of updates",
+   "Stands 6.06 inches tall, against 6.36"
   ],
   "text": [
    [
-    "Big or small",
+    "6.7 inches or 6.3",
     "The Galaxy has a 6.7-inch screen and the Pixel a 6.3-inch one. Even so, the Galaxy is a little lighter, 6.3 oz against 6.5, and thinner.\n\nThe Pixel's screen gets brighter, 3,000 nits against 1,900."
    ],
    [
@@ -204,14 +204,14 @@
   "b": "samsung-galaxy-z-fold8",
   "summary": "Both open like a book to a 7.6-inch screen. The Galaxy costs about $100 less and is 1.9 oz lighter.",
   "pickA": [
-   "You want an iPhone that opens into a small tablet",
-   "You want the better dust rating, IP68",
-   "You want the sharper inner screen"
+   "Rated IP68, which covers fine dust, against IP48",
+   "Inner screen shows 430 pixels per inch, against 404",
+   "Works with eSIM only"
   ],
   "pickB": [
-   "You want the lighter foldable",
-   "You still use a plastic SIM card",
-   "You want to spend less"
+   "Weighs 7.1 oz, against 9",
+   "Takes a plastic SIM card as well as eSIM",
+   "Samsung promises 7 Android versions"
   ],
   "text": [
    [
@@ -229,22 +229,22 @@
   "b": "google-pixel-11",
   "summary": "The Pixel costs about $100 less, zooms farther and has a bigger battery. The Galaxy is an ounce lighter and records 8K video.",
   "pickA": [
-   "You want one of the lightest phones here",
-   "You still use a plastic SIM card",
-   "You want 8K video"
+   "Weighs 5.9 oz, against 6.9",
+   "Takes a plastic SIM card, and the US Pixel does not",
+   "Measures 0.28 inches thick, against 0.34"
   ],
   "pickB": [
-   "You want 5x zoom, not 3x",
-   "You want the bigger battery",
-   "You want faster wireless charging"
+   "Zooms to 5x, against 3x",
+   "Charges wirelessly at up to 25W, against 15W",
+   "Peak brightness is 3,000 nits, against 2,600"
   ],
   "text": [
    [
-    "Light or long-lasting",
-    "The Galaxy weighs 5.9 oz and the Pixel 6.9. Both have a 6.3-inch screen, so the Galaxy simply feels smaller.\n\nPart of that weight is battery: 4,985 mAh in the Pixel and 4,300 in the Galaxy."
+    "An ounce of difference",
+    "The Galaxy weighs 5.9 oz and the Pixel 6.9. Both have a 6.3-inch screen, so the gap is in the body and not in the display.\n\nPart of that weight is battery: 4,985 mAh in the Pixel and 4,300 in the Galaxy."
    ],
    [
-    "Cameras",
+    "Telephotos, memory and support",
     "Both have three rear cameras. The Galaxy's telephoto is a 10 MP lens at 3x. The Pixel's is a 10.8 MP lens at 5x.\n\nBoth come with 256GB and 12GB of RAM, and both brands promise long support: 7 Android versions from Samsung and 7 years from Google."
    ]
   ]
@@ -252,21 +252,21 @@
  {
   "a": "samsung-galaxy-s26-ultra",
   "b": "google-pixel-11-pro-xl",
-  "summary": "The Pixel costs about $100 less and has a brighter screen. The Galaxy has a pen, more camera hardware and weighs less.",
+  "summary": "The Pixel costs about $100 less and has a brighter screen. The Galaxy has a pen, a second telephoto camera and weighs 0.5 oz less.",
   "pickA": [
-   "You want the built-in stylus",
-   "You want the 200 MP main camera and two telephotos",
-   "You want the lighter big phone"
+   "Main camera has 200 MP, against 50",
+   "S Pen is included and stores inside",
+   "Charges at up to 60W by cable, against 45W"
   ],
   "pickB": [
-   "You want the brighter screen",
-   "You want a 42 MP front camera",
-   "You want to spend less"
+   "Peak brightness is 3,600 nits, against 2,600",
+   "Front camera has 42 MP, against 12",
+   "US model works with eSIM only"
   ],
   "text": [
    [
     "Pen and cameras",
-    "Both reach 5x optical zoom with their longest lens, 50 MP on the Galaxy and 48 MP on the Pixel. The Galaxy adds a second telephoto at 3x.\n\nFor selfies the Pixel is ahead on paper, 42 MP against 12."
+    "Both reach 5x optical zoom with their longest lens, 50 MP on the Galaxy and 48 MP on the Pixel. The Galaxy adds a second telephoto at 3x.\n\nFor selfies the Pixel lists more resolution, 42 MP against 12."
    ],
    [
     "Size and battery",
@@ -277,16 +277,16 @@
  {
   "a": "apple-iphone-18-pro",
   "b": "apple-iphone-17",
-  "summary": "The 18 Pro costs $270 more. It adds a 4x zoom lens, a faster chip and 4K video at 120 fps, but it is heavier.",
+  "summary": "The 18 Pro costs $270 more. It adds a 4x zoom lens, a faster chip and 4K video at 120 fps. The iPhone 17 is 1.2 oz lighter.",
   "pickA": [
-   "You use zoom often",
-   "You record video and want 4K at 120 fps",
-   "You want the longer battery, up to 36 hours of video"
+   "Plays up to 36 hours of video, against 30",
+   "Has 12GB of RAM, against 8GB",
+   "Telephoto camera has 48 MP"
   ],
   "pickB": [
-   "You want the same screen size for less money",
-   "You prefer a lighter phone",
-   "You rarely zoom in"
+   "Costs $929, or $899 when activated with a carrier",
+   "Weighs 6.2 oz, against 7.4",
+   "Records 4K video at up to 60 fps"
   ],
   "text": [
    [
@@ -302,24 +302,24 @@
  {
   "a": "apple-iphone-17",
   "b": "apple-iphone-17e",
-  "summary": "The iPhone 17e costs $230 less with the same chip and storage. The iPhone 17 adds a better screen and an ultrawide camera.",
+  "summary": "The iPhone 17e costs $230 less with the same chip and storage. The iPhone 17 adds a brighter 120Hz screen and an ultrawide camera.",
   "pickA": [
-   "You want an ultrawide camera",
-   "You want a smoother and brighter screen",
-   "You want faster charging"
+   "Peak brightness is 3,000 nits, against 1,200",
+   "Has a 48 MP ultrawide camera",
+   "Front camera has 18 MP, against 12"
   ],
   "pickB": [
-   "You want the lowest-priced new iPhone here",
-   "You mostly take simple photos",
-   "You like a smaller phone"
+   "Costs $699, against $929",
+   "Has a 6.1-inch screen, against 6.3",
+   "Weighs 6 oz, against 6.2"
   ],
   "text": [
    [
-    "Where the 17e saves money",
+    "What the 17e leaves out",
     "It has one rear camera instead of two. Its screen reaches 1,200 nits, against 3,000, and Apple does not list a refresh rate for it.\n\nBoth use the A19 chip and come with 256GB."
    ],
    [
-    "Battery and charging",
+    "Video hours and charging speed",
     "Apple says the iPhone 17 plays up to 30 hours of video and the 17e up to 26.\n\nWireless charging tops out at 25W on the iPhone 17 and 15W on the 17e. By cable, half a charge takes 20 minutes on the first and 30 on the second."
    ]
   ]
@@ -327,24 +327,24 @@
  {
   "a": "samsung-galaxy-s26-ultra",
   "b": "samsung-galaxy-s26-plus",
-  "summary": "The Ultra costs $200 more. It adds the S Pen, a 200 MP camera and 5x zoom. The S26+ is lighter and just as fast.",
+  "summary": "The Ultra costs $200 more. It adds the S Pen, a 200 MP camera and 5x zoom. The S26+ is 0.8 oz lighter and has the same chip.",
   "pickA": [
-   "You want the pen",
-   "You want the longest zoom Samsung sells here",
-   "You want the bigger screen"
+   "Has a 6.9-inch screen, against 6.7",
+   "Zooms to 5x, against 3x",
+   "Charges wirelessly at up to 25W, against 20W"
   ],
   "pickB": [
-   "You want a big screen in a lighter phone",
-   "You do not need a stylus",
-   "You want the sharper screen"
+   "Weighs 6.7 oz, against 7.5",
+   "Screen shows 516 pixels per inch, against 500",
+   "Measures 0.29 inches thick, against 0.31"
   ],
   "text": [
    [
-    "Cameras",
+    "Four rear cameras or three",
     "The Ultra has a 200 MP main camera, a 50 MP ultrawide and two telephotos. The longer one is a 50 MP lens at 5x.\n\nThe S26+ has a 50 MP main camera, a 12 MP ultrawide and a 10 MP telephoto at 3x."
    ],
    [
-    "The rest is close",
+    "Chip, memory and charging",
     "Both use the Snapdragon 8 Elite Gen 5 with 12GB of RAM and 256GB. The batteries are 5,000 and 4,900 mAh.\n\nThe Ultra charges faster, at up to 60W by cable against 45W. It weighs 7.5 oz and the S26+ weighs 6.7."
    ]
   ]
@@ -354,14 +354,14 @@
   "b": "samsung-galaxy-s26-plus",
   "summary": "The S26+ costs $200 more for a 6.7-inch screen, a bigger battery and faster charging. The cameras are the same.",
   "pickA": [
-   "You want the smaller and lighter phone",
-   "You want the same cameras for less",
-   "You use the phone with one hand"
+   "Weighs 5.9 oz, against 6.7",
+   "Measures 2.82 inches wide, against 2.98",
+   "Costs $999.99, against $1,199.99"
   ],
   "pickB": [
-   "You watch a lot of video",
-   "You want the bigger battery",
-   "You want faster charging"
+   "Screen shows 1440 x 3120 pixels, against 1080 x 2340",
+   "Reaches 69% in 30 minutes, against 55%",
+   "Charges wirelessly at up to 20W, against 15W"
   ],
   "text": [
    [
@@ -369,7 +369,7 @@
     "The screen grows from 6.3 to 6.7 inches and gets sharper, from 411 to 516 ppi.\n\nThe battery goes from 4,300 to 4,900 mAh. Cable charging goes from 25W to 45W."
    ],
    [
-    "What stays the same",
+    "What the two S26 sizes share",
     "Both have the Snapdragon 8 Elite Gen 5, 12GB of RAM and 256GB.\n\nBoth have a 50 MP main camera, a 12 MP ultrawide and a 10 MP telephoto with 3x zoom."
    ]
   ]
@@ -379,18 +379,18 @@
   "b": "samsung-galaxy-s26",
   "summary": "The FE costs $300 less and has a bigger screen and battery. The S26 has twice the storage, more RAM and a faster chip.",
   "pickA": [
-   "You want a large Galaxy for less",
-   "You want faster charging by cable",
-   "You want the bigger battery"
+   "Charges at up to 45W by cable, against 25W",
+   "Battery holds 4,900 mAh, against 4,300",
+   "Has a 6.7-inch screen, against 6.3"
   ],
   "pickB": [
-   "You want a compact phone",
-   "You want 256GB and 12GB of RAM",
-   "You want the brighter screen"
+   "Peak brightness is 2,600 nits, against 1,900",
+   "Comes with 256GB, against 128GB",
+   "Weighs 5.9 oz, against 6.8"
   ],
   "text": [
    [
-    "Not the same phone made cheaper",
+    "Two sizes and two chips",
     "The FE has a 6.7-inch screen and the S26 a 6.3-inch one. The FE weighs 6.8 oz and the S26 5.9.\n\nThe FE uses Samsung's Exynos 2500 chip with 8GB of RAM. The S26 uses a Snapdragon with 12GB."
    ],
    [
@@ -402,16 +402,16 @@
  {
   "a": "motorola-moto-g-stylus-2026",
   "b": "samsung-galaxy-a37",
-  "summary": "The two cost about the same. The Moto brings a pen, a headphone jack and a card slot. The Galaxy has the longer update promise.",
+  "summary": "They are $10 apart. The Moto has a pen, a headphone jack and a card slot. The Galaxy is promised 6 Android versions, against 2.",
   "pickA": [
-   "You want a stylus without paying for an Ultra",
-   "You use wired headphones or a memory card",
-   "You want the brighter and sharper screen"
+   "Screen shows 446 pixels per inch, against 385",
+   "Charges wirelessly at up to 15W",
+   "Has 8GB of RAM, against 6GB"
   ],
   "pickB": [
-   "You plan to keep the phone for many years",
-   "You like Samsung's software",
-   "You want a phone without a pen to lose"
+   "Samsung promises 6 Android versions",
+   "Costs $489.99, against $499.99",
+   "Measures 0.29 inches thick, against 0.33"
   ],
   "text": [
    [
@@ -427,20 +427,20 @@
  {
   "a": "samsung-galaxy-a27",
   "b": "motorola-moto-g-power-2026",
-  "summary": "The Galaxy costs $20 less and is promised more updates. The Moto has more RAM, stronger water protection and a headphone jack.",
+  "summary": "The Galaxy costs $20 less and is promised 6 Android versions. The Moto has more RAM, an IP68/IP69 rating and a headphone jack.",
   "pickA": [
-   "You want 6 Android versions of updates",
-   "You prefer an AMOLED screen, with deeper blacks",
-   "You record video in 4K"
+   "Has an AMOLED screen, which shows deeper blacks",
+   "Records 4K video, against 1080p",
+   "Weighs 7.1 oz, against 7.3"
   ],
   "pickB": [
-   "You want 8GB of RAM",
-   "You use wired headphones",
-   "You want the better water rating"
+   "Has 8GB of RAM, against 6GB",
+   "Rated IP68/IP69, against IP64",
+   "Front camera has 32 MP, against 12"
   ],
   "text": [
    [
-    "Screens",
+    "AMOLED and LCD",
     "The Galaxy has a 6.7-inch AMOLED screen. The Moto has a 6.8-inch LCD. AMOLED turns off the pixels in black areas, so dark scenes look darker.\n\nBoth refresh at up to 120Hz and have almost the same sharpness."
    ],
    [
@@ -454,14 +454,14 @@
   "b": "motorola-moto-g-2026",
   "summary": "The Galaxy A17 costs $30 less and has a sharper AMOLED screen. The Moto G has a bigger battery and a headphone jack.",
   "pickA": [
-   "You want the lowest price here",
-   "You watch videos and want a sharper screen",
-   "You want an ultrawide camera"
+   "Has a 5 MP ultrawide camera",
+   "Costs $269.99, against $299.99",
+   "Weighs 6.8 oz, against 7.1"
   ],
   "pickB": [
-   "You use wired headphones or a memory card",
-   "You want the bigger battery",
-   "You take a lot of selfies"
+   "Has a slot for a memory card",
+   "Front camera has 32 MP, against 13",
+   "Battery holds 5,200 mAh, against 5,000"
   ],
   "text": [
    [
@@ -477,16 +477,16 @@
  {
   "a": "motorola-razr-ultra-2026",
   "b": "samsung-galaxy-z-flip8",
-  "summary": "The Razr Ultra costs $300 more and doubles the storage. The Flip8 is lighter, thinner and has the longer update promise.",
+  "summary": "The Razr Ultra costs $300 more and doubles the storage. The Flip8 is lighter and thinner, and is promised 7 Android versions.",
   "pickA": [
-   "You want 512GB and 16GB of RAM",
-   "You want the bigger battery and faster charging",
-   "You take many selfies"
+   "Comes with 512GB and 16GB of RAM, against 256GB and 12GB",
+   "Front camera has 50 MP, against 10",
+   "Records 8K video, against 4K"
   ],
   "pickB": [
-   "You want to spend less",
-   "You want the lighter and thinner phone",
-   "You want seven Android versions of updates"
+   "Costs $1,199.99, against $1,499.99",
+   "Weighs 6.3 oz, against 7",
+   "Uses the Snapdragon 8 Elite Gen 5"
   ],
   "text": [
    [
@@ -494,7 +494,7 @@
     "Its battery holds 5,000 mAh against 4,300. It charges at up to 68W by cable and 30W without one. The Flip8 stops at 25W and 15W.\n\nThe screen is brighter too, 5,000 nits against 3,000, and refreshes at up to 165Hz."
    ],
    [
-    "What the Flip8 does better",
+    "Weight, thickness and updates on the Flip8",
     "It weighs 6.3 oz against 7 and is 0.52 inches thick when closed, against 0.62.\n\nSamsung promises 7 Android versions. We found no such promise for the Razr Ultra."
    ]
   ]
@@ -504,14 +504,14 @@
   "b": "motorola-razr-plus-2026",
   "summary": "The Razr+ costs $300 more for a faster chip, more RAM and a larger outer screen. The Razr has the bigger battery.",
   "pickA": [
-   "You want the lowest-priced folding phone here",
-   "You want the bigger battery",
-   "You will mostly use the phone open"
+   "Costs $799.99, against $1,099.99",
+   "Battery holds 4,800 mAh, against 4,500",
+   "Screen refreshes at up to 120Hz"
   ],
   "pickB": [
-   "You want to do more on the outer screen",
-   "You want 12GB of RAM",
-   "You want 165Hz and faster charging"
+   "Outer screen is 4 inches, against 3.6",
+   "Screen refreshes at up to 165Hz",
+   "Records 4K video at up to 60 fps, against 30"
   ],
   "text": [
    [
@@ -529,18 +529,18 @@
   "b": "samsung-galaxy-s26-fe",
   "summary": "Same price. The Nothing Phone (3) has twice the storage and more RAM. The S26 FE is lighter and is promised more Android versions.",
   "pickA": [
-   "You want 256GB and 12GB of RAM for the same money",
-   "You want a higher-resolution ultrawide and zoom camera",
-   "You want a phone that looks different"
+   "Has 12GB of RAM, against 8GB",
+   "Ultrawide has 50 MP, against 12",
+   "Small round screen on the back shows notifications"
   ],
   "pickB": [
-   "You want the longer promise of new Android versions",
-   "You want the lighter phone",
-   "You want the slimmer phone"
+   "Weighs 6.8 oz, against 7.7",
+   "Measures 0.29 inches thick, against 0.35",
+   "Samsung promises 7 Android versions"
   ],
   "text": [
    [
-    "More for the money, on paper",
+    "Storage, battery and brightness at $700",
     "For about $700, the Nothing gives you 256GB and the Galaxy 128GB. The Nothing's battery is also a bit larger, 5,150 mAh against 4,900, and it charges at up to 65W against 45W.\n\nIts screen is brighter at its peak, 4,500 nits against 1,900."
    ],
    [
@@ -552,20 +552,20 @@
  {
   "a": "nothing-phone-4a-pro",
   "b": "google-pixel-10a",
-  "summary": "The Nothing costs $100 less, with a zoom lens and a bigger screen. The Pixel is smaller, better sealed and supported for longer.",
+  "summary": "The Nothing costs $100 less, with a zoom lens and a bigger screen. The Pixel is smaller, rated IP68 and gets 7 years of updates.",
   "pickA": [
-   "You want a zoom lens for under $500",
-   "You want a big, smooth screen",
-   "You want faster charging by cable"
+   "Telephoto has 50 MP and zooms to 3.5x",
+   "Charges at up to 50W by cable, against 30W",
+   "Peak brightness is 5,000 nits, against 3,000"
   ],
   "pickB": [
-   "You want seven years of updates",
-   "You want wireless charging",
-   "You want a compact phone"
+   "Charges wirelessly at up to 10W",
+   "Weighs 6.5 oz, against 7.4",
+   "Stands 6.06 inches tall, against 6.44"
   ],
   "text": [
    [
-    "Zoom or support",
+    "Zoom and years of support",
     "The Nothing has a 50 MP telephoto with 3.5x optical zoom. The Pixel has no telephoto.\n\nThe Pixel gets 7 years of updates. The Nothing gets 3 years of Android updates and 6 of security patches."
    ],
    [
@@ -577,24 +577,24 @@
  {
   "a": "apple-iphone-air",
   "b": "apple-iphone-17",
-  "summary": "The Air is thinner and has a bigger screen. The iPhone 17 costs $170 less, has a second camera and lasts longer.",
+  "summary": "The Air is thinner and has a bigger screen. The iPhone 17 costs $170 less, has a second rear camera and plays video for 3 more hours.",
   "pickA": [
-   "You want the thinnest phone here in one piece",
-   "You want a bigger screen without the weight",
-   "You want more RAM, 12GB against 8GB"
+   "Has 12GB of RAM, against 8GB",
+   "Weighs 5.8 oz, against 6.2",
+   "Uses the A19 Pro chip, against the A19"
   ],
   "pickB": [
-   "You want an ultrawide camera",
-   "You want the longer battery life",
-   "You want to spend less"
+   "Has a 48 MP ultrawide camera",
+   "Charges wirelessly at up to 25W, against 20W",
+   "Costs $929, against $1,099"
   ],
   "text": [
    [
-    "Thin has a price",
-    "The Air is 0.22 inches thick and the iPhone 17 is 0.31. The Air has a 6.5-inch screen and still weighs less, 5.8 oz against 6.2.\n\nTo get there, Apple left one rear camera. The iPhone 17 has two."
+    "0.22 inches thick, with one rear camera",
+    "The Air is 0.22 inches thick and the iPhone 17 is 0.31. The Air has a 6.5-inch screen and still weighs less, 5.8 oz against 6.2.\n\nThe Air has one rear camera. The iPhone 17 has two, and the second is an ultrawide that fits more in the photo."
    ],
    [
-    "Battery",
+    "Hours of video and charging time",
     "Apple says the Air plays up to 27 hours of video and the iPhone 17 up to 30.\n\nThe iPhone 17 also charges faster. By cable it reaches 50% in 20 minutes, against 30 for the Air."
    ]
   ]
@@ -604,14 +604,14 @@
   "b": "samsung-galaxy-z-fold8-ultra",
   "summary": "The Razr Fold costs about $200 less, with twice the storage and a bigger battery. The Galaxy is an ounce lighter and thinner.",
   "pickA": [
-   "You want 512GB and 16GB of RAM",
-   "You want the bigger battery and faster charging",
-   "You want the brighter screen"
+   "Has 16GB of RAM, against 12GB",
+   "Peak brightness is 6,200 nits, against 3,000",
+   "Telephoto has 50 MP, against 10"
   ],
   "pickB": [
-   "You want the lighter foldable",
-   "You want the 200 MP camera",
-   "You want the thinner phone when closed"
+   "Main camera has 200 MP, against 50",
+   "Measures 0.35 inches thick when closed, against 0.4",
+   "Weighs 7.6 oz, against 8.6"
   ],
   "text": [
    [
@@ -629,14 +629,14 @@
   "b": "google-pixel-10a",
   "summary": "Same price and screen size. The Edge is lighter and adds a 3x zoom. The Pixel is promised seven years of updates.",
   "pickA": [
-   "You want a zoom lens at this price",
-   "You want the lightest phone here",
-   "You want faster charging"
+   "Front camera has 50 MP, against 13",
+   "Charges at up to 60W by cable, against 30W",
+   "Peak brightness is 5,200 nits, against 3,000"
   ],
   "pickB": [
-   "You want updates for longer",
-   "You want the slightly bigger battery",
-   "You want Android from the company that makes it"
+   "Battery holds 5,100 mAh, against 5,000",
+   "Records 4K video at up to 60 fps, against 30",
+   "Google makes both the phone and Android"
   ],
   "text": [
    [
@@ -652,16 +652,16 @@
  {
   "a": "redmagic-12-pro",
   "b": "samsung-galaxy-s26-ultra",
-  "summary": "The RedMagic 12 Pro costs about $500 less and has a far bigger battery. The Galaxy S26 Ultra has better zoom, an S Pen and works with eSIM.",
+  "summary": "The RedMagic 12 Pro costs about $500 less and has a battery 3,400 mAh larger. The Galaxy S26 Ultra has 5x zoom, an S Pen and eSIM.",
   "pickA": [
-   "You play heavy games for a long time",
-   "You want the bigger battery, 8,400 mAh against 5,000",
-   "You want to spend less"
+   "Has a fan inside, liquid cooling and touch triggers",
+   "Charges at up to 80W with or without a cable",
+   "Screen refreshes at up to 185Hz, against 120Hz"
   ],
   "pickB": [
-   "You care about zoom",
-   "You need eSIM",
-   "You write or draw with a stylus"
+   "Has two telephoto cameras, 3x and 5x",
+   "Works with eSIM and plastic SIM cards",
+   "Main camera has 200 MP, against 50"
   ],
   "text": [
    [
@@ -669,11 +669,11 @@
     "The RedMagic has a fan inside, liquid cooling and touch triggers on the side. Its 6.85-inch screen refreshes at up to 185Hz, against 120Hz on the Galaxy.\n\nIt also runs a newer chip, the Snapdragon 8 Elite Extreme Gen 6. The Galaxy has the Snapdragon 8 Elite Gen 5."
    ],
    [
-    "What you give up",
+    "Zoom and SIM cards",
     "The RedMagic has no telephoto camera. The Galaxy has two, and the longer one gives 5x optical zoom.\n\nThe RedMagic takes plastic SIM cards only, so it does not work with a line that exists only as eSIM. Check that before you buy."
    ],
    [
-    "Battery",
+    "8,400 mAh and 5,000",
     "The RedMagic fits 8,400 mAh in a phone of 7.9 oz. The Galaxy holds 5,000 mAh and weighs 7.5 oz. The RedMagic charges at up to 80W with or without a cable."
    ]
   ]
@@ -681,20 +681,20 @@
  {
   "a": "xiaomi-18-pro-max",
   "b": "samsung-galaxy-s26-ultra",
-  "summary": "The Xiaomi has a bigger battery and faster charging, but it is not sold in the US. The Galaxy is, and it comes with an S Pen.",
+  "summary": "The Xiaomi has a bigger battery and faster charging, and is not sold in the US. The Galaxy is sold there and comes with an S Pen.",
   "pickA": [
-   "You can buy it outside the US and use it there",
-   "You want the bigger battery, 7,050 mAh against 5,000",
-   "You want faster charging, with a cable or without"
+   "Has a second 2.9-inch screen on the back",
+   "Telephoto has 200 MP, against 50",
+   "Peak brightness is 4,000 nits, against 2,600"
   ],
   "pickB": [
-   "You live in the US and want it to work with any carrier",
-   "You write or draw with a stylus",
-   "You want the lighter phone of the two"
+   "Sold in the US at $1,399.99",
+   "Weighs 7.5 oz, against 8.1",
+   "Screen shows 500 pixels per inch, against 419"
   ],
   "text": [
    [
-    "Battery and charging",
+    "Battery size and charging speed",
     "Both have a 6.9-inch screen, yet the Xiaomi fits 7,050 mAh and the Galaxy 5,000. The Xiaomi also charges at up to 100W by cable and 50W without one. The Galaxy stops at 60W and 25W.\n\nThe Xiaomi is heavier: 8.1 oz against 7.5."
    ],
    [
@@ -708,14 +708,14 @@
   "b": "apple-iphone-17",
   "summary": "Two 6.3-inch phones. The Xiaomi 17 adds a telephoto camera and a much bigger battery. The iPhone 17 is lighter and is sold in the US.",
   "pickA": [
-   "You live where Xiaomi sells it",
-   "You take photos of things far away",
-   "You want the bigger battery, 6,330 mAh against 3,692"
+   "Has 12GB of RAM, against 8GB",
+   "Records 8K video, against 4K",
+   "Charges wirelessly at up to 50W, against 25W"
   ],
   "pickB": [
-   "You live in the US",
-   "You already use a Mac, an iPad or an Apple Watch",
-   "You want the lighter phone of the two"
+   "Weighs 6.2 oz, against 6.7",
+   "Has a US price, $929 without a carrier",
+   "US model works with eSIM only"
   ],
   "text": [
    [
@@ -723,7 +723,7 @@
     "Both screens measure 6.3 inches and refresh at up to 120Hz. The Xiaomi holds 6,330 mAh and the iPhone 3,692. The systems differ, so these numbers alone do not say how many hours each one lasts.\n\nThe Xiaomi weighs 6.7 oz and the iPhone 6.2."
    ],
    [
-    "Cameras",
+    "Three 50 MP cameras or two of 48",
     "The Xiaomi has three rear cameras of 50 MP, and one is a telephoto. The iPhone has two of 48 MP and no telephoto.\n\nThe front camera has 50 MP on the Xiaomi and 18 MP on the iPhone."
    ],
    [
@@ -737,14 +737,14 @@
   "b": "motorola-moto-g-power-2026",
   "summary": "The TCL costs $70 less and has a matte screen that cuts glare. The Moto G Power has a headphone jack and an IP69 rating.",
   "pickA": [
-   "You read a lot on the phone",
-   "You record video in 4K",
-   "You want to spend less"
+   "Has a paper-like mode for reading",
+   "Records 4K video, against 1080p",
+   "Charges at up to 33W by cable, against 30W"
   ],
   "pickB": [
-   "You use wired headphones",
-   "You prefer a regular glossy screen",
-   "You want the tougher water rating, with IP69"
+   "Has a headphone jack",
+   "Rated IP68/IP69, against IP68",
+   "Peak brightness is 1,000 nits, against 900"
   ],
   "text": [
    [
@@ -752,7 +752,7 @@
     "Both are big LCD screens that refresh at up to 120Hz: 6.9 inches on the TCL and 6.8 on the Motorola. The TCL is matte. It cuts glare and has a paper-like mode for reading.\n\nThe Motorola is a little brighter on paper, 1,000 nits against 900."
    ],
    [
-    "The rest is close",
+    "What the TCL and the Motorola share",
     "Both have a 5,200 mAh battery, 8GB of RAM, 128GB of storage, a slot for a memory card and a 50 MP main camera. They weigh the same, 7.3 oz.\n\nThe TCL records video in 4K. The Motorola stops at 1080p."
    ]
   ]
@@ -762,22 +762,22 @@
   "b": "samsung-galaxy-a17",
   "summary": "The BLU Bold N4 has four times the storage and twice the RAM for $30 more. The Galaxy A17 is lighter and came with a newer Android.",
   "pickA": [
-   "You keep many photos, videos and games on the phone",
-   "You want fast charging, up to 66W by cable",
-   "You want more RAM, 8GB against 4GB"
+   "Charges at up to 66W by cable",
+   "Has a second 1.74-inch screen on the back",
+   "Front camera has 16 MP, against 13"
   ],
   "pickB": [
-   "You want the newer version of Android",
-   "You want the lighter phone of the two",
-   "You want to spend as little as possible"
+   "Came out with Android 16, against Android 15",
+   "Weighs 6.8 oz, against 7.5",
+   "Costs $269.99, against $299.99"
   ],
   "text": [
    [
     "Storage and memory",
-    "The BLU comes with 512GB and 8GB of RAM. The Galaxy has 128GB and 4GB. At these prices, that is a big gap.\n\nBoth have an AMOLED screen of about the same size, 6.78 inches on the BLU and 6.7 on the Galaxy, and both hold 5,000 mAh."
+    "The BLU comes with 512GB and 8GB of RAM. The Galaxy has 128GB and 4GB. More storage holds more photos, videos and games, and more RAM keeps more apps open.\n\nBoth have an AMOLED screen of about the same size, 6.78 inches on the BLU and 6.7 on the Galaxy, and both hold 5,000 mAh."
    ],
    [
-    "Software",
+    "Android versions",
     "The BLU came out with Android 15 and the Galaxy with Android 16. We found no update promise for the BLU. If you plan to keep the phone for years, ask about that first."
    ]
   ]
@@ -787,18 +787,18 @@
   "b": "google-pixel-10a",
   "summary": "The Xiaomi 17T has a telephoto camera and a bigger battery. The Pixel 10a is smaller, is sold in the US and gets seven years of updates.",
   "pickA": [
-   "You live where Xiaomi sells it",
-   "You want a telephoto camera",
-   "You want the bigger battery, 6,500 mAh against 5,100"
+   "Has 12GB of RAM, against 8GB",
+   "Comes with 256GB, against 128GB",
+   "Charges at up to 67W by cable, against 30W"
   ],
   "pickB": [
-   "You live in the US",
-   "You want a smaller and lighter phone",
-   "You want wireless charging"
+   "Charges wirelessly at up to 10W",
+   "Weighs 6.5 oz, against 7.1",
+   "Has a US price, $599"
   ],
   "text": [
    [
-    "Size and battery",
+    "Screen size, weight and charging",
     "The Xiaomi has a 6.59-inch screen and weighs 7.1 oz. The Pixel has 6.3 inches and weighs 6.5 oz.\n\nThe Xiaomi holds 6,500 mAh and charges at up to 67W by cable. The Pixel holds 5,100 mAh and charges at up to 30W, but it also charges without a cable."
    ],
    [
@@ -812,26 +812,26 @@
   "b": "google-pixel-11",
   "summary": "The Pixel 10 costs $100 less. The Pixel 11 doubles the storage, weighs a bit less and charges faster without a cable.",
   "pickA": [
-   "You want to keep $100 in your pocket",
-   "You can live with 128GB of photos and apps",
-   "You don't need wireless charging above 15W"
+   "Costs $799 with 128GB",
+   "Costs $899 with 256GB, the same as the Pixel 11",
+   "Came out in August 2025, a year before the Pixel 11"
   ],
   "pickB": [
-   "You want 256GB from the start",
-   "You charge on a pad and want up to 25W",
-   "You want the newer Tensor G6 chip"
+   "Comes with 256GB at its $899 list price",
+   "Charges wirelessly at up to 25W, against 15W",
+   "Uses the Tensor G6 chip, against the G5"
   ],
   "text": [
    [
-    "The $100 question is storage",
-    "The Pixel 10 lists at $799 with 128GB. The Pixel 11 lists at $899 with 256GB.\n\nIf you want 256GB either way, the newer phone is the easier call, since Google's store asks $899 for that size of the Pixel 10 too."
+    "The $100 gap and the storage",
+    "The Pixel 10 lists at $799 with 128GB. The Pixel 11 lists at $899 with 256GB.\n\nAt 256GB the gap disappears, since Google's store asks $899 for that size of the Pixel 10 too. The $100 saving exists only with 128GB."
    ],
    [
     "What stays the same",
     "You get a 6.3-inch screen with 1080 x 2424 pixels on both, up to 3,000 nits and 12GB of RAM.\n\nThe camera numbers match as well: 48 MP main, 13 MP ultrawide and a 10.8 MP telephoto with 5x optical zoom. Equal megapixels don't mean the photos come out identical."
    ],
    [
-    "Where the newer one moves ahead",
+    "What the Pixel 11 changes",
     "The Pixel 11 has the Tensor G6 and the Pixel 10 the G5. It also weighs 6.9 oz against 7.2, which is a small gap in the hand.\n\nWireless charging reaches 25W on the Pixel 11 and 15W on the Pixel 10. By cable, both go up to 30W."
    ]
   ]
@@ -841,23 +841,23 @@
   "b": "google-pixel-10a",
   "summary": "The Pixel 10 costs $200 more and adds a 5x zoom, more RAM and faster wireless charging. The 10a is lighter and takes a SIM card.",
   "pickA": [
-   "You often shoot things that are far away",
-   "You want 12GB of RAM and the Tensor G5",
-   "You want up to 15W on a wireless charger"
+   "Has a third rear camera, a 10.8 MP telephoto",
+   "Runs the Tensor G5 with 12GB of RAM",
+   "Charges wirelessly at up to 15W, against 10W"
   ],
   "pickB": [
-   "You want to pay $599 instead of $799",
-   "You still use a physical Nano-SIM",
-   "You prefer a phone of 6.5 oz over one of 7.2"
+   "Costs $599, against $799",
+   "Takes a physical Nano-SIM as well as eSIM",
+   "Weighs 6.5 oz, against 7.2"
   ],
   "text": [
    [
     "A third camera for $200 more",
-    "The clearest thing the extra money buys is the 10.8 MP telephoto with 5x optical zoom. The 10a has no telephoto, so anything far off means cropping in digitally.\n\nOn the main and ultrawide cameras they list the same resolution, 48 and 13 MP. For selfies, the 10a lists 13 MP and the Pixel 10 lists 10.5."
+    "The camera count is the clearest difference. The Pixel 10 has a 10.8 MP telephoto with 5x optical zoom. The 10a has no telephoto, so anything far off means cropping in digitally.\n\nOn the main and ultrawide cameras they list the same resolution, 48 and 13 MP. For selfies, the 10a lists 13 MP and the Pixel 10 lists 10.5."
    ],
    [
     "Chip and memory",
-    "You get a Tensor G5 and 12GB of RAM in the Pixel 10, against a Tensor G4 and 8GB in the 10a. That matters most if you plan to keep the phone for years.\n\nGoogle promises 7 years of updates for each one."
+    "You get a Tensor G5 and 12GB of RAM in the Pixel 10, against a Tensor G4 and 8GB in the 10a. More RAM lets more apps stay open in the background.\n\nGoogle promises 7 years of updates for each one."
    ],
    [
     "In the hand and on the charger",
@@ -868,25 +868,25 @@
  {
   "a": "google-pixel-10-pro",
   "b": "google-pixel-11-pro",
-  "summary": "Save $100 with the Pixel 10 Pro and get more RAM, or pay it for the Pixel 11 Pro's doubled storage and quicker wireless charging.",
+  "summary": "The Pixel 10 Pro costs $100 less and has 16GB of RAM, against 12GB. The Pixel 11 Pro doubles the storage and charges faster without a cable.",
   "pickA": [
-   "You want to spend $999 instead of $1,099",
-   "128GB is enough for your photos and apps",
-   "You'd take 16GB of RAM over 12GB"
+   "Costs $999, against $1,099",
+   "Comes with 128GB of storage",
+   "Battery holds 4,870 mAh, against 4,850"
   ],
   "pickB": [
-   "Double the room, 256GB, is worth $100 to you",
-   "A wireless charger rated up to 25W appeals to you",
-   "You want the newer Tensor G6 chip"
+   "Comes with 256GB of storage",
+   "Peak brightness is 3,600 nits, against 3,300",
+   "Uses the Tensor G6 chip, against the G5"
   ],
   "text": [
    [
-    "Storage decides most of this",
-    "The Pixel 10 Pro lists at $999 with 128GB, and the Pixel 11 Pro at $1,099 with 256GB.\n\nIf you shoot a lot of video, the extra room is probably worth the $100. If your phone never gets close to full, keep the money."
+    "What the $100 changes in storage",
+    "The Pixel 10 Pro lists at $999 with 128GB, and the Pixel 11 Pro at $1,099 with 256GB.\n\nVideo files take up a lot of that room, and neither one takes a memory card. The storage screen in your current phone's settings shows how much you use today."
    ],
    [
     "Memory, chip and charging",
-    "You get 16GB of RAM in this version of the Pixel 10 Pro and 12GB in the 256GB Pixel 11 Pro. The newer phone answers with the Tensor G6, one step past the G5.\n\nOn a wireless charger, the Pixel 11 Pro goes up to 25W against 15W. With a cable, both reach 30W."
+    "You get 16GB of RAM in this version of the Pixel 10 Pro and 12GB in the 256GB Pixel 11 Pro. The newer phone has the Tensor G6, one step past the G5.\n\nOn a wireless charger, the Pixel 11 Pro goes up to 25W against 15W. With a cable, both reach 30W."
    ],
    [
     "Screen and cameras are close",
@@ -899,26 +899,26 @@
   "b": "google-pixel-10",
   "summary": "The Pixel 10 Pro costs $200 more for a sharper screen, more RAM and higher-resolution cameras. Zoom reach and charging speeds match.",
   "pickA": [
-   "You crop your zoom and wide shots and want 48 MP to work with",
-   "You want the 42 MP front camera for selfies and calls",
-   "You'd like 16GB of RAM for a phone you plan to keep"
+   "Telephoto and ultrawide have 48 MP each",
+   "Front camera has 42 MP, against 10.5",
+   "Has 16GB of RAM, against 12GB"
   ],
   "pickB": [
-   "You want to pay $799 instead of $999",
-   "5x optical zoom matters to you, but not its megapixels",
-   "You'd rather have the 4,970 mAh battery"
+   "Costs $799, against $999",
+   "Battery holds 4,970 mAh, against 4,870",
+   "Records 4K video, against 8K on the Pro"
   ],
   "text": [
    [
     "Where the $200 goes",
-    "The clearest gap is in the cameras. The Pro lists 48 MP on both the telephoto and the ultrawide, while the Pixel 10 lists 10.8 and 13 MP. In front, it's 42 MP against 10.5.\n\nOptical zoom is 5x on each, so the Pro doesn't reach farther on paper."
+    "The widest gap is in the cameras. The Pro lists 48 MP on both the telephoto and the ultrawide, while the Pixel 10 lists 10.8 and 13 MP. In front, it's 42 MP against 10.5.\n\nOptical zoom is 5x on each, so the Pro doesn't reach farther on paper."
    ],
    [
     "Screen and memory",
     "Both screens measure 6.3 inches. The Pro's is sharper, at 495 pixels per inch against 422, and peaks at 3,300 nits against 3,000. That extra light helps when you're reading outside.\n\nRAM goes from 12GB to 16GB."
    ],
    [
-    "What you don't pay extra for",
+    "The same on both phones",
     "Each phone runs on the Tensor G5, carries an IP68 rating and gets 7 years of updates from Google. Charging tops out at 30W by cable and 15W wirelessly on both.\n\nThe Pro weighs 7.3 oz and the Pixel 10 7.2, a gap you're unlikely to notice."
    ]
   ]

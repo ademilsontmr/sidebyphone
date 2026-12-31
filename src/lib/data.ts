@@ -11,8 +11,8 @@ export const slug = (p: Pick<Pair, 'a' | 'b'>) => `${p.a}-vs-${p.b}`;
 export const title = (p: Pair) => `${name(byId(p.a))} vs ${name(byId(p.b))}`;
 export interface Type { path: string; name: string; short: string; group: string; one: string; icon: string; title: string; intro: string; }
 export const TYPES: Type[] = [
-  { path: '/flagship-phones/', name: 'Flagship phones', short: 'Flagship', group: 'Flagship phones', one: 'flagship phone', icon: 'flagship', title: 'Compare Flagship Phones: Prices, Cameras and Battery', intro: 'The best chips, screens and cameras each brand makes in a regular, one-piece phone.' },
-  { path: '/midrange-phones/', name: 'Midrange phones', short: 'Midrange', group: 'Midrange phones', one: 'midrange phone', icon: 'midrange', title: 'Compare Midrange Phones: Prices, Battery and Screens', intro: 'Good screens and cameras for less than a flagship. Check the storage and the update promise.' },
+  { path: '/flagship-phones/', name: 'Flagship phones', short: 'Flagship', group: 'Flagship phones', one: 'flagship phone', icon: 'flagship', title: 'Compare Flagship Phones: Prices, Cameras and Battery', intro: 'The most expensive regular, one-piece phones of each brand, with their top chips, screens and cameras.' },
+  { path: '/midrange-phones/', name: 'Midrange phones', short: 'Midrange', group: 'Midrange phones', one: 'midrange phone', icon: 'midrange', title: 'Compare Midrange Phones: Prices, Battery and Screens', intro: 'Phones priced between the budget models and the flagships. Storage and years of updates vary.' },
   { path: '/budget-phones/', name: 'Budget phones', short: 'Budget', group: 'Budget phones', one: 'budget phone', icon: 'budget', title: 'Compare Budget Phones: Prices, Battery and Storage', intro: 'Phones at $400 or less. Big batteries are common here. RAM and screens vary a lot.' },
   { path: '/foldable-phones/', name: 'Foldable phones', short: 'Foldable', group: 'Foldable phones', one: 'foldable phone', icon: 'foldable', title: 'Compare Foldable Phones: Prices, Screens and Size', intro: 'Some open like a book into a small tablet. Others fold in half to fit a small pocket.' },
 ];

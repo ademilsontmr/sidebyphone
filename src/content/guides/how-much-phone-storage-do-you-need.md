@@ -31,7 +31,7 @@ Take the number in use and think about how many years it took to get there. If y
 | 256GB | Most people, and anyone who keeps a phone four years or more |
 | 512GB or more | Lots of video, big games, or everything kept on the phone |
 
-This is our advice, not a rule from the makers. The system and its own apps also use part of the space, so you never get all of it.
+These are rough guides, not a rule from the makers. The system and its own apps also use part of the space, so you never get all of it.
 
 ## Phones that take a memory card
 
@@ -48,7 +48,7 @@ A card is good for photos, videos and music. Many apps still need the phone's ow
 
 ## Compare price and storage together
 
-The iPhone 16 lists for $829 with 128GB. The iPhone 17 lists for $929 with 256GB. That is $100 more for twice the space and a newer phone, so the cheaper one is not always the better deal.
+The iPhone 16 lists for $829 with 128GB. The iPhone 17 lists for $929 with 256GB. That is $100 more for twice the space and a newer phone. Compare the storage as well as the price.
 
 ## Free up space without buying
 

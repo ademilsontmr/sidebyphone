@@ -29,7 +29,7 @@ jobs:
           SHA: ${{ github.sha }}
         run: |
           git fetch -q --depth=1 origin "$SHA"
-          for f in daily/{phone,news,guide,fix}.json daily/{news,guide,fix}.md; do
+          for f in daily/{phone,news,guide,fix}.json daily/{news,guide,fix,about}.md; do
             if git cat-file -e "$SHA:$f" 2>/dev/null; then git show "$SHA:$f" > "$f"; fi
           done
           ls -l daily
