@@ -37,5 +37,26 @@
    "https://support.google.com/pixelphone/answer/7158570?hl=en",
    "https://store.google.com/gb/product/pixel_10_pro_specs?hl=en-GB"
   ]
+ },
+ {
+  "t": "2026-12-31T17:31:02.048Z",
+  "date": "2026-12-31",
+  "kind": "news",
+  "path": "/news/apple-ios-27-3-1-security-update/",
+  "title": "iOS 27.3.1 Fixes an Exploited iPhone Flaw: Update Now",
+  "new": true,
+  "changed": true,
+  "facts": 21,
+  "what": [],
+  "sources": [
+   "https://support.apple.com/en-us/150281",
+   "https://support.apple.com/en-us/150283",
+   "https://support.apple.com/en-us/100100",
+   "https://support.apple.com/en-us/118575",
+   "https://support.apple.com/en-us/105120",
+   "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog",
+   "https://cyberscoop.com/apple-patches-ios-27-3-1-zero-day-cve-2026-145459-mobilebackup/",
+   "https://macdailynews.com/2026/12/23/u-s-cisa-issues-christmas-day-remediation-mandate-for-federal-agencies-to-secure-apple-devices/"
+  ]
  }
 ]

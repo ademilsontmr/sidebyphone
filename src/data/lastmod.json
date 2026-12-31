@@ -8,7 +8,7 @@
   "date": "2026-12-31"
  },
  "/apple/": {
-  "hash": "8093a8c5244e",
+  "hash": "f35f2cd5b331",
   "date": "2026-12-31"
  },
  "/blu/": {
@@ -216,7 +216,7 @@
   "date": "2026-12-31"
  },
  "/": {
-  "hash": "c9197c400f12",
+  "hash": "12d3eb08825a",
   "date": "2026-12-31"
  },
  "/methodology/": {
@@ -231,8 +231,12 @@
   "hash": "90053d007c80",
   "date": "2026-12-31"
  },
+ "/news/apple-ios-27-3-1-security-update/": {
+  "hash": "c9439bad94a5",
+  "date": "2026-12-31"
+ },
  "/news/": {
-  "hash": "7a6b65a3f442",
+  "hash": "e614e6310982",
   "date": "2026-12-31"
  },
  "/news/ios-27-3-new-features/": {
