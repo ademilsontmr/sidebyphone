@@ -1,7 +1,8 @@
 Daily routine of sidebyphone.com
 
-Five publications a day, one per hour in New York time: a new phone at 18, a new phone at 19, one news story at 20, one guide at 21 and one correction at 22. A last run at 23 makes up for one that failed. The mornings belong to sidebycar.com and the afternoons to sidebymoto.com. A Claude scheduled task writes each one in a branch `claude/daily-<date>-<hour>`; the GitHub Action "Daily routine" opens every source again, checks each number, builds the site and pushes to main. `daily/log.json` is the history. The hours are also in `scripts/daily.mjs`.
+Five publications a day, one per hour in New York time: a new phone at 18, a new phone at 19, one news story at 20, one guide at 21 and one correction at 22. A last run at 23 makes up for one that failed. The mornings belong to sidebycar.com and the afternoons to sidebymoto.com. A Claude scheduled task writes each one in a branch `claude/daily-<date>-<hour>`; the GitHub Action "Daily routine" opens every source again, checks each number, builds the site and pushes to main. `daily/log.json` is the history.
 
+- Control panel: `monitor/`, a Worker at sidebyphone-monitor.siteinstabz.workers.dev. It reads `/status.json`, which the build writes. Publish it with `npx wrangler deploy` inside `monitor/`. Its days are those of New York. The hours are also in `scripts/daily.mjs`, `monitor/src/core.js` and in `src/schedule.js` of the general panel (painel-geral).
 - `data/proof.json` keeps the address and the words behind every number of a phone and behind the badge that says where it is sold. The robot writes it.
 - To stop: pause the task at claude.ai/code/routines. To undo a publication: `git revert` its commit.
 - IndexNow gets every new and changed page by itself.
