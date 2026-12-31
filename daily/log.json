@@ -1,1 +1,21 @@
-[]
+[
+ {
+  "t": "2026-12-31T17:19:44.792Z",
+  "date": "2026-12-31",
+  "kind": "phone",
+  "path": "/phones/google-pixel-10/",
+  "title": "Google Pixel 10",
+  "new": true,
+  "changed": true,
+  "facts": 20,
+  "what": [
+   "128GB, unlocked, comparada com Google Pixel 11 e Google Pixel 10a"
+  ],
+  "sources": [
+   "https://store.google.com/us/config/pixel_10?hl=en-US",
+   "https://store.google.com/gb/product/pixel_10",
+   "https://www.gsmarena.com/google_pixel_10_5g-13979.php",
+   "https://support.google.com/pixelphone/answer/7158570?hl=en"
+  ]
+ }
+]

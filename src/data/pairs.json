@@ -806,5 +806,63 @@
     "The Xiaomi has a 50 MP telephoto camera. The Pixel has none.\n\nThe Pixel costs $599 in the US with 128GB. The Xiaomi comes with 256GB, but it has no US price because Xiaomi does not sell phones here."
    ]
   ]
+ },
+ {
+  "a": "google-pixel-10",
+  "b": "google-pixel-11",
+  "summary": "The Pixel 10 costs $100 less. The Pixel 11 doubles the storage, weighs a bit less and charges faster without a cable.",
+  "pickA": [
+   "You want to keep $100 in your pocket",
+   "You can live with 128GB of photos and apps",
+   "You don't need wireless charging above 15W"
+  ],
+  "pickB": [
+   "You want 256GB from the start",
+   "You charge on a pad and want up to 25W",
+   "You want the newer Tensor G6 chip"
+  ],
+  "text": [
+   [
+    "The $100 question is storage",
+    "The Pixel 10 lists at $799 with 128GB. The Pixel 11 lists at $899 with 256GB.\n\nIf you want 256GB either way, the newer phone is the easier call, since Google's store asks $899 for that size of the Pixel 10 too."
+   ],
+   [
+    "What stays the same",
+    "You get a 6.3-inch screen with 1080 x 2424 pixels on both, up to 3,000 nits and 12GB of RAM.\n\nThe camera numbers match as well: 48 MP main, 13 MP ultrawide and a 10.8 MP telephoto with 5x optical zoom. Equal megapixels don't mean the photos come out identical."
+   ],
+   [
+    "Where the newer one moves ahead",
+    "The Pixel 11 has the Tensor G6 and the Pixel 10 the G5. It also weighs 6.9 oz against 7.2, which is a small gap in the hand.\n\nWireless charging reaches 25W on the Pixel 11 and 15W on the Pixel 10. By cable, both go up to 30W."
+   ]
+  ]
+ },
+ {
+  "a": "google-pixel-10",
+  "b": "google-pixel-10a",
+  "summary": "The Pixel 10 costs $200 more and adds a 5x zoom, more RAM and faster wireless charging. The 10a is lighter and takes a SIM card.",
+  "pickA": [
+   "You often shoot things that are far away",
+   "You want 12GB of RAM and the Tensor G5",
+   "You want up to 15W on a wireless charger"
+  ],
+  "pickB": [
+   "You want to pay $599 instead of $799",
+   "You still use a physical Nano-SIM",
+   "You prefer a phone of 6.5 oz over one of 7.2"
+  ],
+  "text": [
+   [
+    "A third camera for $200 more",
+    "The clearest thing the extra money buys is the 10.8 MP telephoto with 5x optical zoom. The 10a has no telephoto, so anything far off means cropping in digitally.\n\nOn the main and ultrawide cameras they list the same resolution, 48 and 13 MP. For selfies, the 10a lists 13 MP and the Pixel 10 lists 10.5."
+   ],
+   [
+    "Chip and memory",
+    "You get a Tensor G5 and 12GB of RAM in the Pixel 10, against a Tensor G4 and 8GB in the 10a. That matters most if you plan to keep the phone for years.\n\nGoogle promises 7 years of updates for each one."
+   ],
+   [
+    "In the hand and on the charger",
+    "Screen size is 6.3 inches on both. The 10a weighs 6.5 oz and holds 5,100 mAh, while the Pixel 10 weighs 7.2 oz with 4,970 mAh. Capacity alone doesn't tell you which lasts longer.\n\nOnly the 10a accepts a plastic SIM in the US."
+   ]
+  ]
  }
 ]

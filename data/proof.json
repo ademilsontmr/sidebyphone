@@ -4672,5 +4672,87 @@
    "https://trendygadget.com/bold-n4-dual-displays-meet-flagship-power/",
    "launches at $249.99 (regular price $299.99) on Amazon"
   ]
+ },
+ "google-pixel-10": {
+  "msrp": [
+   "https://store.google.com/us/config/pixel_10?hl=en-US",
+   "Choose your storage space 1 128 GB $799 256 GB $899 Choose a carrier 2 Unlocked Works with any major carrier $799"
+  ],
+  "storage": [
+   "https://store.google.com/us/config/pixel_10?hl=en-US",
+   "Choose your storage space 1 128 GB $799 256 GB $899 Choose a carrier 2 Unlocked Works with any major carrier $799"
+  ],
+  "ram": [
+   "https://support.google.com/pixelphone/answer/7158570?hl=en",
+   "Memory 12 GB RAM Storage [US]: 128 GB / 256 GB"
+  ],
+  "display": [
+   "https://support.google.com/pixelphone/answer/7158570?hl=en",
+   "6.3-inch (160 mm) Super Actua display 1 20:9 aspect ratio 1080 x 2424 OLED at 422 PPI Smooth Display (60-120Hz)"
+  ],
+  "ppi": [
+   "https://support.google.com/pixelphone/answer/7158570?hl=en",
+   "6.3-inch (160 mm) Super Actua display 1 20:9 aspect ratio 1080 x 2424 OLED at 422 PPI Smooth Display (60-120Hz)"
+  ],
+  "refresh": [
+   "https://support.google.com/pixelphone/answer/7158570?hl=en",
+   "6.3-inch (160 mm) Super Actua display 1 20:9 aspect ratio 1080 x 2424 OLED at 422 PPI Smooth Display (60-120Hz)"
+  ],
+  "nits": [
+   "https://support.google.com/pixelphone/answer/7158570?hl=en",
+   "Up to 2000 nits (HDR) and up to 3000 nits (peak brightness)"
+  ],
+  "height": [
+   "https://www.gsmarena.com/google_pixel_10_5g-13979.php",
+   "Dimensions 152.8 x 72 x 8.6 mm (6.02 x 2.83 x 0.34 in)"
+  ],
+  "width": [
+   "https://www.gsmarena.com/google_pixel_10_5g-13979.php",
+   "Dimensions 152.8 x 72 x 8.6 mm (6.02 x 2.83 x 0.34 in)"
+  ],
+  "depth": [
+   "https://www.gsmarena.com/google_pixel_10_5g-13979.php",
+   "Dimensions 152.8 x 72 x 8.6 mm (6.02 x 2.83 x 0.34 in)"
+  ],
+  "weight": [
+   "https://support.google.com/pixelphone/answer/7158570?hl=en",
+   "Weight 7.2 oz 204 g"
+  ],
+  "battery": [
+   "https://support.google.com/pixelphone/answer/7158570?hl=en",
+   "Typical 4970 mAh (minimum 4835 mAh)"
+  ],
+  "wired": [
+   "https://support.google.com/pixelphone/answer/7158570?hl=en",
+   "Fast charging up to 55% in about 30 minutes using 30W USB-C PPS charger or higher (sold separately)"
+  ],
+  "wireless": [
+   "https://support.google.com/pixelphone/answer/7158570?hl=en",
+   "Pixelsnap wireless charging (Qi2-certified) up to 15W"
+  ],
+  "mainMp": [
+   "https://support.google.com/pixelphone/answer/7158570?hl=en",
+   "48 MP Quad PD wide camera"
+  ],
+  "ultrawideMp": [
+   "https://support.google.com/pixelphone/answer/7158570?hl=en",
+   "13 MP Quad PD ultrawide camera"
+  ],
+  "teleMp": [
+   "https://support.google.com/pixelphone/answer/7158570?hl=en",
+   "10.8 MP 5x telephoto lens"
+  ],
+  "zoom": [
+   "https://support.google.com/pixelphone/answer/7158570?hl=en",
+   "10.8 MP 5x telephoto lens"
+  ],
+  "frontMp": [
+   "https://support.google.com/pixelphone/answer/7158570?hl=en",
+   "10.5 MP Dual PD selfie camera with autofocus"
+  ],
+  "market": [
+   "https://store.google.com/gb/product/pixel_10",
+   "From £399 £699 Save £300 or £11.08/month with 36-month financing"
+  ]
  }
 }

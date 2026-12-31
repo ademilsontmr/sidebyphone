@@ -1,6 +1,6 @@
 {
  "/about/": {
-  "hash": "75e88fd537e8",
+  "hash": "dd70e8844131",
   "date": "2026-12-31"
  },
  "/advertising-disclosure/": {
@@ -55,16 +55,24 @@
   "hash": "58d2a8b74cec",
   "date": "2026-12-31"
  },
+ "/compare/google-pixel-10-vs-google-pixel-10a/": {
+  "hash": "aa659fcdf70f",
+  "date": "2026-12-31"
+ },
+ "/compare/google-pixel-10-vs-google-pixel-11/": {
+  "hash": "4c6af985f56b",
+  "date": "2026-12-31"
+ },
  "/compare/google-pixel-10a-vs-apple-iphone-17e/": {
-  "hash": "8e875eba65c4",
+  "hash": "4ddba9f49642",
   "date": "2026-12-31"
  },
  "/compare/": {
-  "hash": "a6f10aa36bac",
+  "hash": "ce88e5b03bf4",
   "date": "2026-12-31"
  },
  "/compare/motorola-edge-2026-vs-google-pixel-10a/": {
-  "hash": "d4e4641047e0",
+  "hash": "064fd28fa8c0",
   "date": "2026-12-31"
  },
  "/compare/motorola-moto-g-stylus-2026-vs-samsung-galaxy-a37/": {
@@ -88,7 +96,7 @@
   "date": "2026-12-31"
  },
  "/compare/nothing-phone-4a-pro-vs-google-pixel-10a/": {
-  "hash": "545b2b7a59f1",
+  "hash": "9d9b8e300757",
   "date": "2026-12-31"
  },
  "/compare/redmagic-12-pro-vs-samsung-galaxy-s26-ultra/": {
@@ -104,7 +112,7 @@
   "date": "2026-12-31"
  },
  "/compare/samsung-galaxy-a57-vs-google-pixel-10a/": {
-  "hash": "e4365505e386",
+  "hash": "71f63547c774",
   "date": "2026-12-31"
  },
  "/compare/samsung-galaxy-s26-fe-vs-samsung-galaxy-s26/": {
@@ -120,7 +128,7 @@
   "date": "2026-12-31"
  },
  "/compare/samsung-galaxy-s26-vs-google-pixel-11/": {
-  "hash": "e01c92473ad6",
+  "hash": "077fced76c26",
   "date": "2026-12-31"
  },
  "/compare/samsung-galaxy-s26-vs-samsung-galaxy-s26-plus/": {
@@ -144,7 +152,7 @@
   "date": "2026-12-31"
  },
  "/compare/xiaomi-17t-vs-google-pixel-10a/": {
-  "hash": "90572e2e677a",
+  "hash": "606c7cb8806b",
   "date": "2026-12-31"
  },
  "/compare/xiaomi-18-pro-max-vs-samsung-galaxy-s26-ultra/": {
@@ -160,7 +168,7 @@
   "date": "2026-12-31"
  },
  "/flagship-phones/": {
-  "hash": "518ef6b4d9ba",
+  "hash": "7ad0f53a2c2a",
   "date": "2026-12-31"
  },
  "/foldable-phones/": {
@@ -168,7 +176,7 @@
   "date": "2026-12-31"
  },
  "/google/": {
-  "hash": "be7a63b876ec",
+  "hash": "ca64adc50555",
   "date": "2026-12-31"
  },
  "/guides/how-long-do-phones-get-updates/": {
@@ -200,7 +208,7 @@
   "date": "2026-12-31"
  },
  "/": {
-  "hash": "ed45cf2d7f2a",
+  "hash": "8b501b9a54fe",
   "date": "2026-12-31"
  },
  "/methodology/": {
@@ -248,99 +256,103 @@
   "date": "2026-12-31"
  },
  "/phones/apple-iphone-17/": {
-  "hash": "f68070e4ec2b",
+  "hash": "1a46d8798a92",
   "date": "2026-12-31"
  },
  "/phones/apple-iphone-17e/": {
-  "hash": "9ee1098c13f0",
+  "hash": "a2be742bd869",
   "date": "2026-12-31"
  },
  "/phones/apple-iphone-18-pro-max/": {
-  "hash": "e70a77ac6d7b",
+  "hash": "ec0734b79d74",
   "date": "2026-12-31"
  },
  "/phones/apple-iphone-18-pro/": {
-  "hash": "bfa3ced47558",
+  "hash": "3a3111151615",
   "date": "2026-12-31"
  },
  "/phones/apple-iphone-air/": {
-  "hash": "38e5e06d38ee",
+  "hash": "cb705ee900af",
   "date": "2026-12-31"
  },
  "/phones/apple-iphone-duo/": {
-  "hash": "f7ef197023d8",
+  "hash": "a2c13d7efebb",
   "date": "2026-12-31"
  },
  "/phones/blu-bold-n4/": {
-  "hash": "82a733c3ac6c",
+  "hash": "dd430cf67ad5",
+  "date": "2026-12-31"
+ },
+ "/phones/google-pixel-10/": {
+  "hash": "9d276bb36bf4",
   "date": "2026-12-31"
  },
  "/phones/google-pixel-10a/": {
-  "hash": "ec3b326ceef1",
+  "hash": "1aeaa2477c14",
   "date": "2026-12-31"
  },
  "/phones/google-pixel-11-pro-fold/": {
-  "hash": "52dcab7a01e0",
+  "hash": "f99113f99693",
   "date": "2026-12-31"
  },
  "/phones/google-pixel-11-pro-xl/": {
-  "hash": "22d8cf910fae",
+  "hash": "654b8f540479",
   "date": "2026-12-31"
  },
  "/phones/google-pixel-11-pro/": {
-  "hash": "4f382521f4d4",
+  "hash": "7894babdb261",
   "date": "2026-12-31"
  },
  "/phones/google-pixel-11/": {
-  "hash": "4998b2bb9a9b",
+  "hash": "ab9b381a987b",
   "date": "2026-12-31"
  },
  "/phones/": {
-  "hash": "cdf659a7f6f0",
+  "hash": "5df22097f763",
   "date": "2026-12-31"
  },
  "/phones/motorola-edge-2026/": {
-  "hash": "c81c0a9eabcf",
+  "hash": "d454bce33dc7",
   "date": "2026-12-31"
  },
  "/phones/motorola-moto-g-2026/": {
-  "hash": "f911208dff70",
+  "hash": "1b6476a74565",
   "date": "2026-12-31"
  },
  "/phones/motorola-moto-g-power-2026/": {
-  "hash": "fdf22a0141a0",
+  "hash": "6db515401efb",
   "date": "2026-12-31"
  },
  "/phones/motorola-moto-g-stylus-2026/": {
-  "hash": "5260d9eadb2b",
+  "hash": "deefa85488f3",
   "date": "2026-12-31"
  },
  "/phones/motorola-razr-2026/": {
-  "hash": "9e4764ba8357",
+  "hash": "8e6a13af80a9",
   "date": "2026-12-31"
  },
  "/phones/motorola-razr-fold/": {
-  "hash": "36b45db1f0be",
+  "hash": "c8757e175235",
   "date": "2026-12-31"
  },
  "/phones/motorola-razr-plus-2026/": {
-  "hash": "e11733eebfa1",
+  "hash": "76f911b6c2bd",
   "date": "2026-12-31"
  },
  "/phones/motorola-razr-ultra-2026/": {
-  "hash": "90a3620f1f81",
+  "hash": "4a230d3e0134",
   "date": "2026-12-31"
  },
  "/phones/motorola-signature-27/": {
-  "hash": "dc78e4a92294",
+  "hash": "b1fc8d99da83",
   "date": "2026-12-31"
  },
  "/phones/nothing-phone-3/": {
-  "hash": "2b5126a4c143",
+  "hash": "33bbc28a0306",
   "date": "2026-12-31"
  },
  "/phones/nothing-phone-4a-pro/": {
-  "hash": "f2f78f633ee3",
+  "hash": "9fefd2a9253d",
   "date": "2026-12-31"
  },
  "/phones/poco-f8-pro/": {
@@ -352,7 +364,7 @@
   "date": "2026-12-31"
  },
  "/phones/redmagic-12-pro/": {
-  "hash": "2d8e1791075a",
+  "hash": "c162b00978ea",
   "date": "2026-12-31"
  },
  "/phones/redmi-note-17-pro/": {
@@ -364,51 +376,51 @@
   "date": "2026-12-31"
  },
  "/phones/samsung-galaxy-a17/": {
-  "hash": "399a6455e620",
+  "hash": "62baef193dd6",
   "date": "2026-12-31"
  },
  "/phones/samsung-galaxy-a27/": {
-  "hash": "7a9c43d63220",
+  "hash": "c14db1e806b8",
   "date": "2026-12-31"
  },
  "/phones/samsung-galaxy-a37/": {
-  "hash": "39c53dfe42e9",
+  "hash": "e67b294a83a7",
   "date": "2026-12-31"
  },
  "/phones/samsung-galaxy-a57/": {
-  "hash": "5d0177354047",
+  "hash": "0314cc250413",
   "date": "2026-12-31"
  },
  "/phones/samsung-galaxy-s26-fe/": {
-  "hash": "236a6ec17962",
+  "hash": "6ec6d2d75f83",
   "date": "2026-12-31"
  },
  "/phones/samsung-galaxy-s26-plus/": {
-  "hash": "2115be831dad",
+  "hash": "27689d1dd457",
   "date": "2026-12-31"
  },
  "/phones/samsung-galaxy-s26-ultra/": {
-  "hash": "b6e5dc169743",
+  "hash": "05220393b406",
   "date": "2026-12-31"
  },
  "/phones/samsung-galaxy-s26/": {
-  "hash": "3ec91804fccf",
+  "hash": "e88e35add972",
   "date": "2026-12-31"
  },
  "/phones/samsung-galaxy-z-flip8/": {
-  "hash": "b2cf18200d32",
+  "hash": "cc3d3c7725c1",
   "date": "2026-12-31"
  },
  "/phones/samsung-galaxy-z-fold8-ultra/": {
-  "hash": "9790302836d6",
+  "hash": "a8929671d258",
   "date": "2026-12-31"
  },
  "/phones/samsung-galaxy-z-fold8/": {
-  "hash": "c90f49962f49",
+  "hash": "4f04bb5a237d",
   "date": "2026-12-31"
  },
  "/phones/tcl-nxtpaper-70-pro/": {
-  "hash": "5f60e6b7035c",
+  "hash": "1e0c12ca9e12",
   "date": "2026-12-31"
  },
  "/phones/xiaomi-17-ultra/": {
@@ -416,7 +428,7 @@
   "date": "2026-12-31"
  },
  "/phones/xiaomi-17/": {
-  "hash": "23d799d4e99f",
+  "hash": "c9c18b935fba",
   "date": "2026-12-31"
  },
  "/phones/xiaomi-17t-pro/": {
@@ -424,11 +436,11 @@
   "date": "2026-12-31"
  },
  "/phones/xiaomi-17t/": {
-  "hash": "c37d3fd65baa",
+  "hash": "6394665e1185",
   "date": "2026-12-31"
  },
  "/phones/xiaomi-18-pro-max/": {
-  "hash": "19464304b043",
+  "hash": "b224884a9b66",
   "date": "2026-12-31"
  },
  "/phones/xiaomi-18-pro/": {
