@@ -9,7 +9,11 @@ for (const c of phones) {
   if (ids.has(c.id)) bad.push(`${c.id}: repeated`); ids.add(c.id);
   if (/TEST/.test(JSON.stringify(c))) bad.push(`${c.id}: test data`);
   for (const [k, [lo, hi]] of Object.entries(range)) if (c[k] != null && !(typeof c[k] === 'number' && c[k] >= lo && c[k] <= hi)) bad.push(`${c.id}: ${k} = ${c[k]}`);
-  for (const k of ['make', 'model', 'version', 'year', 'group', 'msrp', 'os', 'chip', 'storage', 'ram', 'display', 'height', 'width', 'depth', 'weight']) if (c[k] == null) bad.push(`${c.id}: no ${k}`);
+  for (const k of ['make', 'model', 'version', 'year', 'group', 'market', 'os', 'chip', 'storage', 'ram', 'display', 'height', 'width', 'depth', 'weight']) if (c[k] == null) bad.push(`${c.id}: no ${k}`);
+  if (!['global', 'us', 'abroad', 'eu', 'cn'].includes(c.market)) bad.push(`${c.id}: unknown market ${c.market}`);
+  // No US price only when the phone is not sold in the US, and the place of sale has its proof too.
+  if ((c.msrp == null) !== ['abroad', 'eu', 'cn'].includes(c.market)) bad.push(`${c.id}: price and market do not agree`);
+  if (!proof[c.id]?.market) bad.push(`${c.id}: no proof for market`);
   if (!groups.includes(c.group)) bad.push(`${c.id}: unknown type ${c.group}`);
   if (!c.battery && !c.videoHours) bad.push(`${c.id}: no battery size and no hours of video`);
   // No number without the passage it was read from.

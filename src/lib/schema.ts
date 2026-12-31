@@ -13,6 +13,6 @@ export function phoneSchema(c: Phone, description: string) {
     '@type': 'Product', '@id': `${phoneUrl(c)}#phone`, url: phoneUrl(c), name: name(c), description, ...(c.photo && { image: c.photo }), category: c.group,
     brand: { '@type': 'Brand', name: c.make }, model: c.model, weight: { '@type': 'QuantitativeValue', value: c.weight, unitCode: 'ONZ' },
     additionalProperty: extra, mainEntityOfPage: { '@id': `${phoneUrl(c)}#webpage` },
-    offers: { '@type': 'AggregateOffer', lowPrice: c.msrp, priceCurrency: 'USD' },
+    ...(c.msrp != null && { offers: { '@type': 'AggregateOffer', lowPrice: c.msrp, priceCurrency: 'USD' } }),
   };
 }

@@ -1,6 +1,8 @@
 // One definition of every row, shared by the static pages, the interactive tool and the tests.
+/** Where the maker sells the phone. The proof is in data/proof.json. */
+export type Market = 'global' | 'us' | 'abroad' | 'eu' | 'cn';
 export interface Phone {
-  id: string; make: string; model: string; year: number; version: string; group: string; released: string | null; msrp: number;
+  id: string; make: string; model: string; year: number; version: string; group: string; released: string | null; msrp: number | null; market: Market;
   os: string; chip: string; ram: number | null; storage: number; microSD: string | null;
   display: number; displayType: string | null; resolution: string | null; ppi: number | null; refresh: number | null; nits: number | null; coverDisplay: number | null;
   height: number; width: number; depth: number; foldedHeight: number | null; foldedWidth: number | null; foldedDepth: number | null; weight: number; ip: string | null;
@@ -14,16 +16,23 @@ export interface Row { key: string; label: string; get: (c: Phone) => number | s
 const n = (d = 0) => (v: number) => v.toLocaleString('en-US', { minimumFractionDigits: 0, maximumFractionDigits: d });
 /** $999 and $999.99: the cents show only when the maker prints them. */
 export const usd = (v: number) => '$' + v.toLocaleString('en-US', { minimumFractionDigits: Number.isInteger(v) ? 0 : 2, maximumFractionDigits: 2 });
+/** The US list price, or why there is none. */
+export const priceOf = (c: Pick<Phone, 'msrp'>) => (c.msrp == null ? 'Not sold in the US' : usd(c.msrp));
+/** How far apart two phones are: by price, or by screen size when one has no US price. */
+export const apart = (a: Pick<Phone, 'msrp' | 'display'>, b: Pick<Phone, 'msrp' | 'display'>) => (a.msrp == null || b.msrp == null ? 5000 + Math.abs(a.display - b.display) : Math.abs(a.msrp - b.msrp));
 const unit = (u: string, d = 0) => (v: number) => `${n(d)(v)} ${u}`;
 const inches = (v: number) => `${v.toFixed(2)} in`;
 export const GROUPS = ['Flagship phones', 'Midrange phones', 'Budget phones', 'Foldable phones'];
-export const name = (c: Pick<Phone, 'make' | 'model'>) => (c.make === 'Apple' ? c.model : `${c.make} ${c.model}`);
+export const name = (c: Pick<Phone, 'make' | 'model'>) => (c.make === 'Apple' || /^(POCO|Redmi) /.test(c.model) ? c.model : `${c.make} ${c.model}`);
+/** The model alone, or with its brand when the model is only a number, such as the Xiaomi 17. */
+export const short = (c: Pick<Phone, 'make' | 'model'>) => (/^\d/.test(c.model) ? name(c) : c.model);
 const folds = (c: Phone) => c.foldedDepth != null;
 
 export const SECTIONS: { id: string; title: string; rows: Row[] }[] = [
   { id: 'price', title: 'Price', rows: [
     { key: 'msrp', label: 'List price, unlocked', get: (c) => c.msrp, show: usd, better: 'low' },
-    { key: 'storage', label: 'Storage at that price', get: (c) => c.storage, show: unit('GB'), better: 'high' },
+    { key: 'storage', label: 'Storage, this version', get: (c) => c.storage, show: unit('GB'), better: 'high' },
+    { key: 'market', label: 'Where it is sold', get: (c) => MARKETS[c.market]?.text ?? null },
     { key: 'released', label: 'Released', get: (c) => c.released },
   ] },
   { id: 'screen', title: 'Screen', rows: [
@@ -90,7 +99,7 @@ export const esc = (s: string) => s.replace(/[&<>"]/g, (m) => ({ '&': '&amp;', '
 export const makeSlug = (make: string) => make.toLowerCase().replace(/[^a-z0-9]+/g, '-');
 
 /** The brands with a drawing in public/makes/. */
-export const LOGOS = ['apple', 'google', 'motorola', 'samsung'];
+export const LOGOS = ['apple', 'google', 'motorola', 'samsung', 'xiaomi'];
 /** The brand's small logo in the top left corner of every photo. A brand without a file in public/makes/ shows none. */
 const cornerHtml = (make: string) => LOGOS.includes(makeSlug(make)) ? `<img class="corner" src="/makes/${makeSlug(make)}.svg" alt="" width="32" height="32" loading="lazy" decoding="async" onerror="this.remove()">` : '';
 
@@ -116,9 +125,25 @@ export function fit(box: number[] | null): string {
 /** The names bar that stays in view above a long table. */
 export const namesHtml = (phones: Phone[]) => `<div class="row"><div class="cols c${phones.length}"><span></span>${phones.map((c) => `<span>${photoHtml(c)}<b>${esc(name(c))}</b></span>`).join('')}</div></div>`;
 
+const GLOBE = '<svg viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c5 5 5 13 0 18M12 3c-5 5-5 13 0 18"/></g></svg>';
+const flag = (d: string) => `<svg class="flag" viewBox="0 0 30 20" aria-hidden="true">${d}</svg>`;
+const star = (x: number, y: number, r: number) => `M${Array.from({ length: 10 }, (_, i) => { const a = (i * Math.PI) / 5 - Math.PI / 2, k = i % 2 ? r * 0.4 : r; return `${(x + k * Math.cos(a)).toFixed(2)} ${(y + k * Math.sin(a)).toFixed(2)}`; }).join('L')}Z`;
+const US = flag(`<path fill="#fff" d="M0 0h30v20H0z"/><path stroke="#b22234" stroke-width="1.54" d="M0 .77h30M0 3.85h30M0 6.92h30M0 10h30M0 13.08h30M0 16.15h30M0 19.23h30"/><path fill="#3c3b6e" d="M0 0h13v10.77H0z"/><path fill="#fff" d="${[2.6, 6.5, 10.4].flatMap((x) => [2.1, 5.4, 8.7].map((y) => star(x, y, 1.3))).join('')}"/>`);
+const EU = flag(`<path fill="#039" d="M0 0h30v20H0z"/><path fill="#fc0" d="${Array.from({ length: 12 }, (_, i) => star(15 + 6.7 * Math.sin((i * Math.PI) / 6), 10 - 6.7 * Math.cos((i * Math.PI) / 6), 1.3)).join('')}"/>`);
+const CN = flag(`<path fill="#ee1c25" d="M0 0h30v20H0z"/><path fill="#ff0" d="${star(5, 5, 3)}${[[10, 2], [12, 4], [12, 7], [10, 9]].map(([x, y]) => star(x, y, 1.1)).join('')}"/>`);
+/** The badge of each phone: a drawing, never alone, and the words of the table. */
+export const MARKETS: Record<Market, { icon: string; label: string; text: string }> = {
+  global: { icon: GLOBE, label: 'Sold globally', text: 'US and other countries' },
+  us: { icon: US, label: 'Sold in the US', text: 'US' },
+  abroad: { icon: GLOBE, label: 'Global, not US', text: 'Other countries, not the US' },
+  eu: { icon: EU, label: 'Europe only', text: 'Europe only' },
+  cn: { icon: CN, label: 'China only', text: 'China only' },
+};
+export const marketHtml = (c: Pick<Phone, 'market'>) => { const m = MARKETS[c.market]; return `<span class="market ${c.market}">${m.icon}${m.label}</span>`; };
+
 /** An empty cell says why: the phone has no such part, or nobody we trust lists it. */
-const missing = (r: Row, c: Phone) => (NONE[r.key]?.(c) ? 'None' : 'Not listed');
-const NONE: Record<string, (c: Phone) => boolean> = { zoom: (c) => c.teleMp == null, teleMp: () => true, ultrawideMp: (c) => ['iPhone Air', 'iPhone 17e', 'Moto G 2026'].includes(c.model) };
+const missing = (r: Row, c: Phone) => (r.key === 'msrp' ? priceOf(c) : NONE[r.key]?.(c) ? 'None' : 'Not listed');
+const NONE: Record<string, (c: Phone) => boolean> = { zoom: (c) => c.teleMp == null, teleMp: () => true, ultrawideMp: (c) => ['iPhone Air', 'iPhone 17e', 'Moto G 2026', 'Redmi Note 17'].includes(c.model) };
 
 export function tableHtml(phones: Phone[], link = true): string {
   const head = phones.map((c, i) => `<th scope="col" class="c${i}">${phones.length > 1 ? photoHtml(c) : ''}${link ? `<a href="/phones/${c.id}/">${esc(name(c))}</a>` : esc(name(c))}<small>${esc(c.version)}</small></th>`).join('');
@@ -142,16 +167,16 @@ export const and = (l: string[]) => (l.length < 3 ? l.join(' and ') : `${l.slice
 /** Three quick facts for each of two phones, with the better one marked. A screen size is never better or worse. */
 export function duelFacts(a: Phone, b: Phone): [string, string] {
   const two = [a, b], rows = ([['msrp', 'Price'], ['display', 'Screen'], ['weight', 'Weight']] as const).map(([k, label]) => ({ r: SECTIONS.flatMap((s) => s.rows).find((x) => x.key === k)!, label }));
-  return two.map((c, i) => rows.map(({ r, label }) => { const win = winners(r, two).includes(i); return `<div${win ? ' class="win"' : ''}><dt>${label}</dt><dd>${text(r, c) ?? 'Not listed'}${win ? '<span class="sr"> (better)</span>' : ''}</dd></div>`; }).join('')) as [string, string];
+  return two.map((c, i) => rows.map(({ r, label }) => { const win = winners(r, two).includes(i); return `<div${win ? ' class="win"' : ''}><dt>${label}</dt><dd>${text(r, c) ?? missing(r, c)}${win ? '<span class="sr"> (better)</span>' : ''}</dd></div>`; }).join('')) as [string, string];
 }
 
 /** The difference between two prices, without cents that come only from $999 against $999.99. */
 export const gapOf = (x: number, y: number) => Math.round(Math.abs(x - y));
 /** One or two sentences on how two phones differ in price and in weight or battery, only from their records. */
 export function versus(a: Phone, b: Phone): string {
-  const [low, high] = a.msrp <= b.msrp ? [a, b] : [b, a], gap = gapOf(high.msrp, low.msrp);
-  const price = gap > 1 ? `The ${low.model} costs ${usd(gap)} less.` : `Both cost about ${usd(Math.round(a.msrp))}.`;
-  if (a.battery && b.battery && a.battery !== b.battery) { const [x, y] = a.battery > b.battery ? [a, b] : [b, a]; return `${price} The ${x.model} has the bigger battery, ${n()(x.battery!)} mAh against ${n()(y.battery!)}.`; }
-  if (a.weight !== b.weight) { const [x, y] = a.weight < b.weight ? [a, b] : [b, a]; return `${price} The ${x.model} weighs ${x.weight.toFixed(1)} oz, against ${y.weight.toFixed(1)}.`; }
+  const pa = a.msrp, pb = b.msrp, away = [a, b].filter((c) => c.msrp == null), low = (pa ?? 0) <= (pb ?? 0) ? a : b, gap = gapOf(pa ?? 0, pb ?? 0);
+  const price = away.length === 2 ? 'Neither is sold in the US.' : away.length ? `The ${short(away[0])} is not sold in the US.` : gap > 1 ? `The ${short(low)} costs ${usd(gap)} less.` : `Both cost about ${usd(Math.round(pa!))}.`;
+  if (a.battery && b.battery && a.battery !== b.battery) { const [x, y] = a.battery > b.battery ? [a, b] : [b, a]; return `${price} The ${short(x)} has the bigger battery, ${n()(x.battery!)} mAh against ${n()(y.battery!)}.`; }
+  if (a.weight !== b.weight) { const [x, y] = a.weight < b.weight ? [a, b] : [b, a]; return `${price} The ${short(x)} weighs ${x.weight.toFixed(1)} oz, against ${y.weight.toFixed(1)}.`; }
   return price;
 }

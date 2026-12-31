@@ -11,32 +11,32 @@ import PairCard from '../../components/PairCard.astro';
 import Table from '../../components/Table.astro';
 import { list, PHONE_NEWS } from '../../lib/articles.ts';
 import { phones, byId, GROUPS, makeSlug, pairs, slug, typeOf, unbroken } from '../../lib/data.ts';
-import { name, usd, type Phone } from '../../lib/specs.ts';
+import { apart, marketHtml, name, priceOf, short, usd, type Phone } from '../../lib/specs.ts';
 import { phoneSchema } from '../../lib/schema.ts';
 export const getStaticPaths = () => phones.map((c) => ({ params: { id: c.id }, props: { c } }));
 const { c } = Astro.props;
-const t = typeOf(c), close = (x: Phone, y: Phone) => Math.abs(x.msrp - c.msrp) - Math.abs(y.msrp - c.msrp);
+const t = typeOf(c), close = (x: Phone, y: Phone) => apart(x, c) - apart(y, c);
 const mine = pairs.filter((p) => p.a === c.id || p.b === c.id);
 const rivals = phones.filter((x) => x.group === c.group && x !== c && !mine.some((p) => p.a === x.id || p.b === x.id)).sort(close).slice(0, 8);
 const near = [...mine.map((p) => byId(p.a === c.id ? p.b : p.a)), ...rivals];
 const family = phones.filter((x) => x.make === c.make && x !== c).sort((x, y) => +(x.group !== c.group) - +(y.group !== c.group) || close(x, y)).slice(0, 3);
 const page = (r: Phone) => { const p = pairs.find((x) => [x.a, x.b].includes(c.id) && [x.a, x.b].includes(r.id)); return p && `/compare/${slug(p)}/`; };
-const line = `The ${name(c)} costs ${usd(c.msrp)} with ${c.storage}GB. It has a ${c.display}-inch screen and weighs ${c.weight.toFixed(1)} oz.`;
+const line = c.msrp == null ? `The ${name(c)} is not sold in the US. It has ${c.storage}GB of storage, a ${c.display}-inch screen and weighs ${c.weight.toFixed(1)} oz.` : `The ${name(c)} costs ${usd(c.msrp)} with ${c.storage}GB. It has a ${c.display}-inch screen and weighs ${c.weight.toFixed(1)} oz.`;
 const about = [' See photos, cameras, battery and rivals.', ' See photos, specs and rivals.', ''].map((x) => line + x).find((x) => x.length <= 155) ?? line;
-const tiles: [string, string][] = [['List price', usd(c.msrp)], ['Screen', `${c.display} in`], c.battery ? ['Battery', `${c.battery.toLocaleString('en-US')} mAh`] : ['Video playback', `${c.videoHours} hours`], c.mainMp ? ['Main camera', `${c.mainMp} MP`] : ['RAM', `${c.ram}GB`]];
-const labels: Record<string, string> = { price: 'Price', maker: 'Specs from the maker', specs: 'Other specs' };
-const title = `${name(c)}: Price, Battery and Specs`;
+const tiles: [string, string][] = [[c.msrp == null ? 'US price' : 'List price', c.msrp == null ? 'None' : usd(c.msrp)], ['Screen', `${c.display} in`], c.battery ? ['Battery', `${c.battery.toLocaleString('en-US')} mAh`] : ['Video playback', `${c.videoHours} hours`], c.mainMp ? ['Main camera', `${c.mainMp} MP`] : ['RAM', `${c.ram}GB`]];
+const labels: Record<string, string> = { price: 'Price', maker: 'Specs from the maker', specs: 'Other specs', market: 'Where it is sold', release: 'Release and system' };
+const title = `${name(c)}: ${c.msrp == null ? '' : 'Price, '}Battery and Specs`;
 const news = (await list('news')).filter((a) => a.data.phones[0] === c.id).slice(0, 3);
 ---
-<Base title={title.length > 60 ? `${name(c)}: Price and Specs` : title} description={about} image={c.photo} share={c.id} schema={[phoneSchema(c, line)]} page={{ mainEntity: { '@id': `https://sidebyphone.com/phones/${c.id}/#phone` } }} crumbs={[[t.name, t.path], [name(c), `/phones/${c.id}/`]]}>
+<Base title={title.length > 60 ? `${name(c)}: ${c.msrp == null ? '' : 'Price and '}Specs` : title} description={about} image={c.photo} share={c.id} schema={[phoneSchema(c, line)]} page={{ mainEntity: { '@id': `https://sidebyphone.com/phones/${c.id}/#phone` } }} crumbs={[[t.name, t.path], [name(c), `/phones/${c.id}/`]]}>
   <div class="wrap">
   <div class="phone-top"><figure><Photo phone={c} eager /><a class="by" href={`/${makeSlug(c.make)}/`} aria-label={`All ${c.make} phones`} title={`All ${c.make} phones`}><MakeLogo make={c.make} /></a><figcaption>{c.photo ? `Photo: ${c.make}.${c.photoNote ? ` ${c.photoNote}` : ''} Color and version can differ.` : 'We have no photo of this phone yet.'}</figcaption></figure>
-  <div><h1 set:html={unbroken(name(c))} /><p class="lead">{line}</p><Share title={name(c)} /><dl class="tiles">{tiles.map(([k, v]) => <div><dt>{k}</dt><dd>{v}</dd></div>)}</dl><form class="against" action="/compare/" method="get"><input type="hidden" name="a" value={c.id}><label for="rival">Compare the {c.model} with</label><select id="rival" name="b" data-pick={`Compare the ${c.model} with`} data-keep={c.id}><optgroup label="Closest rivals">{near.map((r) => <option value={r.id} data-page={page(r)}>{name(r)}</option>)}</optgroup>{GROUPS.map((g) => { const l = phones.filter((x) => x.group === g && x !== c && !near.includes(x)); return l.length > 0 && <optgroup label={g}>{l.map((r) => <option value={r.id}>{name(r)}</option>)}</optgroup>; })}</select><button class="btn">Compare</button></form><PickPhone /></div></div>
+  <div><Fragment set:html={marketHtml(c)} /><h1 set:html={unbroken(name(c))} /><p class="lead">{line}</p><Share title={name(c)} /><dl class="tiles">{tiles.map(([k, v]) => <div><dt>{k}</dt><dd>{v}</dd></div>)}</dl><form class="against" action="/compare/" method="get"><input type="hidden" name="a" value={c.id}><label for="rival">Compare the {short(c)} with</label><select id="rival" name="b" data-pick={`Compare the ${short(c)} with`} data-keep={c.id}><optgroup label="Closest rivals">{near.map((r) => <option value={r.id} data-page={page(r)}>{name(r)}</option>)}</optgroup>{GROUPS.map((g) => { const l = phones.filter((x) => x.group === g && x !== c && !near.includes(x)); return l.length > 0 && <optgroup label={g}>{l.map((r) => <option value={r.id}>{name(r)}</option>)}</optgroup>; })}</select><button class="btn">Compare</button></form><PickPhone /></div></div>
   {c.notes.length > 0 && <section class="block"><div class="short"><h2>Worth knowing</h2><ul>{c.notes.map((n: string) => <li>{n}</li>)}</ul></div></section>}
-  {mine.length > 0 && <section class="block"><h2>{c.model} against its rivals</h2><div class="grid rail">{mine.map((p) => <PairCard p={p} />)}</div></section>}
-  {news.length > 0 && <section class="block"><div class="sec-h"><h2>{c.model} news</h2><a href="/news/">All news</a></div><div class={`grid rail phone-${PHONE_NEWS}`}>{news.map((a) => <ArticleCard a={a} />)}</div></section>}
+  {mine.length > 0 && <section class="block"><h2>{short(c)} against its rivals</h2><div class="grid rail">{mine.map((p) => <PairCard p={p} />)}</div></section>}
+  {news.length > 0 && <section class="block"><div class="sec-h"><h2>{short(c)} news</h2><a href="/news/">All news</a></div><div class={`grid rail phone-${PHONE_NEWS}`}>{news.map((a) => <ArticleCard a={a} />)}</div></section>}
   <section class="block"><h2>Specs</h2><Table phones={[c]} /></section>
-  {rivals.length > 0 && <section class="block"><h2>Compare the {c.model} with</h2><div class="grid rail">{rivals.slice(0, 6).map((r) => <PairCard two={[c, r]} />)}</div></section>}
+  {rivals.length > 0 && <section class="block"><h2>Compare the {short(c)} with</h2><div class="grid rail">{rivals.slice(0, 6).map((r) => <PairCard two={[c, r]} />)}</div></section>}
   {family.length > 0 && <section class="block"><div class="sec-h"><h2>More {c.make} phones</h2><a href={`/${makeSlug(c.make)}/`}>All {c.make}</a></div><div class="phones same-make">{family.map((x) => <PhoneCard c={x} />)}</div></section>}
   <section class="block"><h2>Sources</h2><ul class="src">{Object.entries(c.sources).map(([k, u]) => <li>{labels[k] ?? k}: <a href={u} rel="nofollow noopener">{new URL(u).hostname.replace('www.', '')}</a></li>)}</ul></section>
   </div>

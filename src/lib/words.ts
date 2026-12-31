@@ -1,7 +1,7 @@
 // The search for a phone, shared by the list of all phones and by the window that picks one. "s26ultra", "S26 Ultra" and "galaxy s26" find the same phone.
 import type { Phone } from './specs.ts';
 export const plain = (t: string) => t.toLowerCase().replace(/\+/g, ' plus ').normalize('NFD').replace(/[^a-z0-9 ]/g, '').trim();
-const ALSO: Record<string, string> = { Apple: 'ios', Samsung: 'galaxy android', Google: 'pixel android', Motorola: 'moto android', Nothing: 'android' };
+const ALSO: Record<string, string> = { Apple: 'ios', Samsung: 'galaxy android', Google: 'pixel android', Motorola: 'moto android', Nothing: 'android', Xiaomi: 'mi redmi poco android', TCL: 'nxtpaper android', RedMagic: 'nubia red magic gaming android', BLU: 'android' };
 const KIND: Record<string, string> = { 'Flagship phones': 'flagship premium', 'Midrange phones': 'midrange mid range', 'Budget phones': 'budget cheap', 'Foldable phones': 'fold folding foldable' };
 /** What can be typed to find a phone. The first word is the model in one piece. */
 export const wordsOf = (c: Pick<Phone, 'make' | 'model' | 'group' | 'year' | 'version'>) => {

@@ -1,12 +1,13 @@
 ---
 import Base from '../layouts/Base.astro';
 import { phones } from '../lib/data.ts';
+const sold = phones.filter((c) => c.msrp != null).length;
 ---
 <Base title="About SideByPhone: Independent Phone Comparisons" description="SideByPhone is an independent phone comparison site for US buyers. We do not sell phones or take money from makers." page={{ '@type': 'AboutPage' }} crumbs={[['About', '/about/']]}>
   <div class="wrap prose">
   <h1 style="margin-top:1rem">About SideByPhone</h1>
   <p class="lead">A plain way to see how two phones differ before you buy.</p>
-  <p>SideByPhone covers {phones.length} phones sold in the United States. Each comparison puts the same specs in the same order, shades the better number and says who each phone suits.</p>
+  <p>SideByPhone covers {phones.length} phones. {sold} are sold in the United States. The others are global models that are not sold here, and each one says so. Each comparison puts the same specs in the same order, shades the better number and says who each phone suits.</p>
   <p>We have not tested these phones, and our comparisons do not pretend otherwise. They rest on published specs. For photo quality and real battery life, read a hands-on review or try the phone in a store.</p>
   <p>We do not sell phones, and we do not collect your details for stores or carriers. See <a href="/methodology/">where the data comes from</a>.</p>
   <p>Found a mistake? <a href="/contact/">Write to us</a>.</p>

@@ -49,7 +49,7 @@ function search() {
   found.hidden = !used.length; if (!used.length) { row.replaceChildren(); return; }
   const list = matches(phones, chosen).sort(SORTS.find(([k]) => k === sort.value)![2]);
   status.textContent = `${list.length} ${list.length === 1 ? 'phone matches' : 'phones match'}`;
-  row.innerHTML = list.map((c) => `<li class="card">${photoHtml(c)}<h3><a href="/phones/${c.id}/">${esc(name(c))}</a></h3><b>${usd(c.msrp)}</b><small>${c.display} in, ${c.weight.toFixed(1)} oz, ${c.storage}GB</small><button type="button" class="add" data-id="${c.id}"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/><path d="m5 12.500 4.500 4.500L19 7.500"/></svg><span></span><i class="sr"> ${esc(name(c))}</i></button></li>`).join('');
+  row.innerHTML = list.map((c) => `<li class="card">${photoHtml(c)}<h3><a href="/phones/${c.id}/">${esc(name(c))}</a></h3><b>${c.msrp == null ? 'No US price' : usd(c.msrp)}</b><small>${c.display} in, ${c.weight.toFixed(1)} oz, ${c.storage}GB</small><button type="button" class="add" data-id="${c.id}"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/><path d="m5 12.500 4.500 4.500L19 7.500"/></svg><span></span><i class="sr"> ${esc(name(c))}</i></button></li>`).join('');
   row.scrollLeft = 0; mark(phones.filter((c) => sel.some((s) => s.value === c.id)));
 }
 picks.addEventListener('submit', (e) => e.preventDefault());

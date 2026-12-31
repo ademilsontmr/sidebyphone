@@ -7,7 +7,7 @@ phones: [motorola-signature-27, samsung-galaxy-s26-ultra]
 types: [/flagship-phones/]
 short:
   - "It went on sale on November 26 for $1,599.99, unlocked, with 512GB."
-  - "The 7,000 mAh battery is the largest among the phones we list."
+  - "The 7,000 mAh battery is 2,000 mAh bigger than the one in the Galaxy S26 Ultra."
   - "Motorola promises seven Android upgrades."
 sources:
   - { name: "AndroidGuys: Signature 27 price, release date and specs", url: "https://androidguys.com/news/motorola-signature-27-us-price-release-date-specs/" }

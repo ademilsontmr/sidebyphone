@@ -15,7 +15,7 @@ for (const f of pages) {
   if (t.replace(/&#?\w+;/g, '.').length > 60 || about.replace(/&#?\w+;/g, '.').length > 160) bad.push(`${f}: title or description too long`);
   const ids = new Set(ld.map((x) => x['@id']));
   for (const [, id] of JSON.stringify(ld).matchAll(/\{"@id":"([^"]+)"\}/g)) if (!ids.has(id)) bad.push(`${f}: structured data points to missing ${id}`);
-  if (f.startsWith('phones/') && f !== 'phones/index.html') { const c = ld.find((x) => x['@type'] === 'Product'); if (!c?.offers?.lowPrice || !h.includes('$' + c.offers.lowPrice.toLocaleString('en-US'))) bad.push(`${f}: price in structured data is not on the page`); }
+  if (f.startsWith('phones/') && f !== 'phones/index.html') { const c = ld.find((x) => x['@type'] === 'Product'); const abroad = /class="market (abroad|eu|cn)"/.test(h.slice(h.indexOf('phone-top'), h.indexOf('<h1'))); if (abroad ? !c || c.offers || !h.includes('is not sold in the US') : !c?.offers?.lowPrice || !h.includes('$' + c.offers.lowPrice.toLocaleString('en-US'))) bad.push(`${f}: price in structured data is not on the page`); }
   if (/^(news|guides)\/(?!page\/).+\/index/.test(f)) { const a = ld.find((x) => x['@id']?.endsWith('#article')); if (!a?.datePublished || !a.citation?.length || !h.includes(`datetime="${a.datePublished}"`)) bad.push(`${f}: article without date or sources`); }
   for (const [, u] of h.matchAll(/href="(\/[^"#?]*)/g)) { links++; if (!existsSync(`${dist}${u}${u.endsWith('/') ? 'index.html' : ''}`)) bad.push(`${f}: broken link ${u}`); }
 }

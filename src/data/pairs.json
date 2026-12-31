@@ -648,5 +648,163 @@
     "Google promises 7 years of updates. We found no such promise for the Edge.\n\nThe Edge charges at up to 60W by cable and 15W without one. The Pixel charges at 30W and 10W."
    ]
   ]
+ },
+ {
+  "a": "redmagic-12-pro",
+  "b": "samsung-galaxy-s26-ultra",
+  "summary": "The RedMagic 12 Pro costs about $500 less and has a far bigger battery. The Galaxy S26 Ultra has better zoom, an S Pen and works with eSIM.",
+  "pickA": [
+   "You play heavy games for a long time",
+   "You want the bigger battery, 8,400 mAh against 5,000",
+   "You want to spend less"
+  ],
+  "pickB": [
+   "You care about zoom",
+   "You need eSIM",
+   "You write or draw with a stylus"
+  ],
+  "text": [
+   [
+    "Made for games",
+    "The RedMagic has a fan inside, liquid cooling and touch triggers on the side. Its 6.85-inch screen refreshes at up to 185Hz, against 120Hz on the Galaxy.\n\nIt also runs a newer chip, the Snapdragon 8 Elite Extreme Gen 6. The Galaxy has the Snapdragon 8 Elite Gen 5."
+   ],
+   [
+    "What you give up",
+    "The RedMagic has no telephoto camera. The Galaxy has two, and the longer one gives 5x optical zoom.\n\nThe RedMagic takes plastic SIM cards only, so it does not work with a line that exists only as eSIM. Check that before you buy."
+   ],
+   [
+    "Battery",
+    "The RedMagic fits 8,400 mAh in a phone of 7.9 oz. The Galaxy holds 5,000 mAh and weighs 7.5 oz. The RedMagic charges at up to 80W with or without a cable."
+   ]
+  ]
+ },
+ {
+  "a": "xiaomi-18-pro-max",
+  "b": "samsung-galaxy-s26-ultra",
+  "summary": "The Xiaomi has a bigger battery and faster charging, but it is not sold in the US. The Galaxy is, and it comes with an S Pen.",
+  "pickA": [
+   "You can buy it outside the US and use it there",
+   "You want the bigger battery, 7,050 mAh against 5,000",
+   "You want faster charging, with a cable or without"
+  ],
+  "pickB": [
+   "You live in the US and want it to work with any carrier",
+   "You write or draw with a stylus",
+   "You want the lighter phone of the two"
+  ],
+  "text": [
+   [
+    "Battery and charging",
+    "Both have a 6.9-inch screen, yet the Xiaomi fits 7,050 mAh and the Galaxy 5,000. The Xiaomi also charges at up to 100W by cable and 50W without one. The Galaxy stops at 60W and 25W.\n\nThe Xiaomi is heavier: 8.1 oz against 7.5."
+   ],
+   [
+    "Buying one in the US",
+    "Xiaomi does not sell phones here. Some stores import them, but an imported phone may miss network bands that US carriers use. Ask the seller which bands it has before you pay.\n\nThe Galaxy costs $1,399.99 without a carrier and comes with 256GB, the same storage as the Xiaomi."
+   ]
+  ]
+ },
+ {
+  "a": "xiaomi-17",
+  "b": "apple-iphone-17",
+  "summary": "Two 6.3-inch phones. The Xiaomi 17 adds a telephoto camera and a much bigger battery. The iPhone 17 is lighter and is sold in the US.",
+  "pickA": [
+   "You live where Xiaomi sells it",
+   "You take photos of things far away",
+   "You want the bigger battery, 6,330 mAh against 3,692"
+  ],
+  "pickB": [
+   "You live in the US",
+   "You already use a Mac, an iPad or an Apple Watch",
+   "You want the lighter phone of the two"
+  ],
+  "text": [
+   [
+    "The same size, a different battery",
+    "Both screens measure 6.3 inches and refresh at up to 120Hz. The Xiaomi holds 6,330 mAh and the iPhone 3,692. The systems differ, so these numbers alone do not say how many hours each one lasts.\n\nThe Xiaomi weighs 6.7 oz and the iPhone 6.2."
+   ],
+   [
+    "Cameras",
+    "The Xiaomi has three rear cameras of 50 MP, and one is a telephoto. The iPhone has two of 48 MP and no telephoto.\n\nThe front camera has 50 MP on the Xiaomi and 18 MP on the iPhone."
+   ],
+   [
+    "Where you can buy them",
+    "The iPhone 17 costs $929 without a carrier in the US. The Xiaomi 17 has no US price, because Xiaomi does not sell phones here."
+   ]
+  ]
+ },
+ {
+  "a": "tcl-nxtpaper-70-pro",
+  "b": "motorola-moto-g-power-2026",
+  "summary": "The TCL costs $70 less and has a matte screen that cuts glare. The Moto G Power has a headphone jack and an IP69 rating.",
+  "pickA": [
+   "You read a lot on the phone",
+   "You record video in 4K",
+   "You want to spend less"
+  ],
+  "pickB": [
+   "You use wired headphones",
+   "You prefer a regular glossy screen",
+   "You want the tougher water rating, with IP69"
+  ],
+  "text": [
+   [
+    "Two kinds of screen",
+    "Both are big LCD screens that refresh at up to 120Hz: 6.9 inches on the TCL and 6.8 on the Motorola. The TCL is matte. It cuts glare and has a paper-like mode for reading.\n\nThe Motorola is a little brighter on paper, 1,000 nits against 900."
+   ],
+   [
+    "The rest is close",
+    "Both have a 5,200 mAh battery, 8GB of RAM, 128GB of storage, a slot for a memory card and a 50 MP main camera. They weigh the same, 7.3 oz.\n\nThe TCL records video in 4K. The Motorola stops at 1080p."
+   ]
+  ]
+ },
+ {
+  "a": "blu-bold-n4",
+  "b": "samsung-galaxy-a17",
+  "summary": "The BLU Bold N4 has four times the storage and twice the RAM for $30 more. The Galaxy A17 is lighter and came with a newer Android.",
+  "pickA": [
+   "You keep many photos, videos and games on the phone",
+   "You want fast charging, up to 66W by cable",
+   "You want more RAM, 8GB against 4GB"
+  ],
+  "pickB": [
+   "You want the newer version of Android",
+   "You want the lighter phone of the two",
+   "You want to spend as little as possible"
+  ],
+  "text": [
+   [
+    "Storage and memory",
+    "The BLU comes with 512GB and 8GB of RAM. The Galaxy has 128GB and 4GB. At these prices, that is a big gap.\n\nBoth have an AMOLED screen of about the same size, 6.78 inches on the BLU and 6.7 on the Galaxy, and both hold 5,000 mAh."
+   ],
+   [
+    "Software",
+    "The BLU came out with Android 15 and the Galaxy with Android 16. We found no update promise for the BLU. If you plan to keep the phone for years, ask about that first."
+   ]
+  ]
+ },
+ {
+  "a": "xiaomi-17t",
+  "b": "google-pixel-10a",
+  "summary": "The Xiaomi 17T has a telephoto camera and a bigger battery. The Pixel 10a is smaller, is sold in the US and gets seven years of updates.",
+  "pickA": [
+   "You live where Xiaomi sells it",
+   "You want a telephoto camera",
+   "You want the bigger battery, 6,500 mAh against 5,100"
+  ],
+  "pickB": [
+   "You live in the US",
+   "You want a smaller and lighter phone",
+   "You want wireless charging"
+  ],
+  "text": [
+   [
+    "Size and battery",
+    "The Xiaomi has a 6.59-inch screen and weighs 7.1 oz. The Pixel has 6.3 inches and weighs 6.5 oz.\n\nThe Xiaomi holds 6,500 mAh and charges at up to 67W by cable. The Pixel holds 5,100 mAh and charges at up to 30W, but it also charges without a cable."
+   ],
+   [
+    "Cameras and price",
+    "The Xiaomi has a 50 MP telephoto camera. The Pixel has none.\n\nThe Pixel costs $599 in the US with 128GB. The Xiaomi comes with 256GB, but it has no US price because Xiaomi does not sell phones here."
+   ]
+  ]
  }
 ]

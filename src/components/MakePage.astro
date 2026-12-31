@@ -9,12 +9,13 @@ import PairCard from './PairCard.astro';
 import { list as articles, PHONE_NEWS } from '../lib/articles.ts';
 import { byId, pairs, TYPES, typeOf, unbroken, type Make } from '../lib/data.ts';
 import { listSchema } from '../lib/schema.ts';
-import { and, lead, name, usd, type Phone } from '../lib/specs.ts';
+import { and, lead, name, priceOf, usd, type Phone } from '../lib/specs.ts';
 const { m } = Astro.props as { m: Make };
 const { make, phones } = m, low = phones[0], high = phones.at(-1)!, one = phones.length === 1;
 const mine = pairs.filter((p) => [p.a, p.b].some((i) => byId(i).make === make));
 const types = TYPES.filter((t) => phones.some((c) => typeOf(c) === t)), many = (l: Phone[], s: string, p: string) => (l.length > 1 ? p : s);
-const intro = one ? `The ${name(low)} costs ${usd(low.msrp)} without a carrier.` : `We compare ${phones.length} ${make} phones, from the ${low.model} at ${usd(low.msrp)} to the ${high.model} at ${usd(high.msrp)}.`;
+const away = phones.every((c) => c.msrp == null);
+const intro = away ? `We compare ${phones.length} ${make} phones by screen, battery, cameras and size. ${make} does not sell phones in the US.` : one ? `The ${name(low)} costs ${priceOf(low)} without a carrier.` : `We compare ${phones.length} ${make} phones, from the ${low.model} at ${priceOf(low)} to the ${high.model} at ${priceOf(high)}.`;
 const price = lead(phones, (c) => c.msrp, true), battery = lead(phones, (c) => c.battery), light = lead(phones, (c) => c.weight, true), screen = lead(phones, (c) => c.display);
 const facts = ([
   [`What is the cheapest ${make} here?`, price, `${many(price.who, 'costs', 'cost')} ${usd(price.best)} without a carrier.`],
@@ -24,10 +25,10 @@ const facts = ([
 ] as [string, ReturnType<typeof lead>, string][]).filter(([, l]) => l.of > 1 && l.who.length < l.of);
 const news = (await articles('news')).filter((a) => !a.data.photo && byId(a.data.phones[0]).make === make).slice(0, 3);
 ---
-<Base title={`${make} Phones: Prices, Battery and Specs`.length > 60 ? `${make} Phones: Prices and Specs` : `${make} Phones: Prices, Battery and Specs`} description={`${intro} See photos, specs and rivals.`} image={low.photo} page={{ '@type': 'CollectionPage', mainEntity: listSchema(`${make} phones`, phones.map((c) => [name(c), `/phones/${c.id}/`])) }} crumbs={[['All phones', '/phones/'], [make, m.path]]}>
+<Base title={away ? `${make} Phones: Battery, Cameras and Specs` : `${make} Phones: Prices, Battery and Specs`.length > 60 ? `${make} Phones: Prices and Specs` : `${make} Phones: Prices, Battery and Specs`} description={`${intro} See photos, specs and rivals.`} image={low.photo} page={{ '@type': 'CollectionPage', mainEntity: listSchema(`${make} phones`, phones.map((c) => [name(c), `/phones/${c.id}/`])) }} crumbs={[['All phones', '/phones/'], [make, m.path]]}>
   <div class="wrap"><div class="make-top"><MakeLogo make={make} /><div><h1>{make} phones</h1><p class="lead" set:html={unbroken(intro)} /></div></div>
-  <Share title={`${make} phones: prices and specs`} />
-  <section class="block" style="padding-top:1.25rem"><h2 class="sr">{make} phones by price</h2><PhoneGrid phones={phones} /></section>
+  <Share title={`${make} phones: ${away ? 'battery' : 'prices'} and specs`} />
+  <section class="block" style="padding-top:1.25rem"><h2 class="sr">{make} phones</h2><PhoneGrid phones={phones} /></section>
   {mine.length > 0 && <section class="block"><h2>{make} against its rivals</h2><div class="grid rail">{mine.map((p) => <PairCard p={p} />)}</div></section>}
   {facts.length > 0 && <section class="block"><h2>Quick answers</h2><div class="picks">{facts.map(([q, l, rest]) => <div class="card"><h3>{q}</h3><p>The {and(l.who.map(name))} {rest}{q.includes('battery') && l.of < phones.length && ' Phones whose maker lists no battery size are left out.'}</p></div>)}</div><p class="credit">Among the {phones.length} {make} phones on this page, in the version we compare. <a href="/methodology/">Where the data comes from</a></p></section>}
   {news.length > 0 && <section class="block"><div class="sec-h"><h2>{make} news</h2><a href="/news/">All news</a></div><div class={`grid rail phone-${PHONE_NEWS}`}>{news.map((a) => <ArticleCard a={a} />)}</div></section>}

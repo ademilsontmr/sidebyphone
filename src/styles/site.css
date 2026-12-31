@@ -231,3 +231,6 @@ main:has(>.sec.tint:last-child)+footer{margin-top:0;border-top:0}@media(min-widt
 @media(min-width:48rem){.pick{inset:auto;height:auto;border:1px solid var(--line);border-radius:16px;box-shadow:var(--lift)}.pick::backdrop{background:#0b2d5b1f}.pick-makes{padding-inline:.25rem}.pick-go{display:grid;place-items:center;width:2rem;height:2.75rem;flex:none;border:0;background:none;color:var(--navy);cursor:pointer}.pick-go svg{width:1.1rem}}
 /* A wide table in an article scrolls inside itself on a phone, so the page never does. */
 @media(max-width:47.99rem){.article table{display:block;overflow-x:auto}.article th,.article td{padding:.6rem .55rem}}
+
+/* Where a phone is sold: a globe or a flag, always with words. */
+.market{display:inline-flex;align-items:center;gap:.4rem;width:fit-content;margin:.7rem 0 0;padding:.2rem .6rem .2rem .45rem;border-radius:99px;background:var(--wash);color:var(--ink);font:600 .8rem/1.3 'Inter Variable','Inter Fallback',sans-serif;white-space:nowrap}.market svg{width:1rem;height:1rem;flex:none;color:var(--blue)}.market svg.flag{width:1.2rem;height:.8rem;border-radius:2px;outline:1px solid #0b2d5b26}.market.abroad{background:#fff3e0;color:#7a4100}.market.abroad svg{color:#a85a00}.phonecard .market+h3{margin-top:.45rem}.phone-top .market{margin:0 0 .6rem}.versus .market{margin:.45rem 0 .1rem}

@@ -12,7 +12,7 @@ const get = () => (data ??= fetch('/pick.json').then((r) => { if (!r.ok) throw n
 const beside = (s: HTMLSelectElement) => (s.dataset.keep ? s.dataset.keep.split(',') : [...s.form?.querySelectorAll<HTMLSelectElement>('select[data-pick]') ?? []].filter((x) => x !== s).map((x) => x.value)).filter(Boolean);
 const row = (c: Item) => {
   const s = now!.sel, here = s.value === c.id, taken = !here && (beside(s).includes(c.id) || ![...s.options].some((o) => o.value === c.id && !o.disabled));
-  return `<li><button type="button" data-id="${c.id}"${taken ? ' disabled' : ''}${here ? ' aria-current="true"' : ''}>${photoHtml(c).replace(/sizes="[^"]*"/, 'sizes="90px"')}<span><b>${esc(name(c))}</b><small>${taken ? 'Already chosen' : esc(c.group)}</small></span><em>${usd(c.msrp)}</em></button></li>`;
+  return `<li><button type="button" data-id="${c.id}"${taken ? ' disabled' : ''}${here ? ' aria-current="true"' : ''}>${photoHtml(c).replace(/sizes="[^"]*"/, 'sizes="90px"')}<span><b>${esc(name(c))}</b><small>${taken ? 'Already chosen' : esc(c.group)}</small></span><em>${c.msrp == null ? 'No US price' : usd(c.msrp)}</em></button></li>`;
 };
 const part = (title: string, l: Item[]) => (l.length ? `<h3>${esc(title)}</h3><ul>${l.map(row).join('')}</ul>` : '');
 const q = <T extends Element>(s: string) => box!.querySelector<T>(s)!;

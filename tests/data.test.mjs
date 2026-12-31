@@ -8,7 +8,7 @@ const { LOGOS, SECTIONS, tableHtml, winners } = await import('../src/lib/specs.t
 const { FILTERS, counts, matches } = await import('../src/lib/find.ts');
 const { faq } = await import('../src/lib/faq.ts');
 const { match, wordsOf } = await import('../src/lib/words.ts');
-const row = (k) => SECTIONS.flatMap((s) => s.rows).find((r) => r.key === k), phone = (o) => ({ id: 'x', make: 'M', model: 'X', year: 2026, version: 'V', msrp: 1, storage: 1, display: 6, weight: 7, height: 6, width: 3, depth: 0.3, ...o });
+const row = (k) => SECTIONS.flatMap((s) => s.rows).find((r) => r.key === k), phone = (o) => ({ id: 'x', make: 'M', model: 'X', year: 2026, version: 'V', msrp: 1, market: 'us', storage: 1, display: 6, weight: 7, height: 6, width: 3, depth: 0.3, ...o });
 const nums = (t) => (t.match(/\d[\d,]*(\.\d+)?/g) ?? []).map((x) => +x.replace(/,/g, ''));
 test('every number in a comparison comes from the records of its two phones', () => {
   const bad = [];

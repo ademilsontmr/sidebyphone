@@ -1,9 +1,9 @@
 ---
 import Photo from './Photo.astro';
-import { name, usd, type Phone } from '../lib/specs.ts';
+import { marketHtml, name, usd, type Phone } from '../lib/specs.ts';
 const { c } = Astro.props as { c: Phone };
 ---
-<div class="card phonecard" data-id={c.id} data-name={name(c)} data-price={c.msrp} data-weight={c.weight} data-battery={c.battery ?? 0} data-display={c.display}><Photo phone={c} /><h3><a href={`/phones/${c.id}/`}>{name(c)}</a></h3><span class="price">{usd(c.msrp)}</span><small>{c.version}</small>
+<div class="card phonecard" data-id={c.id} data-name={name(c)} data-price={c.msrp ?? 1e9} data-weight={c.weight} data-battery={c.battery ?? 0} data-display={c.display}><Photo phone={c} /><Fragment set:html={marketHtml(c)} /><h3><a href={`/phones/${c.id}/`}>{name(c)}</a></h3><span class="price">{c.msrp == null ? 'No US price' : usd(c.msrp)}</span><small>{c.version}</small>
 <dl class="facts"><div><dt>Screen</dt><dd>{c.display} in</dd></div><div><dt>Weight</dt><dd>{c.weight.toFixed(1)} oz</dd></div>{c.battery ? <div><dt>Battery</dt><dd>{c.battery.toLocaleString('en-US')} mAh</dd></div> : <div><dt>Video</dt><dd>{c.videoHours} hours</dd></div>}</dl>
 <button type="button" class="add" aria-pressed="false"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/><path d="m5 12.500 4.500 4.500L19 7.500"/></svg>Compare<span class="sr"> the {name(c)}</span></button></div>
 <script>

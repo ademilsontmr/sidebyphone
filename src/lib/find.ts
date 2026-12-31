@@ -5,7 +5,7 @@ export interface Filter { key: string; label: string; any: string; options: Opti
 const between = (get: (c: Phone) => number | null, lo: number, hi = Infinity) => (c: Phone) => { const v = get(c); return v != null && v >= lo && v < hi; };
 const price = (c: Phone) => c.msrp, screen = (c: Phone) => c.display, battery = (c: Phone) => c.battery, weight = (c: Phone) => c.weight;
 export const FILTERS: Filter[] = [
-  { key: 'price', label: 'Price', any: 'Any price', options: [['0', 'Under $400', between(price, 0, 400)], ['400', '$400 to $699', between(price, 400, 700)], ['700', '$700 to $999', between(price, 700, 1000)], ['1000', '$1,000 to $1,499', between(price, 1000, 1500)], ['1500', '$1,500 and up', between(price, 1500)]] },
+  { key: 'price', label: 'Price', any: 'Any price', options: [['0', 'Under $400', between(price, 0, 400)], ['400', '$400 to $699', between(price, 400, 700)], ['700', '$700 to $999', between(price, 700, 1000)], ['1000', '$1,000 to $1,499', between(price, 1000, 1500)], ['1500', '$1,500 and up', between(price, 1500)], ['none', 'Not sold in the US', (c) => c.msrp == null]] },
   { key: 'type', label: 'Type', any: 'Any type', options: GROUPS.map((g): Option => [g, g, (c) => c.group === g]) },
   { key: 'system', label: 'System', any: 'Any system', options: [['ios', 'iPhone (iOS)', (c) => c.os.startsWith('iOS')], ['android', 'Android', (c) => c.os.startsWith('Android')]] },
   { key: 'screen', label: 'Screen size', any: 'Any size', options: [['0', 'Under 6.4 in', between(screen, 0, 6.4)], ['64', '6.4 to 6.7 in', between(screen, 6.4, 6.75)], ['68', '6.8 to 7 in', between(screen, 6.75, 7.1)], ['71', 'Over 7 in', between(screen, 7.1)]] },

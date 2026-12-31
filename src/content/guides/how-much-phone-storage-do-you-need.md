@@ -35,12 +35,14 @@ This is our advice, not a rule from the makers. The system and its own apps also
 
 ## Phones that take a memory card
 
-Among the phones we list, these four have a slot for a microSD card:
+Among the phones we list, these six have a slot for a microSD card:
 
 - Samsung Galaxy A27
 - Moto G Stylus 2026
 - Moto G Power 2026
 - Moto G 2026
+- TCL NXTPAPER 70 Pro
+- Redmi Note 17, which is not sold in the US
 
 A card is good for photos, videos and music. Many apps still need the phone's own storage. No iPhone takes a card.
 

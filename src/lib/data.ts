@@ -18,7 +18,7 @@ export const TYPES: Type[] = [
 ];
 export const typeOf = (c: Phone) => TYPES.find((t) => t.group === c.group)!;
 /** The brands that have a phone here. A brand gets its page, /samsung/, with its first phone. */
-export const MAKES = [...new Set(phones.map((c) => c.make))].sort((a, b) => a.localeCompare(b)).map((make) => ({ make, path: `/${makeSlug(make)}/`, phones: phones.filter((c) => c.make === make).sort((a, b) => a.msrp - b.msrp) }));
+export const MAKES = [...new Set(phones.map((c) => c.make))].sort((a, b) => a.localeCompare(b)).map((make) => ({ make, path: `/${makeSlug(make)}/`, phones: phones.filter((c) => c.make === make).sort((a, b) => (a.msrp ?? 1e9) - (b.msrp ?? 1e9)) }));
 export type Make = (typeof MAKES)[number];
 /** Keeps names with a hyphen on one line where it matters. */
 export const unbroken = (t: string) => t.replace(/[\w]+-[\w]+/g, '<span class="nw">$&</span>');
