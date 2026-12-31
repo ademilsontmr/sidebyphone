@@ -10,10 +10,19 @@ export const wordsOf = (c: Pick<Phone, 'make' | 'model' | 'group' | 'year' | 've
 };
 /** How well a phone matches: 0 is best, -1 is no match. One or two letters must start a word, or "s2" would find every phone with those letters inside. */
 export function match(words: string, q: string): number {
-  const t = plain(q); if (!t) return 0;
-  const one = t.replace(/ /g, ''), [model, full] = words.split(' '), all = ` ${words}`;
+  const t = plain(q), n = rank(words, t); if (n >= 0) return n;
+  // "Telluride 2026": the year may not be the one on the page, so it does not hide the model.
+  const short = t.replace(/(^| )20[23]\d(?= |$)/g, '').trim();
+  const m = short && short !== t ? rank(words, short) : -1;
+  return m < 0 ? -1 : 4 + m;
+}
+function rank(words: string, t: string): number {
+  if (!t) return 0;
+  const one = t.replace(/ /g, ''), [model, full, ...rest] = words.split(' '), all = ` ${words}`;
   if (model === one || full === one) return 0;
   if (model.startsWith(one) || full.startsWith(one)) return 1;
   if (t.split(/\s+/).every((w) => all.includes(` ${w}`))) return 2;
-  return (one.length > 2 && full.includes(one)) || t.split(/\s+/).every((w) => (w.length > 2 ? words.includes(w) : all.includes(` ${w}`))) ? 3 : -1;
+  // Letters that only meet across two words do not count: "xyz" is not a Galaxy Z.
+  const part = rest.join(' ');
+  return (one.length > 2 && rest.some((_, i) => rest.slice(i).join('').startsWith(one))) || t.split(/\s+/).every((w) => (w.length > 2 ? part.includes(w) : all.includes(` ${w}`))) ? 3 : -1;
 }
