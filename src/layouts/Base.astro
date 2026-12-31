@@ -26,6 +26,8 @@ const here = Astro.url.pathname;
 // News and Guides appear in the menus once they have an article.
 const reads = ([['news', 'News'], ['guides', 'Guides']] as const).filter((_, i) => counts[i]).map(([k, n]) => ({ url: `/${k}/`, icon: k === 'news' ? 'news' : 'book', name: n }));
 const cur = (u: string) => (here === u || (['/compare/', '/news/', '/guides/'].includes(u) && here.startsWith(u)) ? 'page' : undefined);
+// The comparisons in the footer: short names, so each one stays on a single line.
+const popular = ['apple-iphone-17-vs-samsung-galaxy-s26', 'apple-iphone-17-vs-google-pixel-11', 'samsung-galaxy-s26-vs-google-pixel-11', 'apple-iphone-18-pro-vs-google-pixel-11-pro', 'google-pixel-10a-vs-apple-iphone-17e', 'samsung-galaxy-z-flip8-vs-motorola-razr-plus-2026'].flatMap((s) => pairs.find((p) => slug(p) === s) ?? []);
 ---
 <!doctype html>
 <html lang="en-US">
@@ -54,7 +56,7 @@ const cur = (u: string) => (here === u || (['/compare/', '/news/', '/guides/'].i
 <footer><div class="wrap">
 <div class="fcols"><div><a class="brand" href="/"><Logo /><span>SideBy<b>Phone</b></span></a><p style="margin-top:.6rem;max-width:22rem">Prices, screens, batteries and cameras of phones sold in the United States, side by side.</p></div>
 <div><h2>Compare</h2><ul><li><a href="/compare/">Compare any phones</a></li>{TYPES.map((t) => <li><a href={t.path}>{t.name}</a></li>)}</ul></div>
-<div><h2>Popular</h2><ul>{pairs.slice(0, 6).map((p) => <li><a href={`/compare/${slug(p)}/`}>{byId(p.a).model} vs {byId(p.b).model}</a></li>)}</ul></div>
+<div><h2>Popular</h2><ul>{popular.map((p) => <li><a href={`/compare/${slug(p)}/`}>{byId(p.a).model} vs {byId(p.b).model}</a></li>)}</ul></div>
 <div><h2>SideByPhone</h2><ul><li><a href="/phones/">All phones</a></li>{reads.map((r) => <li><a href={r.url}>{r.name}</a></li>)}<li><a href="/about/">About</a></li><li><a href="/contact/">Contact</a></li><li><a href="/methodology/">Where the data comes from</a></li></ul></div></div>
 <div class="fine"><p>Figures come from the manufacturers and from GSMArena. <a href="/methodology/">How we check them</a>.</p><p>SideByPhone is independent. It does not sell phones and is not affiliated with any manufacturer. Photos and model names belong to their manufacturers. Prices are the maker's list price without a carrier or a trade-in, and can change, so confirm them at the store.</p></div>
 <nav class="legal" aria-label="Legal"><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a><a href="/disclaimer/">Disclaimer</a><a href="/advertising-disclosure/">Ad disclosure</a><a href="#main">Back to top</a></nav>
