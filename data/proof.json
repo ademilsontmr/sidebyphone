@@ -4926,5 +4926,87 @@
    "https://www.motorola.com/ca/en/p/phones/razr/razr-ultra/pmipmhn40ms",
    "\"priceCurrency\":\"CAD\",\"availability\":\"http://schema.org/InStock\"},\"name\":\"motorola razr ultra 2025\""
   ]
+ },
+ "google-pixel-10-pro-xl": {
+  "msrp": [
+   "https://store.google.com/us/config/pixel_10_pro?hl=en-US",
+   "Pixel 10 Pro XL 6.8-inch display From $1,199"
+  ],
+  "storage": [
+   "https://support.google.com/pixelphone/answer/7158570?hl=en",
+   "Memory 16 GB RAM Storage [US]: 256 GB / 512 GB with Zoned UFS/ 1 TB with Zoned UFS 9 [ROW]: 256 GB / 512 GB / 1 TB with Zoned UFS 9 Processor Google Tensor G5"
+  ],
+  "ram": [
+   "https://support.google.com/pixelphone/answer/7158570?hl=en",
+   "Memory 16 GB RAM Storage [US]: 256 GB / 512 GB with Zoned UFS/ 1 TB with Zoned UFS 9 [ROW]: 256 GB / 512 GB / 1 TB with Zoned UFS 9 Processor Google Tensor G5"
+  ],
+  "display": [
+   "https://support.google.com/pixelphone/answer/7158570?hl=en",
+   "6.8-inch (171 mm) Super Actua display 1 20:9 aspect ratio 1344 x 2992 LTPO OLED at 486 PPI Smooth Display (1-120 Hz) 2 Corning Gorilla Glass Victus 2 cover glass Up to 2200 nits (HDR) and up to 3300 nits (peak brightness)"
+  ],
+  "ppi": [
+   "https://support.google.com/pixelphone/answer/7158570?hl=en",
+   "6.8-inch (171 mm) Super Actua display 1 20:9 aspect ratio 1344 x 2992 LTPO OLED at 486 PPI Smooth Display (1-120 Hz) 2 Corning Gorilla Glass Victus 2 cover glass Up to 2200 nits (HDR) and up to 3300 nits (peak brightness)"
+  ],
+  "refresh": [
+   "https://support.google.com/pixelphone/answer/7158570?hl=en",
+   "6.8-inch (171 mm) Super Actua display 1 20:9 aspect ratio 1344 x 2992 LTPO OLED at 486 PPI Smooth Display (1-120 Hz) 2 Corning Gorilla Glass Victus 2 cover glass Up to 2200 nits (HDR) and up to 3300 nits (peak brightness)"
+  ],
+  "nits": [
+   "https://support.google.com/pixelphone/answer/7158570?hl=en",
+   "6.8-inch (171 mm) Super Actua display 1 20:9 aspect ratio 1344 x 2992 LTPO OLED at 486 PPI Smooth Display (1-120 Hz) 2 Corning Gorilla Glass Victus 2 cover glass Up to 2200 nits (HDR) and up to 3300 nits (peak brightness)"
+  ],
+  "height": [
+   "https://www.gsmarena.com/google_pixel_10_pro_xl_5g-13988.php",
+   "162.8 x 76.6 x 8.5 mm"
+  ],
+  "width": [
+   "https://www.gsmarena.com/google_pixel_10_pro_xl_5g-13988.php",
+   "162.8 x 76.6 x 8.5 mm"
+  ],
+  "depth": [
+   "https://www.gsmarena.com/google_pixel_10_pro_xl_5g-13988.php",
+   "162.8 x 76.6 x 8.5 mm"
+  ],
+  "weight": [
+   "https://support.google.com/pixelphone/answer/7158570?hl=en",
+   "Weight 8.2 oz 232 g"
+  ],
+  "battery": [
+   "https://support.google.com/pixelphone/answer/7158570?hl=en",
+   "Typical 5200 mAh (minimum 5079 mAh)"
+  ],
+  "wired": [
+   "https://support.google.com/pixelphone/answer/7158570?hl=en",
+   "Fast charging up to 70% in about 30 minutes using 45W USB-C PPS charger or higher"
+  ],
+  "wireless": [
+   "https://support.google.com/pixelphone/answer/7158570?hl=en",
+   "Compatible with Pixel 10, Pixel 10 Pro, and Pixel 10 Pro Fold for charging rates of up to 15W and a rate of up to 25W for Pixel 10 Pro XL"
+  ],
+  "mainMp": [
+   "https://support.google.com/pixelphone/answer/7158570?hl=en",
+   "50 MP wide 48 MP ultrawide with Macro Focus 48 MP 5x telephoto lens"
+  ],
+  "ultrawideMp": [
+   "https://support.google.com/pixelphone/answer/7158570?hl=en",
+   "50 MP wide 48 MP ultrawide with Macro Focus 48 MP 5x telephoto lens"
+  ],
+  "teleMp": [
+   "https://support.google.com/pixelphone/answer/7158570?hl=en",
+   "50 MP wide 48 MP ultrawide with Macro Focus 48 MP 5x telephoto lens"
+  ],
+  "zoom": [
+   "https://support.google.com/pixelphone/answer/7158570?hl=en",
+   "50 MP wide 48 MP ultrawide with Macro Focus 48 MP 5x telephoto lens"
+  ],
+  "frontMp": [
+   "https://support.google.com/pixelphone/answer/7158570?hl=en",
+   "42 MP Dual PD selfie camera with autofocus"
+  ],
+  "market": [
+   "https://store.google.com/gb/config/pixel_10_pro",
+   "Pixel 10 Pro XL 171 mm (6.8-inch) display From £899"
+  ]
  }
 }

@@ -980,5 +980,34 @@
     "Samsung states 7 Android versions, starting from Android 17. The Razr began on Android 15 with 3 years of Android updates promised in April 2025, so part of that window has already passed."
    ]
   ]
+ },
+ {
+  "a": "google-pixel-10-pro-xl",
+  "b": "google-pixel-11-pro-xl",
+  "summary": "The Pixel 10 Pro XL costs $100 less, with 16GB of RAM and a 5,200 mAh battery. The Pixel 11 Pro XL has a newer chip and a 3,600-nit screen.",
+  "pickA": [
+   "Costs $1,199, against $1,299",
+   "Includes 16GB of RAM, against 12GB",
+   "Carries a 5,200 mAh battery, against 5,115"
+  ],
+  "pickB": [
+   "Runs a Tensor G6, against the G5",
+   "Reaches 3,600 nits, against 3,300",
+   "Refills 75% in 30 minutes, against 70%"
+  ],
+  "text": [
+   [
+    "Money, memory and room for files",
+    "Both XL sizes begin with 256GB, so the $100 gap compares equal storage. The older phone pairs it with 16GB of RAM and the newer one with 12GB.\n\nRAM is what keeps apps open behind the one on screen. The chip goes the other way, with a G6 in the Pixel 11 Pro XL and a G5 here."
+   ],
+   [
+    "Battery and charger",
+    "Google lists 5,200 mAh for the 10 Pro XL and 5,115 mAh for the 11 Pro XL. That 85 mAh says little about hours in your pocket, since the chips differ.\n\nBy cable, each accepts 45 watts. The stated refill in 30 minutes is 70% on the older model and 75% on the newer. Wirelessly, both reach 25 watts."
+   ],
+   [
+    "In the hand and in the sun",
+    "The two screens measure 6.8 inches with 1344 x 2992 pixels. Peak brightness is 3,300 nits against 3,600.\n\nWidth differs by a hundredth of an inch, 3.02 against 3.01, and the newer phone weighs 8 ounces against 8.2. Try your current case on neither and buy one made for the exact model. Camera resolutions are the same on paper, which doesn't tell you how the pictures compare."
+   ]
+  ]
  }
 ]

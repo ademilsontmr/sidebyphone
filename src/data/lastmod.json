@@ -1,6 +1,6 @@
 {
  "/about/": {
-  "hash": "cce8b8473613",
+  "hash": "49d61b799f79",
   "date": "2027-01-01"
  },
  "/advertising-disclosure/": {
@@ -63,6 +63,10 @@
   "hash": "5476fa72a3bd",
   "date": "2026-12-31"
  },
+ "/compare/google-pixel-10-pro-xl-vs-google-pixel-11-pro-xl/": {
+  "hash": "755da2091c8c",
+  "date": "2027-01-01"
+ },
  "/compare/google-pixel-10-vs-google-pixel-10a/": {
   "hash": "6bf9a4def1dd",
   "date": "2026-12-31"
@@ -76,7 +80,7 @@
   "date": "2026-12-31"
  },
  "/compare/": {
-  "hash": "0fd5cba91bb7",
+  "hash": "1baafc4045bb",
   "date": "2027-01-01"
  },
  "/compare/motorola-edge-2026-vs-google-pixel-10a/": {
@@ -136,8 +140,8 @@
   "date": "2026-12-31"
  },
  "/compare/samsung-galaxy-s26-ultra-vs-google-pixel-11-pro-xl/": {
-  "hash": "1cbbd9567873",
-  "date": "2026-12-31"
+  "hash": "4b8db0d11fe5",
+  "date": "2027-01-01"
  },
  "/compare/samsung-galaxy-s26-ultra-vs-samsung-galaxy-s26-plus/": {
   "hash": "81cb29fc043e",
@@ -184,16 +188,16 @@
   "date": "2026-12-31"
  },
  "/flagship-phones/": {
-  "hash": "60daa77119db",
-  "date": "2026-12-31"
+  "hash": "6994a8104eb0",
+  "date": "2027-01-01"
  },
  "/foldable-phones/": {
   "hash": "e5a21792edca",
   "date": "2027-01-01"
  },
  "/google/": {
-  "hash": "ca538f5e394d",
-  "date": "2026-12-31"
+  "hash": "52430fdad2bc",
+  "date": "2027-01-01"
  },
  "/guides/how-long-do-phones-get-updates/": {
   "hash": "41f90c2d89dd",
@@ -228,7 +232,7 @@
   "date": "2026-12-31"
  },
  "/": {
-  "hash": "87b884ab8e54",
+  "hash": "b8bedee41da3",
   "date": "2027-01-01"
  },
  "/methodology/": {
@@ -307,6 +311,10 @@
   "hash": "702e45d8c0ea",
   "date": "2026-12-31"
  },
+ "/phones/google-pixel-10-pro-xl/": {
+  "hash": "2e5e4da44885",
+  "date": "2027-01-01"
+ },
  "/phones/google-pixel-10-pro/": {
   "hash": "eab3d3c1681c",
   "date": "2026-12-31"
@@ -320,23 +328,23 @@
   "date": "2026-12-31"
  },
  "/phones/google-pixel-11-pro-fold/": {
-  "hash": "fa6ca340b479",
-  "date": "2026-12-31"
+  "hash": "fb3e3a8f8d9a",
+  "date": "2027-01-01"
  },
  "/phones/google-pixel-11-pro-xl/": {
-  "hash": "e29c114e5adf",
-  "date": "2026-12-31"
+  "hash": "a54f943925f3",
+  "date": "2027-01-01"
  },
  "/phones/google-pixel-11-pro/": {
-  "hash": "83f21753bd35",
-  "date": "2026-12-31"
+  "hash": "8a8bde2f08b8",
+  "date": "2027-01-01"
  },
  "/phones/google-pixel-11/": {
   "hash": "6938d33baced",
   "date": "2026-12-31"
  },
  "/phones/": {
-  "hash": "ed6f82a74441",
+  "hash": "769cb3d0d0c8",
   "date": "2027-01-01"
  },
  "/phones/motorola-edge-2026/": {

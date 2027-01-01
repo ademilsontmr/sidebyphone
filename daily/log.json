@@ -119,5 +119,24 @@
    "https://www.gsmarena.com/motorola_razr_ultra_2025-13823.php",
    "https://www.motorola.com/ca/en/p/phones/razr/razr-ultra/pmipmhn40ms"
   ]
+ },
+ {
+  "t": "2027-01-01T12:05:51.290Z",
+  "date": "2027-01-01",
+  "kind": "phone",
+  "path": "/phones/google-pixel-10-pro-xl/",
+  "title": "Google Pixel 10 Pro XL",
+  "new": true,
+  "changed": true,
+  "facts": 20,
+  "what": [
+   "256GB, unlocked, comparada com Google Pixel 11 Pro XL"
+  ],
+  "sources": [
+   "https://store.google.com/us/config/pixel_10_pro?hl=en-US",
+   "https://support.google.com/pixelphone/answer/7158570?hl=en",
+   "https://www.gsmarena.com/google_pixel_10_pro_xl_5g-13988.php",
+   "https://store.google.com/gb/config/pixel_10_pro"
+  ]
  }
 ]
