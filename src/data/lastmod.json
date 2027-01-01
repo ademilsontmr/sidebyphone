@@ -1,7 +1,7 @@
 {
  "/about/": {
-  "hash": "511d114f4dff",
-  "date": "2026-12-31"
+  "hash": "cce8b8473613",
+  "date": "2027-01-01"
  },
  "/advertising-disclosure/": {
   "hash": "14c30f05ff7f",
@@ -48,8 +48,8 @@
   "date": "2026-12-31"
  },
  "/compare/apple-iphone-duo-vs-samsung-galaxy-z-fold8/": {
-  "hash": "376ae3bc394e",
-  "date": "2026-12-31"
+  "hash": "c68b6645987c",
+  "date": "2027-01-01"
  },
  "/compare/blu-bold-n4-vs-samsung-galaxy-a17/": {
   "hash": "e11bbfbdab8e",
@@ -76,8 +76,8 @@
   "date": "2026-12-31"
  },
  "/compare/": {
-  "hash": "2215cab161be",
-  "date": "2026-12-31"
+  "hash": "0fd5cba91bb7",
+  "date": "2027-01-01"
  },
  "/compare/motorola-edge-2026-vs-google-pixel-10a/": {
   "hash": "0e64a32e29dc",
@@ -88,16 +88,24 @@
   "date": "2026-12-31"
  },
  "/compare/motorola-razr-2026-vs-motorola-razr-plus-2026/": {
-  "hash": "e5e3d1aaaf78",
-  "date": "2026-12-31"
+  "hash": "a7f752362d74",
+  "date": "2027-01-01"
  },
  "/compare/motorola-razr-fold-vs-samsung-galaxy-z-fold8-ultra/": {
-  "hash": "515c1f998489",
-  "date": "2026-12-31"
+  "hash": "bedb9917e128",
+  "date": "2027-01-01"
+ },
+ "/compare/motorola-razr-ultra-2025-vs-motorola-razr-ultra-2026/": {
+  "hash": "de4e44dd930b",
+  "date": "2027-01-01"
+ },
+ "/compare/motorola-razr-ultra-2025-vs-samsung-galaxy-z-flip8/": {
+  "hash": "3b8e8affcfec",
+  "date": "2027-01-01"
  },
  "/compare/motorola-razr-ultra-2026-vs-samsung-galaxy-z-flip8/": {
-  "hash": "a3548d3f2594",
-  "date": "2026-12-31"
+  "hash": "541453110b1b",
+  "date": "2027-01-01"
  },
  "/compare/nothing-phone-3-vs-samsung-galaxy-s26-fe/": {
   "hash": "89a048c17e72",
@@ -144,12 +152,12 @@
   "date": "2026-12-31"
  },
  "/compare/samsung-galaxy-z-flip8-vs-motorola-razr-plus-2026/": {
-  "hash": "bfbf8e76c521",
-  "date": "2026-12-31"
+  "hash": "bee4d0c43dd1",
+  "date": "2027-01-01"
  },
  "/compare/samsung-galaxy-z-fold8-ultra-vs-google-pixel-11-pro-fold/": {
-  "hash": "3018f65c4a7c",
-  "date": "2026-12-31"
+  "hash": "16a54aec92f3",
+  "date": "2027-01-01"
  },
  "/compare/tcl-nxtpaper-70-pro-vs-motorola-moto-g-power-2026/": {
   "hash": "96db6d434c73",
@@ -180,8 +188,8 @@
   "date": "2026-12-31"
  },
  "/foldable-phones/": {
-  "hash": "ad0c12374d67",
-  "date": "2026-12-31"
+  "hash": "e5a21792edca",
+  "date": "2027-01-01"
  },
  "/google/": {
   "hash": "ca538f5e394d",
@@ -220,8 +228,8 @@
   "date": "2026-12-31"
  },
  "/": {
-  "hash": "e12d4611e572",
-  "date": "2026-12-31"
+  "hash": "87b884ab8e54",
+  "date": "2027-01-01"
  },
  "/methodology/": {
   "hash": "603e3490f1ef",
@@ -232,8 +240,8 @@
   "date": "2026-12-31"
  },
  "/motorola/": {
-  "hash": "d5ab81056a1c",
-  "date": "2026-12-31"
+  "hash": "00e437fdecdd",
+  "date": "2027-01-01"
  },
  "/news/apple-ios-27-3-1-security-update/": {
   "hash": "c9439bad94a5",
@@ -328,8 +336,8 @@
   "date": "2026-12-31"
  },
  "/phones/": {
-  "hash": "50a548118ba2",
-  "date": "2026-12-31"
+  "hash": "ed6f82a74441",
+  "date": "2027-01-01"
  },
  "/phones/motorola-edge-2026/": {
   "hash": "1fa2677039f9",
@@ -348,24 +356,28 @@
   "date": "2026-12-31"
  },
  "/phones/motorola-razr-2026/": {
-  "hash": "06ab80f6afdb",
-  "date": "2026-12-31"
+  "hash": "534be65baec8",
+  "date": "2027-01-01"
  },
  "/phones/motorola-razr-fold/": {
-  "hash": "47fd2d3c8aa0",
-  "date": "2026-12-31"
+  "hash": "bbc70857e88d",
+  "date": "2027-01-01"
  },
  "/phones/motorola-razr-plus-2026/": {
-  "hash": "4c3caeda9098",
-  "date": "2026-12-31"
+  "hash": "fd8e9f8da28e",
+  "date": "2027-01-01"
+ },
+ "/phones/motorola-razr-ultra-2025/": {
+  "hash": "92d3a0f54ffe",
+  "date": "2027-01-01"
  },
  "/phones/motorola-razr-ultra-2026/": {
-  "hash": "dfcc471852f1",
-  "date": "2026-12-31"
+  "hash": "cec7b5b1fe70",
+  "date": "2027-01-01"
  },
  "/phones/motorola-signature-27/": {
-  "hash": "766d2bcd1679",
-  "date": "2026-12-31"
+  "hash": "e606339e26e0",
+  "date": "2027-01-01"
  },
  "/phones/nothing-phone-3/": {
   "hash": "754c906deb7a",
@@ -428,8 +440,8 @@
   "date": "2026-12-31"
  },
  "/phones/samsung-galaxy-z-flip8/": {
-  "hash": "a5ec8fc544da",
-  "date": "2026-12-31"
+  "hash": "0cdc087d6d8d",
+  "date": "2027-01-01"
  },
  "/phones/samsung-galaxy-z-fold8-ultra/": {
   "hash": "15b94de14291",
@@ -476,8 +488,8 @@
   "date": "2026-12-31"
  },
  "/samsung/": {
-  "hash": "c77298921c97",
-  "date": "2026-12-31"
+  "hash": "1cfc075f9185",
+  "date": "2027-01-01"
  },
  "/tcl/": {
   "hash": "a723865d6710",

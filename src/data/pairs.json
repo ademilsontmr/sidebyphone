@@ -922,5 +922,63 @@
     "Each phone runs on the Tensor G5, carries an IP68 rating and gets 7 years of updates from Google. Charging tops out at 30W by cable and 15W wirelessly on both.\n\nThe Pro weighs 7.3 oz and the Pixel 10 7.2, a gap you're unlikely to notice."
    ]
   ]
+ },
+ {
+  "a": "motorola-razr-ultra-2025",
+  "b": "motorola-razr-ultra-2026",
+  "summary": "The 2025 Razr Ultra lists $200 lower. The 2026 one has a 5,000 mAh battery, a 5,000-nit peak and Android 16 out of the box.",
+  "pickA": [
+   "Costs $1,299.99, against $1,499.99",
+   "Motorola committed to 3 years of Android updates at launch",
+   "Inner screen has 464 pixels per inch, against 462"
+  ],
+  "pickB": [
+   "Battery holds 5,000 mAh, against 4,700",
+   "Peak brightness is 5,000 nits, against 4,500",
+   "Shipped with Android 16, against 15"
+  ],
+  "text": [
+   [
+    "What $200 separates",
+    "Memory and storage match at 16GB and 512GB. So does the Snapdragon 8 Elite chip, which means the newer model doesn't bring a faster processor by name.\n\nCable charging stops at 68W on each, and wireless charging at 30W."
+   ],
+   [
+    "Battery capacity and light",
+    "The 2026 Razr stores 300 mAh more. Both weigh 7 oz, so the extra capacity doesn't show up on the scale.\n\nIts inner screen also peaks 500 nits higher, which matters mostly when you read a map under a strong sun."
+   ],
+   [
+    "Same shell, almost to the hundredth",
+    "Open, each is 6.75 inches tall and 2.91 wide. Closed, each measures 0.62 inches thick. Three cameras of 50 MP appear on both, with 8K video at 30 frames per second."
+   ]
+  ]
+ },
+ {
+  "a": "motorola-razr-ultra-2025",
+  "b": "samsung-galaxy-z-flip8",
+  "summary": "The Razr Ultra costs $100 more, with 512GB and 68W charging. The Flip8 is 0.7 oz lighter and comes with 7 Android versions.",
+  "pickA": [
+   "Holds 512GB, twice the 256GB of the Samsung",
+   "Accepts 68W by cable and 30W wireless",
+   "Ultrawide camera has 50 MP, against 12"
+  ],
+  "pickB": [
+   "Costs $1,199.99, against $1,299.99",
+   "Weighs 6.3 oz and closes to 0.52 inches thick",
+   "Samsung states 7 Android versions"
+  ],
+  "text": [
+   [
+    "Storage, memory and the $100",
+    "The Motorola doubles the space and adds 4GB of RAM, 16GB against 12GB. Neither phone takes a memory card, so the figure you pay for is the figure you keep."
+   ],
+   [
+    "In a pocket",
+    "Folded, the Samsung is 3.37 inches tall and the Razr 3.47. The thickness gap is a tenth of an inch.\n\nBoth carry an IP48 rating. That covers a dunk in fresh water but leaves fine dust and sand able to get in."
+   ],
+   [
+    "How long the software lasts",
+    "Samsung states 7 Android versions, starting from Android 17. The Razr began on Android 15 with 3 years of Android updates promised in April 2025, so part of that window has already passed."
+   ]
+  ]
  }
 ]

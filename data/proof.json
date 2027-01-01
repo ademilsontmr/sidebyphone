@@ -4836,5 +4836,95 @@
    "https://store.google.com/gb/product/pixel_10_pro",
    "Pixel 10 Pro From £699 £899 Save £200"
   ]
+ },
+ "motorola-razr-ultra-2025": {
+  "msrp": [
+   "https://www.motorola.com/us/en/p/phones/razr/razr-ultra/pmipmhn40ms",
+   "<meta name=\"productprice\" content=\"1299.99\">"
+  ],
+  "storage": [
+   "https://www.motorola.com/us/en/p/phones/razr/razr-ultra/pmipmhn40ms",
+   "<meta name=\"hard_drive\" content=\"512 GB \">"
+  ],
+  "ram": [
+   "https://www.motorola.com/us/en/p/phones/razr/razr-ultra/pmipmhn40ms",
+   "{\"headline\":\" Memory (RAM)\",\"text\":\"<p>16GB LPDDR5X</p>\""
+  ],
+  "display": [
+   "https://www.motorola.com/us/en/p/phones/razr/razr-ultra/pmipmhn40ms",
+   "<p>Main display 7.0\"1224p Super HD display<br/>External display 4.0\"\" pOLED display</p>"
+  ],
+  "coverDisplay": [
+   "https://www.motorola.com/us/en/p/phones/razr/razr-ultra/pmipmhn40ms",
+   "<p>Main display 7.0\"1224p Super HD display<br/>External display 4.0\"\" pOLED display</p>"
+  ],
+  "ppi": [
+   "https://www.motorola.com/us/en/p/phones/razr/razr-ultra/pmipmhn40ms",
+   "Main display:\\nSuper HD (2992 x 1224),\\n464ppi"
+  ],
+  "refresh": [
+   "https://www.motorola.com/us/en/p/phones/razr/razr-ultra/pmipmhn40ms",
+   "Foldable AMOLED,\\nHDR10+,\\n10-bit,\\n120% DCI-P3 color gamut,\\nUp to 165Hz refresh rate,\\nTouch rate: 130Hz/300Hz (game mode only),\\nPeak Brightness: 4500nit"
+  ],
+  "nits": [
+   "https://www.motorola.com/us/en/p/phones/razr/razr-ultra/pmipmhn40ms",
+   "Foldable AMOLED,\\nHDR10+,\\n10-bit,\\n120% DCI-P3 color gamut,\\nUp to 165Hz refresh rate,\\nTouch rate: 130Hz/300Hz (game mode only),\\nPeak Brightness: 4500nit"
+  ],
+  "height": [
+   "https://www.motorola.com/us/en/p/phones/razr/razr-ultra/pmipmhn40ms",
+   "Open: 73.99 x 171.48 x 7.29mm"
+  ],
+  "width": [
+   "https://www.motorola.com/us/en/p/phones/razr/razr-ultra/pmipmhn40ms",
+   "Open: 73.99 x 171.48 x 7.29mm"
+  ],
+  "depth": [
+   "https://www.motorola.com/us/en/p/phones/razr/razr-ultra/pmipmhn40ms",
+   "Open: 73.99 x 171.48 x 7.29mm"
+  ],
+  "foldedHeight": [
+   "https://www.motorola.com/us/en/p/phones/razr/razr-ultra/pmipmhn40ms",
+   "Closed: 73.99 x 88.12 x 15.69mm"
+  ],
+  "foldedWidth": [
+   "https://www.motorola.com/us/en/p/phones/razr/razr-ultra/pmipmhn40ms",
+   "Closed: 73.99 x 88.12 x 15.69mm"
+  ],
+  "foldedDepth": [
+   "https://www.motorola.com/us/en/p/phones/razr/razr-ultra/pmipmhn40ms",
+   "Closed: 73.99 x 88.12 x 15.69mm"
+  ],
+  "weight": [
+   "https://www.motorola.com/us/en/p/phones/razr/razr-ultra/pmipmhn40ms",
+   "{\"headline\":\"Weight\",\"text\":\"<p>199g</p>\""
+  ],
+  "battery": [
+   "https://www.motorola.com/us/en/p/phones/razr/razr-ultra/pmipmhn40ms",
+   "4700mAh non-removable\\nCharging\\n68W TurboPower charging support (charger sold separately)<br/>30W wireless charging support"
+  ],
+  "wired": [
+   "https://www.motorola.com/us/en/p/phones/razr/razr-ultra/pmipmhn40ms",
+   "4700mAh non-removable\\nCharging\\n68W TurboPower charging support (charger sold separately)<br/>30W wireless charging support"
+  ],
+  "wireless": [
+   "https://www.motorola.com/us/en/p/phones/razr/razr-ultra/pmipmhn40ms",
+   "4700mAh non-removable\\nCharging\\n68W TurboPower charging support (charger sold separately)<br/>30W wireless charging support"
+  ],
+  "mainMp": [
+   "https://www.motorola.com/us/en/p/phones/razr/razr-ultra/pmipmhn40ms",
+   "Main camera<br/>50MP (f/1.8"
+  ],
+  "ultrawideMp": [
+   "https://www.motorola.com/us/en/p/phones/razr/razr-ultra/pmipmhn40ms",
+   "Ultrawide + macro camera<br/>50MP (f/2.0"
+  ],
+  "frontMp": [
+   "https://www.motorola.com/us/en/p/phones/razr/razr-ultra/pmipmhn40ms",
+   "Selfie<br/>50MP (f/2.0"
+  ],
+  "market": [
+   "https://www.motorola.com/ca/en/p/phones/razr/razr-ultra/pmipmhn40ms",
+   "\"priceCurrency\":\"CAD\",\"availability\":\"http://schema.org/InStock\"},\"name\":\"motorola razr ultra 2025\""
+  ]
  }
 }

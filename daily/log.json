@@ -100,5 +100,24 @@
    "https://www.androidpure.com/xiaomi-18-pro-max-global-price/",
    "https://www.engadget.com/2245473/most-popular-android-phone-brands-rarely-sold-usa/"
   ]
+ },
+ {
+  "t": "2027-01-01T11:09:35.969Z",
+  "date": "2027-01-01",
+  "kind": "phone",
+  "path": "/phones/motorola-razr-ultra-2025/",
+  "title": "Motorola Razr Ultra 2025",
+  "new": true,
+  "changed": true,
+  "facts": 22,
+  "what": [
+   "512GB, unlocked, comparada com Motorola Razr Ultra 2026 e Samsung Galaxy Z Flip8"
+  ],
+  "sources": [
+   "https://www.motorola.com/us/en/p/phones/razr/razr-ultra/pmipmhn40ms",
+   "https://9to5google.com/2025/04/24/motorola-razr-ultra-specs-release-date-price/",
+   "https://www.gsmarena.com/motorola_razr_ultra_2025-13823.php",
+   "https://www.motorola.com/ca/en/p/phones/razr/razr-ultra/pmipmhn40ms"
+  ]
  }
 ]
