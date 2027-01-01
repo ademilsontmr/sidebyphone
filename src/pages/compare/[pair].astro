@@ -9,7 +9,7 @@ import Swap from '../../components/Swap.astro';
 import { byId, pairs, slug, title, unbroken } from '../../lib/data.ts';
 import { phoneRef } from '../../lib/schema.ts';
 import { faq } from '../../lib/faq.ts';
-import { name, SECTIONS, marketHtml, priceOf, short, text, winners } from '../../lib/specs.ts';
+import { name, SECTIONS, marketHtml, priceOf, short, text, winners, tight } from '../../lib/specs.ts';
 export const getStaticPaths = () => pairs.map((p) => ({ params: { pair: slug(p) }, props: { p } }));
 const { p } = Astro.props;
 const a = byId(p.a), b = byId(p.b), two = [a, b], t = title(p);
@@ -27,7 +27,7 @@ const photoNote = two.map((c) => c.photoNote).filter(Boolean).join(' ');
 ---
 <Base title={head} description={p.summary} image={a.photo} share={slug(p)} schema={[faqSchema]} page={{ about: two.map(phoneRef) }} crumbs={[['Compare', '/compare/'], [t, `/compare/${slug(p)}/`]]}>
   <div class="wrap">
-  <h1 style="margin-top:1rem" set:html={unbroken(title(p))} /><p class="lead">{p.summary}</p>
+  <h1 style="margin-top:1rem" set:html={unbroken(title(p))} /><p class="lead">{tight(p.summary)}</p>
   <Share title={title(p)} />
   <div class="board"><div class="versus">{two.map((c) => <div class="card"><Photo phone={c} eager /><h2><a href={`/phones/${c.id}/`}>{name(c)}</a></h2><small>{c.version}</small><Fragment set:html={marketHtml(c)} /><p class="price">{priceOf(c)}</p><small>{`${c.display} in, ${c.weight.toFixed(1)} oz, ${c.battery ? `${c.battery.toLocaleString('en-US')} mAh` : `${c.videoHours} hours of video`}`}</small><Swap phone={c} keep={[c === a ? b : a]} first={a.id} label={`Change the ${name(c)} for another phone`} /></div>)}<span class="vs" aria-hidden="true">VS</span></div><div class="third"><span aria-hidden="true">+</span><Swap keep={two} label="Add a third phone to this comparison" /></div></div>
   <p class="credit">Photos: {a.make === b.make ? a.make : `${a.make}, ${b.make}`}.{photoNote && ` ${photoNote}`} Color and version can differ.</p>

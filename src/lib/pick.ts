@@ -82,7 +82,7 @@ const made = new Map<HTMLSelectElement, HTMLButtonElement>();
 /** Without the phones, the plain list does the job. */
 function restore(sel: HTMLSelectElement, btn: HTMLButtonElement) { made.delete(sel); btn.remove(); sel.hidden = false; document.querySelectorAll<HTMLLabelElement>(`label[for="${btn.id}"]`).forEach((l) => (l.htmlFor = sel.id)); sel.focus(); try { sel.showPicker(); } catch {} }
 /** Writes on each button the phone its select has now. */
-const sync = () => made.forEach((b, s) => { b.firstElementChild!.textContent = s.selectedOptions[0]?.textContent ?? ''; });
+const sync = () => made.forEach((b, s) => { const t = b.firstElementChild!; t.textContent = s.selectedOptions[0]?.textContent ?? ''; t.innerHTML = t.innerHTML.replace(/\b\w{1,4}-\w{1,5}\b/g, '<span class="nw">$&</span>'); });
 if ('showModal' in HTMLDialogElement.prototype) document.querySelectorAll<HTMLSelectElement>('select[data-pick]').forEach((s) => {
   const b = document.createElement('button'), l = document.querySelector<HTMLLabelElement>(`label[for="${s.id}"]`);
   b.type = 'button'; b.id = `${s.id}-b`; b.className = `pickb ${s.className}`; b.dataset.title = s.dataset.pick || l?.textContent || 'Choose a phone';

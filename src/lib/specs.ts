@@ -130,8 +130,12 @@ export function fit(box: number[] | null): string {
   return `width:${pct(width)};height:${pct(height)};left:${pct(0.5 - width * ((x0 + x1) / 2))};top:${pct(0.5 - height * ((y0 + y1) / 2))}`;
 }
 
+/** A number and its unit stay on the same line. */
+export const tight = (s: string) => s.replace(/(\d) (mAh|in|oz|GB|TB|MP|Hz|W)(?![a-z])/g, '$1\u00a0$2');
+/** A short model name, such as MT-07 or CR-V, never breaks at its hyphen. */
+export const whole = (s: string) => esc(s).replace(/\b\w{1,4}-\w{1,5}\b/g, '<span class="nw">$&</span>');
 /** The names bar that stays in view above a long table. */
-export const namesHtml = (phones: Phone[]) => `<div class="row"><div class="cols c${phones.length}"><span></span>${phones.map((c) => `<span>${photoHtml(c)}<b>${esc(name(c))}</b></span>`).join('')}</div></div>`;
+export const namesHtml = (phones: Phone[]) => `<div class="row"><div class="cols c${phones.length}"><span></span>${phones.map((c) => `<span>${photoHtml(c)}<b>${whole(name(c))}</b></span>`).join('')}</div></div>`;
 
 const GLOBE = '<svg viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c5 5 5 13 0 18M12 3c-5 5-5 13 0 18"/></g></svg>';
 const flag = (d: string) => `<svg class="flag" viewBox="0 0 30 20" aria-hidden="true">${d}</svg>`;
@@ -154,7 +158,7 @@ const missing = (r: Row, c: Phone) => (r.key === 'msrp' ? priceOf(c) : NONE[r.ke
 const NONE: Record<string, (c: Phone) => boolean> = { zoom: (c) => c.teleMp == null, teleMp: () => true, ultrawideMp: (c) => ['iPhone Air', 'iPhone 17e', 'Moto G 2026', 'Redmi Note 17'].includes(c.model) };
 
 export function tableHtml(phones: Phone[], link = true): string {
-  const head = phones.map((c, i) => `<th scope="col" class="c${i}">${phones.length > 1 ? photoHtml(c) : ''}${link ? `<a href="/phones/${c.id}/">${esc(name(c))}</a>` : esc(name(c))}<small>${esc(c.version)}</small></th>`).join('');
+  const head = phones.map((c, i) => `<th scope="col" class="c${i}">${phones.length > 1 ? photoHtml(c) : ''}${link ? `<a href="/phones/${c.id}/">${whole(name(c))}</a>` : esc(name(c))}<small>${esc(c.version)}</small></th>`).join('');
   const body = SECTIONS.map((s) => {
     const rows = s.rows.map((r) => {
       const t = phones.map((c) => text(r, c));

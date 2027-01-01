@@ -10,7 +10,7 @@ import Reads from '../../components/Reads.astro';
 import PairCard from '../../components/PairCard.astro';
 import Table from '../../components/Table.astro';
 import { phones, byId, GROUPS, makeSlug, pairs, slug, typeOf, unbroken } from '../../lib/data.ts';
-import { apart, marketHtml, name, priceOf, short, usd, type Phone } from '../../lib/specs.ts';
+import { apart, marketHtml, name, priceOf, short, usd, tight, type Phone } from '../../lib/specs.ts';
 import { phoneSchema } from '../../lib/schema.ts';
 export const getStaticPaths = () => phones.map((c) => ({ params: { id: c.id }, props: { c } }));
 const { c } = Astro.props;
@@ -30,7 +30,7 @@ const title = `${name(c)}: ${c.msrp == null ? '' : 'Price, '}Battery and Specs`;
 <Base title={title.length > 60 ? `${name(c)}: ${c.msrp == null ? '' : 'Price and '}Specs` : title} description={about} image={c.photo} share={c.id} schema={[phoneSchema(c, line)]} page={{ mainEntity: { '@id': `https://sidebyphone.com/phones/${c.id}/#phone` } }} crumbs={[[t.name, t.path], [name(c), `/phones/${c.id}/`]]}>
   <div class="wrap">
   <div class="phone-top"><figure><Photo phone={c} eager /><a class="by" href={`/${makeSlug(c.make)}/`} aria-label={`All ${c.make} phones`} title={`All ${c.make} phones`}><MakeLogo make={c.make} /></a><figcaption>{c.photo ? `Photo: ${c.make}.${c.photoNote ? ` ${c.photoNote}` : ''} Color and version can differ.` : 'We have no photo of this phone yet.'}</figcaption></figure>
-  <div><Fragment set:html={marketHtml(c)} /><h1 set:html={unbroken(name(c))} /><p class="lead">{line}</p><Share title={name(c)} /><dl class="tiles">{tiles.map(([k, v]) => <div><dt>{k}</dt><dd>{v}</dd></div>)}</dl><form class="against" action="/compare/" method="get"><input type="hidden" name="a" value={c.id}><label for="rival">Compare the {short(c)} with</label><select id="rival" name="b" data-pick={`Compare the ${short(c)} with`} data-keep={c.id}><optgroup label="Closest rivals">{near.map((r) => <option value={r.id} data-page={page(r)}>{name(r)}</option>)}</optgroup>{GROUPS.map((g) => { const l = phones.filter((x) => x.group === g && x !== c && !near.includes(x)); return l.length > 0 && <optgroup label={g}>{l.map((r) => <option value={r.id}>{name(r)}</option>)}</optgroup>; })}</select><button class="btn">Compare</button></form><PickPhone /></div></div>
+  <div><Fragment set:html={marketHtml(c)} /><h1 set:html={unbroken(name(c))} /><p class="lead">{tight(line)}</p><Share title={name(c)} /><dl class="tiles">{tiles.map(([k, v]) => <div><dt>{k}</dt><dd>{v}</dd></div>)}</dl><form class="against" action="/compare/" method="get"><input type="hidden" name="a" value={c.id}><label for="rival">Compare the {short(c)} with</label><select id="rival" name="b" data-pick={`Compare the ${short(c)} with`} data-keep={c.id}><optgroup label="Closest rivals">{near.map((r) => <option value={r.id} data-page={page(r)}>{name(r)}</option>)}</optgroup>{GROUPS.map((g) => { const l = phones.filter((x) => x.group === g && x !== c && !near.includes(x)); return l.length > 0 && <optgroup label={g}>{l.map((r) => <option value={r.id}>{name(r)}</option>)}</optgroup>; })}</select><button class="btn">Compare</button></form><PickPhone /></div></div>
   {c.notes.length > 0 && <section class="block"><div class="short"><h2>Worth knowing</h2><ul>{c.notes.map((n: string) => <li>{n}</li>)}</ul></div></section>}
   <section class="block"><h2>Specs</h2><Table phones={[c]} /></section>
   {text && About && <section class="block about" id="about"><h2>{text.data.title}</h2><About /></section>}
