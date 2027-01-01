@@ -7,7 +7,7 @@ import Photo from './Photo.astro';
 import Share from './Share.astro';
 import { byId } from '../lib/data.ts';
 import { phoneRef, ORG } from '../lib/schema.ts';
-import { day, face, KINDS, list, moment, path, type Article } from '../lib/articles.ts';
+import { day, face, KINDS, list, moment, path, type Article, shown } from '../lib/articles.ts';
 const { a } = Astro.props as { a: Article };
 const d = a.data, k = KINDS[a.collection], url = `https://sidebyphone.com${path(a)}`, share = `${a.collection}-${a.id}`;
 const { Content } = await render(a);
@@ -23,7 +23,7 @@ const schema = { '@type': k.schema, '@id': `${url}#article`, headline: d.title, 
   <figure><Photo phone={c} eager /><figcaption>{d.caption ?? `${c.model}.`} Photo: {c.make}. Color and version can differ.</figcaption></figure>
   <div class="short"><h2>In short</h2><ul>{d.short.map((s) => <li>{s}</li>)}</ul></div>
   <Content />
-  <h2>Sources</h2><ul class="src">{d.sources.map((s) => <li><a href={s.url} rel="noopener">{s.name}</a></li>)}</ul>
+  <h2>Sources</h2><ul class="src">{shown(d.sources).map((s) => <li><a href={s.url} target="_blank" rel="noopener">{s.name}</a></li>)}</ul>
   </article>
   <section class="block"><h2>{about.length > 1 ? 'Phones mentioned' : 'Phone mentioned'}</h2><div class="phones">{about.map((x) => <PhoneCard c={x} />)}</div></section>
   <aside class="more-reads block" aria-label={`More ${k.name.toLowerCase()}`}><div class="sec-h"><h2>More {k.name.toLowerCase()}</h2><a href={`/${a.collection}/`}>All {k.name.toLowerCase()}</a></div><div class="grid rail phone-3">{more.map((x) => <ArticleCard a={x} />)}</div></aside>

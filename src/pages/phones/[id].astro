@@ -37,7 +37,7 @@ const title = `${name(c)}: ${c.msrp == null ? '' : 'Price, '}Battery and Specs`;
   {mine.length > 0 && <section class="block"><h2>{short(c)} against its rivals</h2><div class="grid rail">{mine.map((p) => <PairCard p={p} />)}</div></section>}
   {rivals.length > 0 && <section class="block"><h2>Compare the {short(c)} with</h2><div class="grid rail">{rivals.slice(0, 6).map((r) => <PairCard two={[c, r]} />)}</div></section>}
   {family.length > 0 && <section class="block"><div class="sec-h"><h2>More {c.make} phones</h2><a href={`/${makeSlug(c.make)}/`}>All {c.make}</a></div><div class="phones same-make">{family.map((x) => <PhoneCard c={x} />)}</div></section>}
-  <section class="block"><h2>Sources</h2><ul class="src">{Object.entries(c.sources).map(([k, u]) => <li>{labels[k] ?? k}: <a href={u} rel="nofollow noopener">{new URL(u).hostname.replace('www.', '')}</a></li>)}</ul></section>
+  <section class="block"><h2>Sources</h2><ul class="src">{Object.entries(c.sources).map(([k, u]) => <li>{labels[k] ?? k}: <a href={u} target="_blank" rel="nofollow noopener">{new URL(u).hostname.replace('www.', '')}</a></li>)}</ul></section>
   </div>
   <Reads phones={[c]} />
 <script>

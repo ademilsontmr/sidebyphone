@@ -20,3 +20,10 @@ export const pagePath = (k: Kind, n: number) => (n === 1 ? `/${k}/` : `/${k}/pag
 export const morePages = async (k: Kind) => Array.from({ length: pages((await list(k)).length) - 1 }, (_, i) => ({ params: { n: String(i + 2) }, props: { n: i + 2 } }));
 /** A date for search engines: the day in New York, with its time zone ("2026-12-31T00:00:00-05:00"). */
 export const moment = (d: string) => `${d}T00:00:00${new Intl.DateTimeFormat('en-US', { timeZone: 'America/New_York', timeZoneName: 'longOffset' }).formatToParts(new Date(`${d}T05:00:00Z`)).find((x) => x.type === 'timeZoneName')!.value.slice(3)}`;
+export const MAX_SOURCES = 5;
+/** At most five sources on the page, from as many different sites as possible. The front matter keeps them all for the check. */
+export function shown<T extends { url: string }>(all: T[]): T[] {
+  const site = (s: T) => new URL(s.url).hostname, first = all.filter((s, i) => all.findIndex((x) => site(x) === site(s)) === i);
+  const keep = new Set([...first, ...all.filter((s) => !first.includes(s))].slice(0, MAX_SOURCES));
+  return all.filter((s) => keep.has(s));
+}
