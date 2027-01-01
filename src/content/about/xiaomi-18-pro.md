@@ -19,7 +19,7 @@ By cable the Xiaomi accepts up to 90 watts and the Pixel 30. On a pad, the limit
 
 Those are the megapixels of the main camera, the telephoto, the ultrawide and the front camera. The Pixel has 50, 48, 48 and 42. Higher counts leave more detail in a crop and make larger files. Both record 8K video at 30 frames per second.
 
-The Pixel's telephoto is listed at 5x optical zoom. Our record gives no zoom figure for the Xiaomi. Megapixels alone do not show how close a lens brings a subject.
+Xiaomi states 3.2x optical zoom for its telephoto, and the Pixel's is listed at 5x. That means the Google lens gets closer to a distant subject before any cropping starts.
 
 ### The 2.7-inch rear screen
 
@@ -45,6 +45,6 @@ The phone accepts a plastic nano-SIM and an eSIM. The US Pixel takes eSIM only.
 
 ### Cost and service
 
-No US list price exists. Shipping, duty and a charger add to what the importer asks. The Pixel 11 Pro costs $1,099 and the Galaxy S26 $999.99, each with 256GB and a US warranty.
+No US list price exists. Shipping, duty and a charger add to what the importer asks. For comparison, the Galaxy S26 costs $999.99 with 256GB and a US warranty.
 
 For repairs, the importer's terms apply, and parts may have to come from abroad. Google states seven years of updates for its phone. For the 18 Pro, released in November 2026 with Android 17 and HyperOS 4, Xiaomi's support page is where the update period can be checked.

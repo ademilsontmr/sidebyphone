@@ -3827,68 +3827,68 @@
  },
  "xiaomi-18-pro": {
   "height": [
-   "https://www.mi.com/global/product/xiaomi-18-pro/specs/",
-   "Height: 151.8mmWidth: 72mmThickness: 8.46mm"
+   "https://www.devicespecifications.com/en/model/ace768f6",
+   "Dimensions : 72 x 151.8 x 8.46 mm"
   ],
   "width": [
-   "https://www.mi.com/global/product/xiaomi-18-pro/specs/",
-   "Height: 151.8mmWidth: 72mmThickness: 8.46mm"
+   "https://www.devicespecifications.com/en/model/ace768f6",
+   "Dimensions : 72 x 151.8 x 8.46 mm"
   ],
   "depth": [
-   "https://www.mi.com/global/product/xiaomi-18-pro/specs/",
-   "Height: 151.8mmWidth: 72mmThickness: 8.46mm"
+   "https://www.devicespecifications.com/en/model/ace768f6",
+   "Dimensions : 72 x 151.8 x 8.46 mm"
   ],
   "weight": [
-   "https://www.mi.com/global/product/xiaomi-18-pro/specs/",
-   "Weight: 198g"
+   "https://www.devicespecifications.com/en/model/ace768f6",
+   "x 8.46 mm Weight : 198 g"
   ],
   "ram": [
-   "https://www.mi.com/global/product/xiaomi-18-pro/specs/",
-   "12GB + 256GB"
+   "https://www.devicespecifications.com/en/model/ace768f6",
+   "RAM : 12 GB, 16 GB, 5333 MHz Storage : 256 GB, 512 GB"
   ],
   "storage": [
-   "https://www.mi.com/global/product/xiaomi-18-pro/specs/",
-   "12GB + 256GB"
+   "https://www.devicespecifications.com/en/model/ace768f6",
+   "RAM : 12 GB, 16 GB, 5333 MHz Storage : 256 GB, 512 GB"
   ],
   "display": [
-   "https://www.mi.com/global/product/xiaomi-18-pro/specs/",
-   "6.4\" Xiaomi Privacy Display"
+   "https://www.devicespecifications.com/en/model/ace768f6",
+   "Display : 6.4 in, AMOLED, 1120 x 2436 pixels"
   ],
   "refresh": [
-   "https://www.mi.com/global/product/xiaomi-18-pro/specs/",
-   "1-120Hz"
+   "https://www.devicespecifications.com/en/model/ace768f6",
+   "120 Hz refresh rate 300 Hz touch sampling rate 4000 cd/m² peak local brightness"
   ],
   "nits": [
-   "https://www.mi.com/global/product/xiaomi-18-pro/specs/",
-   "4000 nits multi-scenario peak brightnes"
+   "https://www.devicespecifications.com/en/model/ace768f6",
+   "120 Hz refresh rate 300 Hz touch sampling rate 4000 cd/m² peak local brightness"
   ],
   "battery": [
-   "https://www.mi.com/global/product/xiaomi-18-pro/specs/",
-   "6000mAh (typ)"
+   "https://9to5google.com/2026/11/17/the-xiaomi-18-pro-debuts-globally-with-sub-mm-bezels-privacy-display-4000-nit-back-display-and-dual-200mp-leica-cameras/",
+   "Battery capacity 6,000mAh 7,050mAh Charging speed 90W wired, 50W wireless"
   ],
   "wired": [
-   "https://www.mi.com/global/product/xiaomi-18-pro/specs/",
-   "90W wired HyperCharge"
+   "https://9to5google.com/2026/11/17/the-xiaomi-18-pro-debuts-globally-with-sub-mm-bezels-privacy-display-4000-nit-back-display-and-dual-200mp-leica-cameras/",
+   "Battery capacity 6,000mAh 7,050mAh Charging speed 90W wired, 50W wireless"
   ],
   "wireless": [
-   "https://www.mi.com/global/product/xiaomi-18-pro/specs/",
-   "50W wireless "
+   "https://9to5google.com/2026/11/17/the-xiaomi-18-pro-debuts-globally-with-sub-mm-bezels-privacy-display-4000-nit-back-display-and-dual-200mp-leica-cameras/",
+   "Battery capacity 6,000mAh 7,050mAh Charging speed 90W wired, 50W wireless"
   ],
   "frontMp": [
-   "https://www.mi.com/global/product/xiaomi-18-pro/specs/",
-   "50MP Auto Focus Camera"
+   "https://www.devicespecifications.com/en/model/ace768f6",
+   "photos taken by the front camera, indicated in megapixels as well. 50 MP"
   ],
   "mainMp": [
-   "https://www.mi.com/global/product/xiaomi-18-pro/specs/",
-   "main camera200MP"
+   "https://www.devicespecifications.com/en/model/ace768f6",
+   "Battery : 6000 mAh, Li-Polymer Camera : 200 MP"
   ],
   "teleMp": [
-   "https://www.mi.com/global/product/xiaomi-18-pro/specs/",
-   "75mm telephoto200MP"
+   "https://www.devicespecifications.com/en/model/ace768f6",
+   "image resolution of the telephoto camera in megapixels. 200 MP"
   ],
   "ultrawideMp": [
-   "https://www.mi.com/global/product/xiaomi-18-pro/specs/",
-   "ultra-wide camera50MP"
+   "https://www.devicespecifications.com/en/model/ace768f6",
+   "image resolution of the ultra-wide camera in megapixels. 50 MP"
   ],
   "resolution": [
    "https://www.mi.com/global/product/xiaomi-18-pro/specs/",
@@ -3897,6 +3897,14 @@
   "market": [
    "https://www.engadget.com/2245473/most-popular-android-phone-brands-rarely-sold-usa/",
    "Although it's not banned, Xiaomi chose not to sell its phones in the US"
+  ],
+  "ppi": [
+   "https://www.devicespecifications.com/en/model/ace768f6",
+   "419 ppi (pixels per inch)"
+  ],
+  "zoom": [
+   "https://www.devicespecifications.com/en/model/ace768f6",
+   "The higher the focal length, the more zoomed in the lens will be. 3.2 x"
   ]
  },
  "xiaomi-17-ultra": {

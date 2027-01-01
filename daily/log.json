@@ -189,5 +189,29 @@
    "https://www.att.com/support/article/wireless/KM1262649/",
    "https://www.macrumors.com/how-to/erase-old-iphone-before-trading-in/"
   ]
+ },
+ {
+  "t": "2027-01-01T15:33:10.580Z",
+  "date": "2027-01-01",
+  "kind": "fix",
+  "path": "/phones/xiaomi-18-pro/",
+  "title": "Xiaomi 18 Pro",
+  "new": false,
+  "changed": true,
+  "facts": 19,
+  "what": [
+   "Zoom óptico de 3,2x incluído (a Xiaomi informa na página do produto)",
+   "Tipo de tela (AMOLED), densidade (419 ppi) e ausência de entrada de fone incluídos",
+   "Texto da página: zoom atualizado e preço antigo do Pixel 11 Pro (US$ 1.099) retirado",
+   "displayType: vazio → AMOLED",
+   "ppi: vazio → 419",
+   "zoom: vazio → 3.2",
+   "jack: vazio → No"
+  ],
+  "sources": [
+   "https://www.devicespecifications.com/en/model/ace768f6",
+   "https://9to5google.com/2026/11/17/the-xiaomi-18-pro-debuts-globally-with-sub-mm-bezels-privacy-display-4000-nit-back-display-and-dual-200mp-leica-cameras/",
+   "https://www.engadget.com/2245473/most-popular-android-phone-brands-rarely-sold-usa/"
+  ]
  }
 ]

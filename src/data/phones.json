@@ -2256,9 +2256,9 @@
   "storage": 256,
   "microSD": null,
   "display": 6.4,
-  "displayType": null,
+  "displayType": "AMOLED",
   "resolution": "1120 x 2436 pixels",
-  "ppi": null,
+  "ppi": 419,
   "refresh": 120,
   "nits": 4000,
   "coverDisplay": null,
@@ -2278,12 +2278,12 @@
   "mainMp": 200,
   "ultrawideMp": 50,
   "teleMp": 200,
-  "zoom": null,
+  "zoom": 3.2,
   "frontMp": 50,
   "video": "8K up to 30 fps",
   "sim": "Nano-SIM + eSIM",
   "usb": "USB-C",
-  "jack": null,
+  "jack": "No",
   "stylus": null,
   "updates": null,
   "notes": [
@@ -2301,8 +2301,9 @@
   ],
   "sources": {
    "maker": "https://www.mi.com/global/product/xiaomi-18-pro/specs/",
+   "specs": "https://www.devicespecifications.com/en/model/ace768f6",
    "market": "https://www.engadget.com/2245473/most-popular-android-phone-brands-rarely-sold-usa/",
-   "release": "https://www.androidpure.com/xiaomi-18-pro-max-global-price/"
+   "release": "https://9to5google.com/2026/11/17/the-xiaomi-18-pro-debuts-globally-with-sub-mm-bezels-privacy-display-4000-nit-back-display-and-dual-200mp-leica-cameras/"
   }
  },
  {
