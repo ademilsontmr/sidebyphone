@@ -8,8 +8,8 @@
   "date": "2026-12-31"
  },
  "/apple/": {
-  "hash": "8d5f41bd3328",
-  "date": "2026-12-31"
+  "hash": "3a5735b5e015",
+  "date": "2027-01-01"
  },
  "/blu/": {
   "hash": "b814b66e4f86",
@@ -232,7 +232,7 @@
   "date": "2026-12-31"
  },
  "/": {
-  "hash": "b8bedee41da3",
+  "hash": "6771b1450f5c",
   "date": "2027-01-01"
  },
  "/methodology/": {
@@ -251,9 +251,13 @@
   "hash": "c9439bad94a5",
   "date": "2026-12-31"
  },
+ "/news/california-age-law-iphone-android-phones/": {
+  "hash": "464564985d8a",
+  "date": "2027-01-01"
+ },
  "/news/": {
-  "hash": "e614e6310982",
-  "date": "2026-12-31"
+  "hash": "81b8df709eaf",
+  "date": "2027-01-01"
  },
  "/news/ios-27-3-new-features/": {
   "hash": "b95268e71d33",

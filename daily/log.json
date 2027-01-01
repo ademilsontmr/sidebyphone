@@ -138,5 +138,30 @@
    "https://www.gsmarena.com/google_pixel_10_pro_xl_5g-13988.php",
    "https://store.google.com/gb/config/pixel_10_pro"
   ]
+ },
+ {
+  "t": "2027-01-01T13:09:51.892Z",
+  "date": "2027-01-01",
+  "kind": "news",
+  "path": "/news/california-age-law-iphone-android-phones/",
+  "title": "California's Phone Age Rules Start: What Changes for You",
+  "new": true,
+  "changed": true,
+  "facts": 31,
+  "what": [],
+  "sources": [
+   "https://www.hunton.com/privacy-and-cybersecurity-law-blog/california-introduces-new-age-verification-requirements-for-software-applications",
+   "https://www.gov.ca.gov/2025/10/13/governor-newsom-signs-bills-to-further-strengthen-californias-leadership-in-protecting-children-online/",
+   "https://digitalpolicyalert.org/event/43656-california-governor-signed-age-verification-signals-software-applications-act-ab-1856-into-law-chapter-184-statutes-of-2026",
+   "https://www.tomshardware.com/software/linux/california-lawmakers-unanimously-pass-linux-exemption-from-age-verification-law-software-distributed-under-the-gpl-mit-bsd-and-apache-licenses-are-exempt",
+   "https://developer.apple.com/support/age-assurance",
+   "https://support.apple.com/en-us/149442",
+   "https://support.apple.com/en-us/125662",
+   "https://support.apple.com/en-us/102617",
+   "https://support.google.com/android/answer/18977275?hl=en",
+   "https://developer.android.com/identity/age-signals/coverage?hl=en",
+   "https://support.google.com/accounts/answer/10071085?hl=en",
+   "https://developer.apple.com/news/releases/"
+  ]
  }
 ]
