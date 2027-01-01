@@ -188,7 +188,7 @@
   "date": "2026-12-31"
  },
  "/flagship-phones/": {
-  "hash": "6994a8104eb0",
+  "hash": "2e9683e35b2c",
   "date": "2027-01-01"
  },
  "/foldable-phones/": {
@@ -220,8 +220,8 @@
   "date": "2026-12-31"
  },
  "/guides/": {
-  "hash": "9e907848e7d2",
-  "date": "2026-12-31"
+  "hash": "4d84f6f082d2",
+  "date": "2027-01-01"
  },
  "/guides/phone-water-resistance-ip-ratings/": {
   "hash": "4ac95774964c",
@@ -231,8 +231,12 @@
   "hash": "09226a0fac87",
   "date": "2026-12-31"
  },
+ "/guides/what-to-do-before-selling-your-phone/": {
+  "hash": "246dd42a2f84",
+  "date": "2027-01-01"
+ },
  "/": {
-  "hash": "6771b1450f5c",
+  "hash": "1c78f86e0384",
   "date": "2027-01-01"
  },
  "/methodology/": {

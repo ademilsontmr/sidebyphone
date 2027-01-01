@@ -163,5 +163,31 @@
    "https://support.google.com/accounts/answer/10071085?hl=en",
    "https://developer.apple.com/news/releases/"
   ]
+ },
+ {
+  "t": "2027-01-01T14:23:51.065Z",
+  "date": "2027-01-01",
+  "kind": "guide",
+  "path": "/guides/what-to-do-before-selling-your-phone/",
+  "title": "What to Do Before You Sell or Trade In Your Phone",
+  "new": true,
+  "changed": true,
+  "facts": 22,
+  "what": [],
+  "sources": [
+   "https://support.apple.com/en-us/102914",
+   "https://www.apple.com/legal/sales-support/trade-in/",
+   "https://support.google.com/android/answer/2819582",
+   "https://support.google.com/android/answer/7664951",
+   "https://support.google.com/android/answer/9459346",
+   "https://support.google.com/pixelphone/answer/4596836",
+   "https://support.google.com/store/answer/14282767",
+   "https://www.samsung.com/us/support/answer/ANS00062029",
+   "https://www.samsung.com/us/trade-in/device-trade-in-faq/",
+   "https://www.samsung.com/us/trade-in/terms-and-conditions/",
+   "https://consumer.ftc.gov/articles/how-remove-your-personal-information-you-get-rid-your-phone",
+   "https://www.att.com/support/article/wireless/KM1262649/",
+   "https://www.macrumors.com/how-to/erase-old-iphone-before-trading-in/"
+  ]
  }
 ]
