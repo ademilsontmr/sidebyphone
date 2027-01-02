@@ -8,8 +8,8 @@
   "date": "2026-12-31"
  },
  "/apple/": {
-  "hash": "3a5735b5e015",
-  "date": "2027-01-01"
+  "hash": "84b0ad8e3431",
+  "date": "2027-01-02"
  },
  "/blu/": {
   "hash": "b814b66e4f86",
@@ -244,7 +244,7 @@
   "date": "2027-01-01"
  },
  "/": {
-  "hash": "a879d52371da",
+  "hash": "4b75f0c11c2a",
   "date": "2027-01-02"
  },
  "/methodology/": {
@@ -268,8 +268,8 @@
   "date": "2027-01-01"
  },
  "/news/": {
-  "hash": "81b8df709eaf",
-  "date": "2027-01-01"
+  "hash": "74d93662e53f",
+  "date": "2027-01-02"
  },
  "/news/ios-27-3-new-features/": {
   "hash": "b95268e71d33",
@@ -290,6 +290,10 @@
  "/news/us-phone-sales-q3-2026-apple-share/": {
   "hash": "cdf1f3ad0529",
   "date": "2026-12-31"
+ },
+ "/news/verizon-older-unlimited-plans-price-increase/": {
+  "hash": "1ada20f81738",
+  "date": "2027-01-02"
  },
  "/nothing/": {
   "hash": "40d9dd6325bc",

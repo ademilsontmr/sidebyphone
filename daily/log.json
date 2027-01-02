@@ -252,5 +252,29 @@
    "https://store.google.com/us/product/pixel_10_pro_fold_specs?hl=en-US",
    "https://www.gsmarena.com/google_pixel_10_pro_fold-14014.php"
   ]
+ },
+ {
+  "t": "2027-01-02T13:05:32.208Z",
+  "date": "2027-01-02",
+  "kind": "news",
+  "path": "/news/verizon-older-unlimited-plans-price-increase/",
+  "title": "Verizon Raises Older Unlimited Plans Up to $5 a Line",
+  "new": true,
+  "changed": true,
+  "facts": 39,
+  "what": [],
+  "sources": [
+   "https://www.verizon.com/support/legacy-plan-price-adjustments-faqs/",
+   "https://www.verizon.com/support/get-more-unlimited-faqs/",
+   "https://www.verizon.com/support/play-more-unlimited-faqs/",
+   "https://www.slashgear.com/2353027/verizon-bill-more-expensive-early-2027/",
+   "https://www.verizon.com/support/important-plan-information/",
+   "https://www.verizon.com/support/surcharges/",
+   "https://docs.fcc.gov/public/attachments/DA-26-1253A1.pdf",
+   "https://www.verizon.com/plans/unlimited/",
+   "https://www.verizon.com/support/port-out-faqs/",
+   "https://www.verizon.com/support/customer-agreement/",
+   "https://www.verizon.com/support/device-locking-faqs/"
+  ]
  }
 ]
