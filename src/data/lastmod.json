@@ -1,6 +1,6 @@
 {
  "/about/": {
-  "hash": "1750ffb52256",
+  "hash": "86f380a816b9",
   "date": "2027-01-02"
  },
  "/advertising-disclosure/": {
@@ -55,6 +55,10 @@
   "hash": "e11bbfbdab8e",
   "date": "2026-12-31"
  },
+ "/compare/google-pixel-10-pro-fold-vs-google-pixel-11-pro-fold/": {
+  "hash": "616dabccaefd",
+  "date": "2027-01-02"
+ },
  "/compare/google-pixel-10-pro-vs-google-pixel-10/": {
   "hash": "597f7e8a29ef",
   "date": "2026-12-31"
@@ -80,7 +84,7 @@
   "date": "2026-12-31"
  },
  "/compare/": {
-  "hash": "5c143350765d",
+  "hash": "e9ed66966b43",
   "date": "2027-01-02"
  },
  "/compare/motorola-edge-2026-vs-google-pixel-10a/": {
@@ -164,8 +168,8 @@
   "date": "2027-01-01"
  },
  "/compare/samsung-galaxy-z-fold8-ultra-vs-google-pixel-11-pro-fold/": {
-  "hash": "16a54aec92f3",
-  "date": "2027-01-01"
+  "hash": "995ae6d047a4",
+  "date": "2027-01-02"
  },
  "/compare/tcl-nxtpaper-70-pro-vs-motorola-moto-g-power-2026/": {
   "hash": "96db6d434c73",
@@ -196,12 +200,12 @@
   "date": "2027-01-01"
  },
  "/foldable-phones/": {
-  "hash": "e5a21792edca",
-  "date": "2027-01-01"
+  "hash": "eb62ff7be4b8",
+  "date": "2027-01-02"
  },
  "/google/": {
-  "hash": "52430fdad2bc",
-  "date": "2027-01-01"
+  "hash": "8c9838fa03eb",
+  "date": "2027-01-02"
  },
  "/guides/how-long-do-phones-get-updates/": {
   "hash": "41f90c2d89dd",
@@ -240,7 +244,7 @@
   "date": "2027-01-01"
  },
  "/": {
-  "hash": "697faf94a1d9",
+  "hash": "a879d52371da",
   "date": "2027-01-02"
  },
  "/methodology/": {
@@ -323,6 +327,10 @@
   "hash": "702e45d8c0ea",
   "date": "2026-12-31"
  },
+ "/phones/google-pixel-10-pro-fold/": {
+  "hash": "1382ebed74e3",
+  "date": "2027-01-02"
+ },
  "/phones/google-pixel-10-pro-xl/": {
   "hash": "2e5e4da44885",
   "date": "2027-01-01"
@@ -340,8 +348,8 @@
   "date": "2026-12-31"
  },
  "/phones/google-pixel-11-pro-fold/": {
-  "hash": "fb3e3a8f8d9a",
-  "date": "2027-01-01"
+  "hash": "27fb58b486e3",
+  "date": "2027-01-02"
  },
  "/phones/google-pixel-11-pro-xl/": {
   "hash": "a54f943925f3",
@@ -356,7 +364,7 @@
   "date": "2026-12-31"
  },
  "/phones/": {
-  "hash": "46f5c935e05d",
+  "hash": "41857254ecd0",
   "date": "2027-01-02"
  },
  "/phones/motorola-edge-2026/": {

@@ -1038,5 +1038,34 @@
     "A USB 3.2 port can move big video files to a computer faster than USB 2.0, given a cable and computer that match. On paper the cameras share 50, 12 and 8 megapixels with 3x optical zoom.\n\nBoth have a 6.7-inch screen, a 4,900 mAh battery and 45W wired charging. The two bodies differ by a hundredth of an inch in height and width."
    ]
   ]
+ },
+ {
+  "a": "google-pixel-10-pro-fold",
+  "b": "google-pixel-11-pro-fold",
+  "summary": "Two 8-inch Pixel foldables, one year apart. The 10 Pro Fold costs $100 less; the 11 Pro Fold is lighter and charges faster without a cable.",
+  "pickA": [
+   "Costs $100 less at list price",
+   "Battery holds 5,015 mAh, against 4,806",
+   "Comes with 16GB of RAM and 256GB of storage"
+  ],
+  "pickB": [
+   "Weighs 8.4 oz, against 9.1",
+   "Wireless charging reaches 25W, against 15W",
+   "Screen peak is 3,600 nits, against 3,000"
+  ],
+  "text": [
+   [
+    "What a year changed in your hand",
+    "The newer Fold is 0.7 oz lighter. Closed, both are listed at about 0.4 inches thick, so the change you're likely to notice is weight, mostly during long reading sessions.\n\nThe outer screens are nearly the same size, 6.4 inches on the older model and 6.5 on the newer."
+   ],
+   [
+    "Chip and software clock",
+    "The 10 Pro Fold runs on a Tensor G5 and started on Android 16. The 11 Pro Fold has a Tensor G6 and started on Android 17.\n\nBoth get 7 years of updates, counted from each launch. Buying the older one means less of that time is left."
+   ],
+   [
+    "Same memory and cameras on paper",
+    "Each comes with 16GB of RAM and 256GB of storage, without a card slot. Rear cameras are 48, 10.5 and 10.8 MP on both, with a 5x telephoto.\n\nMatching figures don't tell you that photos will match, since processing differs between chips."
+   ]
+  ]
  }
 ]

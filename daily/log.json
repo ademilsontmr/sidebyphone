@@ -233,5 +233,24 @@
    "https://www.samsung.com/uk/smartphones/galaxy-s/galaxy-s25-fe-navy-128gb-sm-s731bdbdeub/",
    "https://www.samsung.com/us/smartphones/galaxy-s25-fe/"
   ]
+ },
+ {
+  "t": "2027-01-02T12:26:47.093Z",
+  "date": "2027-01-02",
+  "kind": "phone",
+  "path": "/phones/google-pixel-10-pro-fold/",
+  "title": "Google Pixel 10 Pro Fold",
+  "new": true,
+  "changed": true,
+  "facts": 24,
+  "what": [
+   "256GB, unlocked, comparada com Google Pixel 11 Pro Fold"
+  ],
+  "sources": [
+   "https://store.google.com/us/config/pixel_10_pro_fold?hl=en-US",
+   "https://store.google.com/gb/config/pixel_10_pro_fold",
+   "https://store.google.com/us/product/pixel_10_pro_fold_specs?hl=en-US",
+   "https://www.gsmarena.com/google_pixel_10_pro_fold-14014.php"
+  ]
  }
 ]
