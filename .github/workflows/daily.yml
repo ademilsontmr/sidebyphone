@@ -1,5 +1,6 @@
 # Receives one job of the daily routine (docs/daily.md) from a branch claude/daily-<date>-<hour>, opens every source again to check it,
-# builds the whole site with it and puts it in main, in one push. The push starts the Cloudflare Pages build.
+# builds the whole site with it and puts it in main, in one push. The jobs of a day go live together, in one Cloudflare Pages build:
+# the commits before the last one start with [CF-Pages-Skip]. The fifth job publishes them all, or the run of 11 when one is missing.
 # If anything fails, main does not change and the site stays as it is.
 name: Daily routine
 on:
@@ -33,7 +34,8 @@ jobs:
             if git cat-file -e "$SHA:$f" 2>/dev/null; then git show "$SHA:$f" > "$f"; fi
           done
           ls -l daily
-          git rev-parse HEAD > "$RUNNER_TEMP/before"
+          # The last commit that went live: everything after it is new to the search engines.
+          git log -1 --format=%H --invert-grep --grep='^\[CF-Pages-Skip\]' > "$RUNNER_TEMP/before"
       - name: Open the sources again and check every fact
         run: node scripts/daily.mjs check
       - name: Put it into the site, build and test it
@@ -51,9 +53,12 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add src/data data/proof.json src/content public/share daily/log.json
-          git commit -qm "Daily routine: $(cat "$RUNNER_TEMP/path")"
+          done=$(node -p "JSON.parse(fs.readFileSync('daily/log.json')).filter((x) => x.date === new Date().toLocaleDateString('sv-SE')).length")
+          if [ "$done" -ge 5 ] || [ "$(date +%-H)" -ge 11 ]; then skip=""; echo "LIVE=true" >> "$GITHUB_ENV"; else skip="[CF-Pages-Skip] "; fi
+          git commit -qm "${skip}Daily routine: $(cat "$RUNNER_TEMP/path")"
           git pull -q --rebase --autostash origin main && git push origin HEAD:main
           git push -q origin --delete "$BRANCH"
-      - name: Wait until it is live and tell IndexNow
+      - name: Wait until the day is live and tell IndexNow
+        if: env.LIVE == 'true'
         # The page is already published here: a red step only means that the search engines were not told.
         run: node scripts/indexnow.mjs --since "$(cat "$RUNNER_TEMP/before")"

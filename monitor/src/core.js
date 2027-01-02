@@ -1,8 +1,9 @@
 // Decisions of the monitor, free of Cloudflare specifics so they can be tested anywhere (monitor/monitor.test.mjs).
 const MIN = 6e4, H = 60 * MIN;
 export const KEEP = 60;
-export const HOUR = 6; // New York, as in the scheduled task: the first publication; the others come one hour apart
-export const LATE = 90 * MIN; // writing, checks and publishing take less than this
+export const HOUR = 6; // New York, as in the scheduled task: the first job; the others come one hour apart
+export const LIVE = 4; // the five go live together, with the fifth job: this many hours after the first
+export const LATE = 120 * MIN; // after that hour; the last run makes up for one that failed within this time
 /** The publications of a day, in the order of their hours (scripts/daily.mjs). */
 export const PLAN = [['phone', 'Celular novo 1'], ['phone', 'Celular novo 2'], ['news', 'Notícia'], ['guide', 'Guia'], ['fix', 'Correção']];
 
@@ -20,11 +21,11 @@ export function today(diario, t) {
   const done = diario.filter((a) => day(Date.parse(a.t)) === day(t)).sort((a, b) => Date.parse(a.t) - Date.parse(b.t)), s = start(t);
   return PLAN.map(([kind, name], i) => {
     const k = done.findIndex((a) => a.kind === kind), article = k < 0 ? null : done.splice(k, 1)[0], begins = s + i * H;
-    return { kind, name, start: begins, article, state: article ? 'published' : t < begins ? 'waiting' : t < begins + LATE ? 'writing' : 'late' };
+    return { kind, name, start: begins, article, state: article ? 'published' : t < begins ? 'waiting' : t < s + LIVE * H + LATE ? 'writing' : 'late' };
   });
 }
-/** The next hour with a publication still to come; tomorrow when there is none left today. */
-export function nextRun(t, diario = []) { return today(diario, t).find((x) => !x.article && x.start > t)?.start ?? start(start(t) + 24 * H); }
+/** The next hour when the five go live. */
+export function nextRun(t) { const live = (x) => start(x) + LIVE * H; return live(t) > t ? live(t) : live(start(t) + 24 * H); }
 
 /** One check: is the site online and does its newest page open? */
 export async function run({ kv, site, t = Date.now(), fetcher = fetch, kind = 'hora' }) {

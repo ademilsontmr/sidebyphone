@@ -76,7 +76,7 @@ export function panel({ S, status, error, t: now, msg, site }) {
   ].filter(Boolean);
   const kpi = (label, value, note, bad) => `<div${bad ? ' class="bad"' : ''}><span>${label}</span><b>${value}</b><small>${note}</small></div>`;
   const fold = (title, body) => `<details class="box fold"><summary>${title}</summary>${body}</details>`;
-  const next = nextRun(now, diario), k = status?.sections;
+  const next = nextRun(now), k = status?.sections;
   const content = k && [['Celulares', k.celulares, 'Dois novos por dia'], ['Comparações escritas', k.comparacoes, 'Uma ou duas com cada celular novo'], ['Notícias', k.news, 'Uma por dia'], ['Guias', k.guias, 'Um por dia']];
   const facts = week.reduce((s, a) => s + a.facts, 0);
 

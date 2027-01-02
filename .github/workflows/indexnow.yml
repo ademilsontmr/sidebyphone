@@ -12,6 +12,7 @@ permissions:
   contents: read
 jobs:
   send:
+    if: ${{ !startsWith(github.event.head_commit.message, '[CF-Pages-Skip]') }}
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
@@ -24,6 +25,7 @@ jobs:
           cache: npm
       - run: npm ci
       - run: npm run build
-      - run: node scripts/indexnow.mjs --since "$SINCE"
+      # From the last commit that went live: the ones with [CF-Pages-Skip] after it are new too.
+      - run: node scripts/indexnow.mjs --since "$(git log -1 --format=%H --invert-grep --grep='^\[CF-Pages-Skip\]' "$SINCE")"
         env:
           SINCE: ${{ inputs.since || github.event.before }}

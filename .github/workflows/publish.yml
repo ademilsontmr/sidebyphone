@@ -1,0 +1,28 @@
+# Safety net, every day after the daily routine: if something is still waiting in main because the last job of the day failed, publishes it.
+# One push without [CF-Pages-Skip] starts one Cloudflare Pages build with everything. On a normal day it does nothing.
+name: Publish what is waiting
+on:
+  schedule:
+    - cron: "7 18 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: write
+concurrency: daily-routine
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          live=$(git log -1 --format=%H --invert-grep --grep='^\[CF-Pages-Skip\]')
+          if ! git log --format=%s "$live..HEAD" | grep -E "^\[CF-Pages-Skip\] (Daily routine|Popular cars|Recalls):"; then echo "Nothing is waiting"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -q --allow-empty -m "Daily routine: what was waiting" && git push origin HEAD:main
+          gh workflow run indexnow.yml -f since="$live"

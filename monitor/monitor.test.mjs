@@ -16,8 +16,8 @@ test('state of the five publications', () => {
   const s = (t, d = []) => today(d, T(t)).map((x) => x.state).join();
   assert.equal(s('2027-01-05T10:00:00Z'), 'waiting,waiting,waiting,waiting,waiting');
   assert.equal(s('2027-01-05T12:10:00Z', [item('2027-01-05T11:20:00Z')]), 'published,writing,waiting,waiting,waiting');
-  assert.equal(s('2027-01-05T16:40:00Z', ['phone', 'phone', 'guide', 'fix'].map((k) => item('2027-01-05T15:30:00Z', k))), 'published,published,late,published,published');
-  assert.equal(nextRun(T('2027-01-05T15:10:00Z')), T('2027-01-06T11:00:00Z'));
+  assert.equal(s('2027-01-05T17:30:00Z', ['phone', 'phone', 'guide', 'fix'].map((k) => item('2027-01-05T15:30:00Z', k))), 'published,published,late,published,published');
+  assert.equal(nextRun(T('2027-01-05T15:10:00Z')), T('2027-01-06T15:00:00Z'));
 });
 test('a check records errors', async () => { const kv = memory(); assert.ok((await run({ kv, site: 'https://x.test', fetcher: site({ down: true }) })).log.errors.length >= 3); assert.equal((await run({ kv, site: 'https://x.test', fetcher: site() })).log.errors.length, 0); assert.equal(kv.state.runs.length, 2); });
 test('the panel escapes text and works without data', () => {
