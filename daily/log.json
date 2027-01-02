@@ -213,5 +213,25 @@
    "https://9to5google.com/2026/11/17/the-xiaomi-18-pro-debuts-globally-with-sub-mm-bezels-privacy-display-4000-nit-back-display-and-dual-200mp-leica-cameras/",
    "https://www.engadget.com/2245473/most-popular-android-phone-brands-rarely-sold-usa/"
   ]
+ },
+ {
+  "t": "2027-01-02T11:37:25.219Z",
+  "date": "2027-01-02",
+  "kind": "phone",
+  "path": "/phones/samsung-galaxy-s25-fe/",
+  "title": "Samsung Galaxy S25 FE",
+  "new": true,
+  "changed": true,
+  "facts": 21,
+  "what": [
+   "128GB, unlocked, comparada com Samsung Galaxy S26 FE"
+  ],
+  "sources": [
+   "https://www.digitaltrends.com/phones/samsung-galaxy-s25-fe-hands-on/",
+   "https://www.androidcentral.com/phones/samsung-galaxy/samsung-galaxy-s25-fe-galaxy-tab-s11-ultra-hands-on",
+   "https://www.gsmarena.com/samsung_galaxy_s25_fe-14042.php",
+   "https://www.samsung.com/uk/smartphones/galaxy-s/galaxy-s25-fe-navy-128gb-sm-s731bdbdeub/",
+   "https://www.samsung.com/us/smartphones/galaxy-s25-fe/"
+  ]
  }
 ]

@@ -5016,5 +5016,91 @@
    "https://store.google.com/gb/config/pixel_10_pro",
    "Pixel 10 Pro XL 171 mm (6.8-inch) display From £899"
   ]
+ },
+ "samsung-galaxy-s25-fe": {
+  "msrp": [
+   "https://www.androidcentral.com/phones/samsung-galaxy/samsung-galaxy-s25-fe-galaxy-tab-s11-ultra-hands-on",
+   "It retails for $649.99 and comes with 128GB of storage."
+  ],
+  "storage": [
+   "https://www.samsung.com/uk/smartphones/galaxy-s/galaxy-s25-fe-navy-128gb-sm-s731bdbdeub/",
+   "Memory_(GB) 8 Storage (GB) 128"
+  ],
+  "ram": [
+   "https://www.samsung.com/uk/smartphones/galaxy-s/galaxy-s25-fe-navy-128gb-sm-s731bdbdeub/",
+   "Memory_(GB) 8 Storage (GB) 128"
+  ],
+  "display": [
+   "https://www.gsmarena.com/samsung_galaxy_s25_fe-14042.php",
+   "Size 6.7 inches, 110.2 cm 2"
+  ],
+  "ppi": [
+   "https://www.gsmarena.com/samsung_galaxy_s25_fe-14042.php",
+   "Resolution 1080 x 2340 pixels, 19.5:9 ratio (~385 ppi density)"
+  ],
+  "refresh": [
+   "https://www.gsmarena.com/samsung_galaxy_s25_fe-14042.php",
+   "Dynamic AMOLED 2X, 120Hz, HDR10+, 1900 nits (peak)"
+  ],
+  "nits": [
+   "https://www.gsmarena.com/samsung_galaxy_s25_fe-14042.php",
+   "Dynamic AMOLED 2X, 120Hz, HDR10+, 1900 nits (peak)"
+  ],
+  "height": [
+   "https://www.gsmarena.com/samsung_galaxy_s25_fe-14042.php",
+   "Dimensions 161.3 x 76.6 x 7.4 mm (6.35 x 3.02 x 0.29 in)"
+  ],
+  "width": [
+   "https://www.gsmarena.com/samsung_galaxy_s25_fe-14042.php",
+   "Dimensions 161.3 x 76.6 x 7.4 mm (6.35 x 3.02 x 0.29 in)"
+  ],
+  "depth": [
+   "https://www.gsmarena.com/samsung_galaxy_s25_fe-14042.php",
+   "Dimensions 161.3 x 76.6 x 7.4 mm (6.35 x 3.02 x 0.29 in)"
+  ],
+  "weight": [
+   "https://www.gsmarena.com/samsung_galaxy_s25_fe-14042.php",
+   "Weight 190 g (6.70 oz)"
+  ],
+  "battery": [
+   "https://www.samsung.com/uk/smartphones/galaxy-s/galaxy-s25-fe-navy-128gb-sm-s731bdbdeub/",
+   "Video Playback Time (Hours) Up to 28 Battery Capacity (mAh, Typical) 4900"
+  ],
+  "videoHours": [
+   "https://www.samsung.com/uk/smartphones/galaxy-s/galaxy-s25-fe-navy-128gb-sm-s731bdbdeub/",
+   "Video Playback Time (Hours) Up to 28 Battery Capacity (mAh, Typical) 4900"
+  ],
+  "wired": [
+   "https://www.samsung.com/uk/smartphones/galaxy-s/galaxy-s25-fe-navy-128gb-sm-s731bdbdeub/",
+   "Galaxy S25 FE supports wireless charging at up to 15 W. It also offers 45 W fast charging via a wired connection"
+  ],
+  "wireless": [
+   "https://www.samsung.com/uk/smartphones/galaxy-s/galaxy-s25-fe-navy-128gb-sm-s731bdbdeub/",
+   "Galaxy S25 FE supports wireless charging at up to 15 W. It also offers 45 W fast charging via a wired connection"
+  ],
+  "mainMp": [
+   "https://www.samsung.com/uk/smartphones/galaxy-s/galaxy-s25-fe-navy-128gb-sm-s731bdbdeub/",
+   "Rear Camera - Resolution (Multiple) 50.0 MP + 12.0 MP + 8.0 MP"
+  ],
+  "ultrawideMp": [
+   "https://www.samsung.com/uk/smartphones/galaxy-s/galaxy-s25-fe-navy-128gb-sm-s731bdbdeub/",
+   "Rear Camera - Resolution (Multiple) 50.0 MP + 12.0 MP + 8.0 MP"
+  ],
+  "teleMp": [
+   "https://www.samsung.com/uk/smartphones/galaxy-s/galaxy-s25-fe-navy-128gb-sm-s731bdbdeub/",
+   "Rear Camera - Resolution (Multiple) 50.0 MP + 12.0 MP + 8.0 MP"
+  ],
+  "zoom": [
+   "https://www.samsung.com/uk/smartphones/galaxy-s/galaxy-s25-fe-navy-128gb-sm-s731bdbdeub/",
+   "Rear Camera - Zoom 31 Optical Zoom 3x"
+  ],
+  "frontMp": [
+   "https://www.samsung.com/uk/smartphones/galaxy-s/galaxy-s25-fe-navy-128gb-sm-s731bdbdeub/",
+   "Front Camera - Resolution 12.0 MP"
+  ],
+  "market": [
+   "https://www.samsung.com/uk/smartphones/galaxy-s/galaxy-s25-fe-navy-128gb-sm-s731bdbdeub/",
+   "Galaxy S25 FE | Features & Specs | Samsung UK"
+  ]
  }
 }

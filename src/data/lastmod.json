@@ -1,7 +1,7 @@
 {
  "/about/": {
-  "hash": "49d61b799f79",
-  "date": "2027-01-01"
+  "hash": "1750ffb52256",
+  "date": "2027-01-02"
  },
  "/advertising-disclosure/": {
   "hash": "14c30f05ff7f",
@@ -80,8 +80,8 @@
   "date": "2026-12-31"
  },
  "/compare/": {
-  "hash": "1baafc4045bb",
-  "date": "2027-01-01"
+  "hash": "5c143350765d",
+  "date": "2027-01-02"
  },
  "/compare/motorola-edge-2026-vs-google-pixel-10a/": {
   "hash": "0e64a32e29dc",
@@ -112,8 +112,8 @@
   "date": "2027-01-01"
  },
  "/compare/nothing-phone-3-vs-samsung-galaxy-s26-fe/": {
-  "hash": "89a048c17e72",
-  "date": "2026-12-31"
+  "hash": "6f49d12cd37e",
+  "date": "2027-01-02"
  },
  "/compare/nothing-phone-4a-pro-vs-google-pixel-10a/": {
   "hash": "f67e9849fc13",
@@ -135,9 +135,13 @@
   "hash": "889fb50e47b4",
   "date": "2026-12-31"
  },
+ "/compare/samsung-galaxy-s25-fe-vs-samsung-galaxy-s26-fe/": {
+  "hash": "72f80f8f4acc",
+  "date": "2027-01-02"
+ },
  "/compare/samsung-galaxy-s26-fe-vs-samsung-galaxy-s26/": {
-  "hash": "5bc2a9a77d0c",
-  "date": "2026-12-31"
+  "hash": "9fe1af4cc47e",
+  "date": "2027-01-02"
  },
  "/compare/samsung-galaxy-s26-ultra-vs-google-pixel-11-pro-xl/": {
   "hash": "4b8db0d11fe5",
@@ -236,16 +240,16 @@
   "date": "2027-01-01"
  },
  "/": {
-  "hash": "1c78f86e0384",
-  "date": "2027-01-01"
+  "hash": "697faf94a1d9",
+  "date": "2027-01-02"
  },
  "/methodology/": {
   "hash": "603e3490f1ef",
   "date": "2026-12-31"
  },
  "/midrange-phones/": {
-  "hash": "8a6692c80157",
-  "date": "2026-12-31"
+  "hash": "5a327f2fdf0c",
+  "date": "2027-01-02"
  },
  "/motorola/": {
   "hash": "00e437fdecdd",
@@ -352,8 +356,8 @@
   "date": "2026-12-31"
  },
  "/phones/": {
-  "hash": "769cb3d0d0c8",
-  "date": "2027-01-01"
+  "hash": "46f5c935e05d",
+  "date": "2027-01-02"
  },
  "/phones/motorola-edge-2026/": {
   "hash": "1fa2677039f9",
@@ -432,16 +436,20 @@
   "date": "2026-12-31"
  },
  "/phones/samsung-galaxy-a37/": {
-  "hash": "1e0cf147c8b7",
-  "date": "2026-12-31"
+  "hash": "c6b4dde9b285",
+  "date": "2027-01-02"
  },
  "/phones/samsung-galaxy-a57/": {
-  "hash": "c3ecf4aa15cc",
-  "date": "2026-12-31"
+  "hash": "af146c6cd75f",
+  "date": "2027-01-02"
+ },
+ "/phones/samsung-galaxy-s25-fe/": {
+  "hash": "d155cb19fd83",
+  "date": "2027-01-02"
  },
  "/phones/samsung-galaxy-s26-fe/": {
-  "hash": "4fd5526068ea",
-  "date": "2026-12-31"
+  "hash": "8ee4be81b93c",
+  "date": "2027-01-02"
  },
  "/phones/samsung-galaxy-s26-plus/": {
   "hash": "63b409e7dfa7",
@@ -504,8 +512,8 @@
   "date": "2026-12-31"
  },
  "/samsung/": {
-  "hash": "1cfc075f9185",
-  "date": "2027-01-01"
+  "hash": "422f95b759a6",
+  "date": "2027-01-02"
  },
  "/tcl/": {
   "hash": "a723865d6710",

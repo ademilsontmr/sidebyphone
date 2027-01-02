@@ -1009,5 +1009,34 @@
     "The two screens measure 6.8 inches with 1344 x 2992 pixels. Peak brightness is 3,300 nits against 3,600.\n\nWidth differs by a hundredth of an inch, 3.02 against 3.01, and the newer phone weighs 8 ounces against 8.2. Try your current case on neither and buy one made for the exact model. Camera resolutions are the same on paper, which doesn't tell you how the pictures compare."
    ]
   ]
+ },
+ {
+  "a": "samsung-galaxy-s25-fe",
+  "b": "samsung-galaxy-s26-fe",
+  "summary": "The S25 FE lists $50 lower and has USB 3.2. The S26 FE has the newer Exynos 2500 and launched with Android 17.",
+  "pickA": [
+   "Lists at $649.99, against $699.99",
+   "Has a USB-C 3.2 port, against 2.0",
+   "Weighs 6.7 oz, against 6.8"
+  ],
+  "pickB": [
+   "Runs an Exynos 2500, a step past the 2400",
+   "Arrived with Android 17, not Android 16",
+   "Refills 69% in 30 minutes, against 65%"
+  ],
+  "text": [
+   [
+    "What the $50 covers",
+    "Each price is for 128GB with 8GB of RAM, and neither phone reads a memory card. The gap is $50 at list.\n\nSamsung's US store showed the older model as sold out on January 2, 2027, so the price you're offered elsewhere may differ from $649.99."
+   ],
+   [
+    "Android counts from a different start",
+    "Samsung states 7 Android versions for each. The S25 FE began on Android 16 and the S26 FE on Android 17, so the same count reaches one version further on the newer phone."
+   ],
+   [
+    "Cable, cameras and size",
+    "A USB 3.2 port can move big video files to a computer faster than USB 2.0, given a cable and computer that match. On paper the cameras share 50, 12 and 8 megapixels with 3x optical zoom.\n\nBoth have a 6.7-inch screen, a 4,900 mAh battery and 45W wired charging. The two bodies differ by a hundredth of an inch in height and width."
+   ]
+  ]
  }
 ]
