@@ -7,20 +7,26 @@ short:
   - "Apple released iOS 27.3.1 on December 21, 2026 with three security fixes."
   - "One flaw, in the backup system, may already have been used against specific people."
   - "iPhone 11 and newer get the full update. The iPhone XS and XR get one fix in iOS 18.7.13."
+  - "Still on iOS 27.0 through 27.2.1? A website attack on those versions has since been reported."
 sources:
   - { name: "Apple: security content of iOS 27.3.1", url: "https://support.apple.com/en-us/150281" }
   - { name: "Apple: security content of iOS 18.7.13", url: "https://support.apple.com/en-us/150283" }
+  - { name: "Apple: security content of iOS 27.3", url: "https://support.apple.com/en-us/150141" }
   - { name: "Apple security releases", url: "https://support.apple.com/en-us/100100" }
   - { name: "Apple: update your iPhone or iPad", url: "https://support.apple.com/en-us/118575" }
   - { name: "Apple: about Lockdown Mode", url: "https://support.apple.com/en-us/105120" }
+  - { name: "Apple: secure AirDrop", url: "https://support.apple.com/guide/personal-safety/secure-airdrop-ips7d84d2cdc/web" }
   - { name: "CISA: two vulnerabilities added to its catalog", url: "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog" }
+  - { name: "CISA: Known Exploited Vulnerabilities catalog data", url: "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json" }
+  - { name: "iVerify: the d0wnp0ur exploit kit", url: "https://www.iverify.com/blog/attackers-build-d0wnp0ur-ios-27-exploit-kit" }
+  - { name: "Calif: AirDrop research", url: "https://calif.io/research/airdrop" }
   - { name: "CyberScoop: Apple patches iPhone flaws", url: "https://cyberscoop.com/apple-patches-ios-27-3-1-zero-day-cve-2026-145459-mobilebackup/" }
-  - { name: "MacDailyNews: CISA's deadline for federal agencies", url: "https://macdailynews.com/2026/12/23/u-s-cisa-issues-christmas-day-remediation-mandate-for-federal-agencies-to-secure-apple-devices/" }
 date: "2026-12-31"
+updated: "2027-01-02"
 ---
 Apple released iOS 27.3.1 on December 21, 2026, and you should install it soon. It closes three security holes, and Apple has a report that one of them may already have been used in an attack.
 
-That attack, if it happened, was aimed at particular people, not at everyone with an iPhone. You still want the fix. It's free, and waiting gains you nothing.
+That attack, if it happened, was aimed at particular people, not at everyone with an iPhone. You still want the fix. It's free, and waiting gains you nothing. Research published since the release adds two more reasons, covered below.
 
 ## What did Apple fix?
 
@@ -39,6 +45,30 @@ The other two fixes matter too:
 | CVE-2026-145443 | Safari's engine | A website could learn your IP address despite Private Relay |
 
 According to CyberScoop, the network flaw actually has the highest severity score of the three, 8.1 out of 10. A score measures how bad a hole could be. It doesn't say anyone has used it.
+
+## A website attack on older iOS 27 versions
+
+On December 31, the security company iVerify reported a kit of attack code on live websites. It calls the kit d0wnp0ur, and it goes after iPhones on iOS 27.0 through 27.2.1.
+
+Opening a website that loads it can be enough. You don't have to download or approve anything.
+
+It doesn't use the backup flaw. It gets in through a hole in Safari's engine that Apple lists as fixed in iOS 27.3, on December 14.
+
+iVerify calls the kit unreliable. In its tests the code read a harmless system file, and the company says it hasn't seen the kit take cookies, messages or passwords from any device.
+
+Its advice is to update to iOS 27.3.1 or later. That gets you past this attack and adds the three December 21 fixes.
+
+## The network flaw also reaches AirDrop
+
+Calif, a security company, published research on December 24 about the second flaw in Apple's list, the one described as traffic interception. It says the same hole can be used to attack through AirDrop, even when AirDrop is set to Contacts Only.
+
+In Calif's test, an iPhone running iOS 27.3 opened the attack file without anyone touching it. Apple's notes don't mention AirDrop.
+
+iOS 27.3.1 closes that hole, and so does iOS 18.7.13 on the XS and XR, since it carries the same fix. Calif also says the update doesn't end every risk. Someone who has already broken into one of your devices and copied its AirDrop key could still send files to your others.
+
+It also describes a second bug, still present in iOS 27.3.1, that lets a passing stranger collect the data needed to pose as you. Calif says using it that way depends on the hole the update closes, so update every device on your account.
+
+If a device can't get the update, Calif advises turning AirDrop to Receiving Off. On an iPhone or iPad, go to Settings, then General, then AirDrop.
 
 ## Which iPhones get which update?
 
@@ -59,7 +89,7 @@ So if you have an iPhone 11 or newer and stayed on an earlier version, iOS 27.3.
 
 The Cybersecurity and Infrastructure Security Agency, known as CISA, added the backup flaw to its list of exploited vulnerabilities on December 22. That list is for holes with evidence of real use.
 
-Federal civilian agencies got until December 25 to patch, MacDailyNews reported. The deadline doesn't apply to your personal phone. It does show how quickly officials wanted it closed.
+Federal civilian agencies got until December 25 to patch, according to CISA's catalog. The deadline doesn't apply to your personal phone. It does show how quickly officials wanted it closed.
 
 ## How to update your iPhone
 
@@ -96,7 +126,7 @@ A patch like this is a good reminder to ask how long a phone will be looked afte
 
 Google and Samsung put a figure in writing, though they count differently: years for the Pixel, Android versions for the Galaxy. We have no comparable number from Apple.
 
-Apple's record still tells you something. The iPhone XS and XR are getting a security fix this month, even though they aren't on the list of iPhones for iOS 27. That fix is narrow, though, and past updates don't guarantee future ones. Our [guide to phone updates](/guides/how-long-do-phones-get-updates/) explains how to compare these promises.
+Apple's record still tells you something. The iPhone XS and XR got a security fix on December 21, even though they aren't on the list of iPhones for iOS 27. That fix is narrow, though, and past updates don't guarantee future ones. Our [guide to phone updates](/guides/how-long-do-phones-get-updates/) explains how to compare these promises.
 
 Buying a used iPhone? Look at the model before the price. An iPhone 11 or later can run iOS 27.3.1 today, while an XR stops at the iOS 18 line.
 

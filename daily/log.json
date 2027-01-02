@@ -298,5 +298,35 @@
    "https://www.samsung.com/us/support/answer/ANS00080182",
    "https://consumer.ftc.gov/articles/how-protect-your-phone-hackers"
   ]
+ },
+ {
+  "t": "2027-01-02T15:05:40.009Z",
+  "date": "2027-01-02",
+  "kind": "fix",
+  "path": "/news/apple-ios-27-3-1-security-update/",
+  "title": "iOS 27.3.1 Fixes an Exploited iPhone Flaw: Update Now",
+  "new": false,
+  "changed": true,
+  "facts": 38,
+  "what": [
+   "Incluído o kit de ataque d0wnp0ur contra o iOS 27.0 a 27.2.1, relatado pela iVerify em 31 de dezembro",
+   "Incluída a pesquisa da Calif: a falha de rede também permite ataque por AirDrop, e o que o iOS 27.3.1 não resolve",
+   "Prazo das agências federais agora com a fonte oficial (catálogo da CISA)",
+   "\"Correção neste mês\" trocada pela data, 21 de dezembro"
+  ],
+  "sources": [
+   "https://support.apple.com/en-us/150281",
+   "https://support.apple.com/en-us/150283",
+   "https://support.apple.com/en-us/100100",
+   "https://support.apple.com/en-us/150141",
+   "https://support.apple.com/en-us/118575",
+   "https://support.apple.com/en-us/105120",
+   "https://support.apple.com/guide/personal-safety/secure-airdrop-ips7d84d2cdc/web",
+   "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog",
+   "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
+   "https://cyberscoop.com/apple-patches-ios-27-3-1-zero-day-cve-2026-145459-mobilebackup/",
+   "https://www.iverify.com/blog/attackers-build-d0wnp0ur-ios-27-exploit-kit",
+   "https://calif.io/research/airdrop"
+  ]
  }
 ]
