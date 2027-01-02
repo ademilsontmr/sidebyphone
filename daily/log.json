@@ -276,5 +276,27 @@
    "https://www.verizon.com/support/customer-agreement/",
    "https://www.verizon.com/support/device-locking-faqs/"
   ]
+ },
+ {
+  "t": "2027-01-02T14:08:33.320Z",
+  "date": "2027-01-02",
+  "kind": "guide",
+  "path": "/guides/how-to-find-a-lost-phone/",
+  "title": "How to Find a Lost or Stolen Phone",
+  "new": true,
+  "changed": true,
+  "facts": 15,
+  "what": [],
+  "sources": [
+   "https://support.apple.com/101593",
+   "https://support.apple.com/120837",
+   "https://support.apple.com/102648",
+   "https://www.apple.com/icloud/find-my/",
+   "https://support.google.com/android/answer/6160491?hl=en",
+   "https://support.google.com/android/answer/3265955?hl=en",
+   "https://support.google.com/android/answer/15146908?hl=en",
+   "https://www.samsung.com/us/support/answer/ANS00080182",
+   "https://consumer.ftc.gov/articles/how-protect-your-phone-hackers"
+  ]
  }
 ]

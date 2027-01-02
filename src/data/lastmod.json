@@ -196,8 +196,8 @@
   "date": "2026-12-31"
  },
  "/flagship-phones/": {
-  "hash": "2e9683e35b2c",
-  "date": "2027-01-01"
+  "hash": "80360d3ff33b",
+  "date": "2027-01-02"
  },
  "/foldable-phones/": {
   "hash": "eb62ff7be4b8",
@@ -219,6 +219,10 @@
   "hash": "a1a4d47b2f9c",
   "date": "2026-12-31"
  },
+ "/guides/how-to-find-a-lost-phone/": {
+  "hash": "e3de59fe4d42",
+  "date": "2027-01-02"
+ },
  "/guides/how-to-make-your-phone-battery-last/": {
   "hash": "ff4698d1612f",
   "date": "2026-12-31"
@@ -228,8 +232,8 @@
   "date": "2026-12-31"
  },
  "/guides/": {
-  "hash": "4d84f6f082d2",
-  "date": "2027-01-01"
+  "hash": "81a471514f4d",
+  "date": "2027-01-02"
  },
  "/guides/phone-water-resistance-ip-ratings/": {
   "hash": "4ac95774964c",
@@ -244,7 +248,7 @@
   "date": "2027-01-01"
  },
  "/": {
-  "hash": "4b75f0c11c2a",
+  "hash": "ddff55e5bc8b",
   "date": "2027-01-02"
  },
  "/methodology/": {
